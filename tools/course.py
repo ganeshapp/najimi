@@ -1,0 +1,158 @@
+"""Build a signed-in-app index and the public, human-readable lesson list."""
+
+import random
+from voices import ROOT, WORK
+from script import seoul
+from pack import read, write, PACKS, validate_archive
+from catalog import info
+from master import direct
+
+
+def practice(c):
+    lid = c["id"]
+    t = c["track"]
+    refs = {r["id"]: r for r in c["references"]}
+    items = []
+    questions = ROOT / "course" / f"{t}-questions.json"
+    qs = read(questions).get(lid[-2:], []) if questions.exists() else []
+    assert len(qs) == 2, lid
+    for i, q in enumerate(qs, 1):
+        assert q["id"] in refs and len(set(q["choices"])) == 3, (lid, q)
+        choices = [
+            dict(id=f"option-{k+1}", text=s, correct=(k == 0), feedback=q["why"])
+            for k, s in enumerate(q["choices"])
+        ]
+        random.Random(lid + str(i)).shuffle(choices)
+        items.append(
+            dict(
+                id=f"{lid}-reply-{i}",
+                kind="reply",
+                title="Catch the meaning",
+                prompt=q["question"],
+                sourceRefId=q["id"],
+                answerRefId=q["id"],
+                hints=[dict(label="A clue", text=refs["w" + q["id"][1:]]["en"])],
+                choices=choices,
+                explanation=q["why"],
+            )
+        )
+    for i, sid in enumerate([f"s{7+c['number']%6:02}", "bridge"], 1):
+        r = refs[sid]
+        clue = r["note"] if i == 2 else refs["w" + sid[1:]]["en"]
+        items.append(
+            dict(
+                id=f"{lid}-change-{i}",
+                kind="change",
+                title="Make it yours" if i == 2 else "Take a turn",
+                prompt=r["task"],
+                sourceRefId=sid,
+                answerRefId=sid,
+                explanation=r["en"],
+                hints=[
+                    dict(label="One clue", text=clue),
+                    dict(label="Start with", text=r["ko"][:2] + "…"),
+                ],
+            )
+        )
+    return items
+
+
+def unit(t, n):
+    lid = f"{t}-{n:02}"
+    file = PACKS / (lid + ".json")
+    data = read(file)
+    p = data["pack"]
+    c = p["course"]
+    validate_archive(p, PACKS / (lid + "-r1.zip"))
+    current = info(t, n, direct(t, n)[0])[1]
+    assert c == current, "Stale recording " + lid
+    return dict(
+        c,
+        **{k: p[k] for k in ["url", "sha256", "files", "downloadBytes", "installedBytes", "revision"]},
+        practice=practice(c),
+    )
+
+
+def publish(lessons):
+    public = WORK / "public"
+    public.mkdir(exist_ok=True)
+    write(
+        public / "catalog.json",
+        [
+            {
+                k: c[k]
+                for k in [
+                    "id",
+                    "title",
+                    "track",
+                    "number",
+                    "outcome",
+                    "durationMs",
+                    "previous",
+                    "url",
+                    "downloadBytes",
+                    "installedBytes",
+                    "sha256",
+                ]
+            }
+            for c in lessons
+        ],
+    )
+    lines = [
+        "# najimi.",
+        "",
+        "*A little more at home, every day.*",
+        "",
+        "Three courses, 90 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.",
+        "",
+        "The [catalog](catalog.json) lists file sizes, checksums and earlier lessons to revisit. Korean Level 1 uses the original [Life in Korea V3 recordings](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v3).",
+        "",
+    ]
+    for t, title in [
+        ("zh1", "Shanghai · Mandarin 1"),
+        ("ko1", "Seoul · Korean 1"),
+        ("ko2", "Busan · Korean 2"),
+    ]:
+        lines += ["## " + title, "", "Lesson | What you’ll practise | Size", "---|---|---:"]
+        for c in lessons:
+            if c["track"] == t:
+                lines.append(
+                    f"[{c['number']:02} · {c['title']}]({c['url']}) | {c['outcome']} | {c['downloadBytes']/1e6:.1f} MB"
+                )
+        lines.append("")
+    lines += ["Made by [gapp](https://www.gapp.in)", ""]
+    (public / "README.md").write_text("\n".join(lines))
+
+
+def main():
+    lessons = []
+    for t in ["zh1", "ko1", "ko2"]:
+        if t == "ko1":
+            lessons.extend(seoul())
+            continue
+        for n in range(1, 31):
+            lessons.append(unit(t, n))
+    seen = set()
+    for c in lessons:
+        assert c["id"] not in seen and set(c["previous"]) <= seen, c["id"]
+        seen.add(c["id"])
+        assert c["durationMs"] == 1800000
+        assert len(c["practice"]) >= 4 and c["url"].startswith("https://github.com/ganeshapp/")
+        for r in c["references"]:
+            assert r["audio"] in c["files"]
+            assert c["track"] != "zh1" or r.get("py"), r
+    assert len(seen) == 90
+    publish(lessons)
+    write(ROOT / "assets/course.json", lessons)
+    print(
+        len(lessons),
+        "lessons",
+        sum(len(c["references"]) for c in lessons),
+        "cards",
+        sum(len(c["practice"]) for c in lessons),
+        "exercises",
+    )
+
+
+if __name__ == "__main__":
+    main()

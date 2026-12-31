@@ -1,0 +1,25 @@
+Did we make a plan?|Tell a friendly goodbye from a firm invitation and turn a vague idea into a date.|At the welcome desk Minsu meets someone from his old team. They mention getting a meal together. What does Minsu promise to do next?|He says he'll get in touch soon. They haven't picked a day or a place to eat.|Turn a friendly suggestion to meet sometime into a real arrangement. Give a day, a place and a chance to change the time.
+# A familiar face|Hana used to sit near Minsu. They're both smiling, but a queue is building up behind her.|언제 한번 · 조만간|When the word for when comes with the word for once, it can mean sometime. A friendly suggestion like that may be sincere even if no one has a date in mind yet.|How long has Minsu been away from his old team?|He moved teams last month. That's his answer when Hana asks whether he's still there.|Tone and what happens next matter more than any single expression.|g,m
+민수 씨, 정말 오랜만이에요.|Minsu, it's been ages.|Greet Minsu after a long time apart.|오랜만이에요|it's been a long time|Use the person's name first to get their attention in the crowd.
+그러게요. 잘 지내셨어요?|It really has. Have you been well?|Agree warmly and ask how she's been.|그러게요|it really has|You can share the feeling without repeating her words.
+네, 아직 그 팀에 계세요?|Yes. Are you still on that team?|Ask whether he's on the same team.|아직|still|Use the respectful word for being somewhere when asking about him.
+지난달에 팀을 옮겼어요.|I switched teams last month.|Report the change of team last month.|팀을 옮겼어요|I switched teams|An action for moving things can describe changing teams.
+언제 한번 밥 먹어요.|Let's get a meal sometime.|Suggest a meal without fixing a day.|언제 한번|sometime|Listen to the whole expression before deciding it's a question.
+좋죠. 조만간 연락드릴게요.|I'd love to. I'll get in touch soon.|Accept warmly and offer to get in touch soon.|조만간|sometime soon|This is a promise to contact her. The meal still needs a date.
+# A second opinion|After the event Minsu describes the exchange to Junho. He's worried about sounding too keen.|…자는 뜻 · 그냥 인사|When you repeat a suggestion, attach a small sound to the action before the word meaning. That lets you ask what the speaker intended.|Does Junho claim he knows what Hana meant?|No. He suggests offering a date to find out.|Leave some uncertainty in your interpretation of someone else's words.|m,h
+진짜 밥 먹자는 뜻일까요?|Do you think she really meant we should get a meal?|Wonder aloud whether the invitation was meant literally.|먹자는 뜻|the suggestion that we eat|The invitation to eat is tucked inside the question.
+그냥 인사일 수도 있죠.|It could just be a friendly goodbye.|Offer the possibility she was being polite.|일 수도 있죠|it could be|This ending gives one possibility among several.
+그럼 연락하면 어색할까요?|Would it be awkward if I got in touch?|Ask whether following up would feel awkward.|어색할까요|would it be awkward|Make contact into the condition for the question.
+만나고 싶으면 날짜를 제안해 보세요.|If you want to meet, try suggesting a date.|Recommend offering a date if he wants to meet.|날짜를 제안해|suggest a date|His own wish is enough reason to ask.
+다음 주쯤은 어떨까요?|How about sometime next week?|Try out next week as an idea.|다음 주쯤|around next week|The last sound keeps the timing flexible.
+하루를 딱 정해서 물어보세요.|Pick a particular day and ask.|Suggest choosing one specific day.|딱|exactly|Give that short word a crisp edge. You're narrowing the choice.
+# A message with a date|Minsu writes to Hana. One line makes it clear this time they're comparing actual schedules.|…은 어려워요 · …라면 돼요|A day described as difficult is often a gentle refusal of that time. Listen to what comes next. A counteroffer tells you the meeting itself is welcome.|Is the lunch happening on Wednesday or Thursday?|Thursday. Hana can't do Wednesday and proposes the following day.|A polite refusal of one day can be a warm yes to another.|m,g
+다음 주 수요일에 점심 어떠세요?|How about lunch next Wednesday?|Offer a specific day for lunch next week.|다음 주 수요일|next Wednesday|You've given her a day and a meal to consider.
+수요일은 좀 어려워요.|Wednesday's a bit difficult.|Gently turn down Wednesday.|좀 어려워요|it's a bit difficult|Leave the small word for a bit in place to soften it.
+다른 날도 괜찮아요.|Another day is fine too.|Tell her another day would work.|다른 날|another day|Open the choice again without withdrawing your offer.
+목요일이라면 돼요.|Thursday would work.|Offer Thursday as a possibility.|목요일이라면|if it's Thursday|The condition is just the name of a day.
+회사 앞 국숫집에서 볼까요?|Shall we meet at the noodle place opposite work?|Suggest the noodle place by the office.|국숫집|noodle restaurant|A familiar place makes the plan easier to picture.
+네, 거기서 열두 시에 봬요.|Yes, see you there at noon.|Confirm the place and noon politely.|열두 시에|at twelve|The respectful word for meeting comes back in this goodbye.
++s10|제안해 보세요.|날짜를 제안해 보세요.|Try suggesting it / Try suggesting a date
++s18|봬요.|열두 시에 봬요.|See you / See you at twelve
+@07|You're busy on Thursday this time. Offer Friday lunchtime instead.|목요일은 좀 어려운데 금요일 점심은 어떠세요?|-|Thursday is a bit difficult. How about lunch on Friday?|A condition that changed your visit to Busan can help you arrange an ordinary lunch.

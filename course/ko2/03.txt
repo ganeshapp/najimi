@@ -1,0 +1,25 @@
+The shop behind the gate|Ask around a new neighbourhood, recognise a local shortcut and follow up on a recommendation.|The map shows a bookshop. Jisoo can see a blue gate but there's no sign. What else does she need to look for?|A tree in a courtyard. The shop is on the second floor of the house beside it.|Describe a hidden place near your home. Tell a newcomer what they'll see just before the entrance.
+# Behind the gate|A local resident has stopped to water his plants. Ask him about the map.|혹시 … 아세요? · …거든요|The word for by any chance leaves room for someone to say they don't know. To explain a slightly unusual question, give a reason with the ending you heard in the letter.|Does the resident say to cross the road?|No. Go in through the blue gate. The courtyard is on the other side of it.|A short explanation after your question can buy a moment for someone to think.|f,h
+저기요, 혹시 이 책방 아세요?|Excuse me, do you happen to know this bookshop?|Show the map and ask a stranger if he knows the bookshop.|혹시|by any chance|Leave a breath after calling for attention.
+여기까지는 잘 오셨어요.|You've made it to the right spot so far.|Reassure her that she's on track so far.|여기까지는|as far as here|The extra sound after here hints there's more to come.
+간판이 안 보여서요.|It's just that I can't see a sign.|Explain why you're asking.|간판|shop sign|The reason alone is enough when you're already holding the map.
+파란 대문으로 들어가세요.|Go in through the blue gate.|Guide her through the blue gate.|파란 대문|blue gate|The small marker after gate gives the route in.
+저 안에 나무가 있는 집이요?|That house in there with the tree?|Check if it's the house with the tree inside.|나무가 있는 집|a house with a tree|Hear the entire clue before the word house.
+네, 마당 옆집 이 층이거든요.|Yes, it's upstairs in the house next to the courtyard.|Explain that it's the second floor of the house beside the courtyard.|이 층|second floor|Floors use the same set of numbers as subway lines.
+# The stairs|The owner sees a visitor trying to open the door. There's a hand written note on it.|…는 줄 알았어요 · …더라고요|First say the situation you believed to be true. Follow it with I thought. Another ending lets you tell someone what you personally discovered.|Was the door locked or just hard to open?|It was stiff. The owner asks her to pull a little harder.|When a first impression turns out to be wrong, a little surprise sounds natural.|f,g
+오늘 문 닫은 줄 알았어요.|I thought you were closed today.|Explain your first impression about today's opening.|닫은 줄 알았어요|I thought it was closed|You already know the real answer by the time you say this.
+문이 좀 뻑뻑하죠?|The door's a bit stiff, isn't it?|Acknowledge that the door sticks.|뻑뻑하죠|it's stiff, isn't it|The two repeated sounds describe the resistance you feel.
+네, 잘 안 열리더라고요.|Yes, I found it wouldn't open easily.|Say what you discovered when you tried the door.|안 열리더라고요|I found it wouldn't open|Your own experience is the source of this report.
+조금 더 세게 당겨 보세요.|Try pulling a little harder.|Suggest pulling with a little more force.|세게|with force|The word for more goes before how hard to pull.
+아, 이제 열리네요.|Oh, now it's opening.|React as the door finally opens.|이제|now|The ending lets your listener share the moment of discovery.
+찾아오느라 고생하셨어요.|You went to some trouble finding us.|Recognise the effort it took to find the place.|고생하셨어요|you went to some trouble|This warm welcome gives credit for someone's effort.
+# Proof for Sora|On the way home Jisoo sends the photo she promised. The sign is in it after all.|…고 보니 · … 덕분에|Do something first and only then realise a detail. Keep those two events in order. To thank someone, place their contribution before thanks to.|What hid the sign from the street?|Leaves. From upstairs she could finally see it between the branches.|When the photo surprises your friend, tell the story of how you took it.|g,f
+결국 찾았어요?|Did you find it in the end?|Ask whether her search worked out.|결국|in the end|One word carries the whole search into your question.
+네, 지도 덕분에 찾았어요.|Yes, I found it thanks to the map.|Give credit to the map.|지도 덕분에|thanks to the map|The help can be a person's or a thing's.
+사진에 간판도 보이네요.|I can see the sign in the photo too.|Point out the sign in her picture.|사진에|in the photo|Use the same location marker you would for something on a wall.
+올라가고 보니 간판이 있더라고요.|Once I got upstairs I found there was a sign.|Describe what you noticed after going upstairs.|올라가고 보니|once I got upstairs|Only after going up did the situation make sense.
+아래에서는 안 보였어요?|Couldn't you see it from below?|Ask about the view from the street.|아래에서는|from below|This place is being compared with upstairs.
+나뭇잎에 가려져 있었어요.|It was hidden by the leaves.|Explain what was covering it.|나뭇잎에|by the leaves|It was already in that state when you arrived.
++s05|있는 집이요?|나무가 있는 집이요?|The house with it / The house with a tree
++s16|있더라고요.|간판이 있더라고요.|I discovered there was one / I discovered there was a sign
+@02|A friend will visit too. Say you marked the blue gate on the map in advance.|지도에 파란 대문을 표시해 뒀어요.|-|I marked the blue gate on the map.|Use the preparation from Sora's letter. This time you are the helpful local.

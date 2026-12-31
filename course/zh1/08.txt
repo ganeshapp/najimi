@@ -1,0 +1,25 @@
+A meeting on the move|Set a time, add a colleague on WeChat and explain a room change.|A meeting has moved. Listen for two times. Which one should go in your calendar?|Half past three. Three was the old plan. The half is easy to miss at the end.|Imagine a meeting moving by half an hour. Tell one colleague the new time and send another a short message about the room.
+# Watch the clock|Back at the office the next morning, Lin Yue is looking at the clock above reception.|几点？ · …点半|Name the hour, then add the word for o'clock. For half past, put half after that. Give the part of the day first so nobody arrives twelve hours early.|Is the morning meeting changing too?|No. They're only moving the afternoon meeting.|Repeat the whole new time back, especially the half.|f,h
+下午几点开会？|What time is the meeting this afternoon?|Ask when the afternoon meeting starts.|几点|what time|The question for how many comes before the word for hour.|Xiàwǔ jǐ diǎn kāihuì?|jǐ diǎn
+原来是三点。|It was originally at three.|Give the original time of three.|原来|originally|This signals the plan might have changed.|Yuánlái shì sān diǎn.|yuánlái
+现在呢？|And now?|Ask for the current plan.|现在|now|The short question from the payment stall works again.|Xiànzài ne?|xiànzài
+改到三点半了。|It's moved to three thirty.|Give the new time of half past three.|三点半|half past three|Listen to that last falling sound. It adds thirty minutes.|Gǎi dào sān diǎn bàn le.|sān diǎn bàn
+上午的会也改了吗？|Did the morning meeting change too?|Check the morning meeting as well.|上午|morning|The first sound distinguishes morning from afternoon.|Shàngwǔ de huì yě gǎi le ma?|shàngwǔ
+没有，只改了下午的。|No, just the afternoon one.|Tell her only the afternoon one changed.|只|only|A low sound before the action limits the change.|Méiyǒu, zhǐ gǎi le xiàwǔ de.|zhǐ
+# Add me|The new colleague has missed a message. Time to exchange WeChat details.|加个微信 · 发给…|The action for adding an egg can also add a contact. To send something, put the person receiving it after the little word for give.|Who is scanning whose code?|Xiao Zhang scans Lin Yue's code. This time the code is for a contact.|Say which code you mean before you hold out your phone.|h,f
+我们加个微信吧。|Let's add each other on WeChat.|Suggest exchanging WeChat contacts.|加个微信|add each other on WeChat|It's a casual way to suggest staying in touch.|Wǒmen jiā ge Wēixìn ba.|jiā ge Wēixìn
+好啊，你扫我吧。|Sure, scan mine.|Offer your own code to scan.|你扫我|you scan mine|Listen to who's doing the scanning. You comes first.|Hǎo a, nǐ sǎo wǒ ba.|nǐ sǎo wǒ
+这是你的头像吗？|Is this your profile picture?|Check you've found the right photo.|头像|profile picture|The first part means head. Here it means the picture beside a name.|Zhè shì nǐ de tóuxiàng ma?|tóuxiàng
+对，那只猫是我的。|Yes, that's my cat.|Confirm the picture and say the cat is yours.|我的|mine|After mine you can leave out cat because it's right there.|Duì, nà zhī māo shì wǒ de.|wǒ de
+我把地址发给你。|I'll send you the address.|Offer to send her the address.|发给你|send to you|The address comes early. The last three sounds tell us what happens to it.|Wǒ bǎ dìzhǐ fā gěi nǐ.|fā gěi nǐ
+收到了，谢谢你。|Got it. Thank you.|Confirm the message arrived and thank him.|收到了|received it|The same reply works for money and messages.|Shōudào le, xièxie nǐ.|shōudào le
+# A locked door|Three twenty-five. The meeting room is locked. Lin Yue gets a call from reception.|不在…了 · 换到…|For a place that no longer applies, put the negative before at and a light sound at the end. Follow it with the new location.|Is the new room on the same floor?|No. The team is moving from five to six.|A final check about time can save everyone another message.|g,f
+你们不在五楼开会了。|Your meeting is no longer on five.|Tell them they're no longer meeting on five.|不在五楼|not on the fifth floor|The negative rises before the falling sound for at.|Nǐmen bú zài wǔ lóu kāihuì le.|bú zài wǔ lóu
+换到哪里了？|Where's it moved to?|Ask which place replaces it.|换到|change to|Listen for two falls followed by the question word.|Huàn dào nǎlǐ le?|huàn dào
+六楼的小会议室。|The small meeting room on six.|Give the small room on six.|小会议室|small meeting room|Keep the floor in front of the room it describes.|Liù lóu de xiǎo huìyìshì.|xiǎo huìyìshì
+时间没变吧？|The time hasn't changed, right?|Check the time is still the same.|时间|time|This asks about the time itself. You already know the hour.|Shíjiān méi biàn ba?|shíjiān
+没变，还是三点半。|No change. Still three thirty.|Confirm half past three is still on.|还是|still|Between two choices this means or. Here there's only one time.|Méi biàn, háishi sān diǎn bàn.|háishi
+好，我跟大家说。|Okay, I'll tell everyone.|Offer to let everyone know.|大家|everyone|Put the people you're telling just before speak.|Hǎo, wǒ gēn dàjiā shuō.|dàjiā
++s11|给你。|发给你。|To you. / Send to you.
++s15|会议室。|小会议室。|Meeting room. / Small meeting room.
+@04|A colleague is coming by metro. Tell them you'll wait at exit one at half past three.|我三点半在一号口等你。|Wǒ sān diǎn bàn zài yī hào kǒu děng nǐ.|I'll wait for you at exit one at three thirty.|The time goes before the meeting place. Keep wait and the person together at the end.

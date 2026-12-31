@@ -1,0 +1,25 @@
+One lane too far|Ask for a shop, follow a route and check which entrance to use.|Back in Changning after the park, you need a supermarket. Wang Lei knows a shortcut. Does it go through the main gate?|No. He suggests the side gate.|Imagine giving directions from your own front door. Name a landmark, a turn and the place to stop.
+# Out of the compound|The apartment compound has two gates. Xiao Zhang asks his neighbour for directions.|附近有…吗？ · 离…远吗？|Start with nearby. Add there is, then name the place. A question sound at the end invites a yes or no answer.|Is the supermarket far away?|No. It's close enough to walk to.|When someone names a gate, check it before they start giving turns.|h,m
+附近有超市吗？|Is there a supermarket nearby?|Ask if there's a supermarket nearby.|附近|nearby|Two falling sounds set the area for your question.|Fùjìn yǒu chāoshì ma?|fùjìn
+有，出门就到。|Yes, just outside.|Say there is one right outside.|出门|go out the door|The word for out came last at the metro. Here it comes before door.|Yǒu, chū mén jiù dào.|chū mén
+离这里远吗？|Is it far from here?|Check the distance from here.|远|far|Let this low sound carry the question.|Lí zhèlǐ yuǎn ma?|yuǎn
+不远，走过去吧。|It's close. Walk over.|Say it isn't far and suggest walking.|走过去|walk over|You hear walking first, then the direction away from here.|Bù yuǎn, zǒu guòqu ba.|zǒu guòqu
+从大门出去吗？|Do I go out the main gate?|Check if you should use the main gate.|大门|main gate|Literally the big gate. Listen for big before gate.|Cóng dàmén chūqu ma?|dàmén
+从侧门出去。|Go out the side gate.|Send him out the side gate.|侧门|side gate|One new syllable changes the gate.|Cóng cèmén chūqu.|cèmén
+# The plane trees|The pavement is shady under the plane trees. The corner shop is open. Auntie Chen is putting out fruit.|一直走 · 往左拐|Keep the action at the end of a direction. First give the landmark, then the way to turn. You'll often hear just the direction repeated.|Is the turn at the first lane or the second?|The second. Xiao Zhang nearly takes the first.|In Shanghai, listen out for the word for a lane. It turns up in ordinary addresses too.|h,g
+阿姨，请问超市怎么走？|Excuse me, Auntie. How do I get to the supermarket?|Address an older shopkeeper warmly and ask the way.|怎么走|how to get there|Auntie can be a friendly way of addressing an older woman here.|Āyí, qǐngwèn chāoshì zěnme zǒu?|zěnme zǒu
+一直往前走。|Go straight ahead.|Send him straight ahead.|往前|forward|The rising sound for forward sits before walk.|Yìzhí wǎng qián zǒu.|wǎng qián
+到路口呢？|And at the intersection?|Ask what to do at the crossing.|路口|intersection|The question ending for and you works after a place too.|Dào lùkǒu ne?|lùkǒu
+往左拐。|Turn left.|Tell him to turn left.|左|left|Picture your left hand. Say the direction before turn.|Wǎng zuǒ guǎi.|zuǒ
+第一条弄堂吗？|The first lane?|Check whether it's the first lane.|弄堂|lane|In this Shanghai word for a lane, the first syllable starts with an L sound.|Dì yī tiáo lòngtáng ma?|lòngtáng
+第二条，别走过了。|The second. Don't go past it.|Correct him and warn him not to walk past.|第二条|the second one|Put the order marker before two. Use the same two as in twenty.|Dì èr tiáo, bié zǒu guò le.|dì èr tiáo
+# Looking for the entrance|The supermarket sign is above a row of shops. You can see a bakery and a pharmacy.|在…旁边 · 在…右边|To place one thing beside another, start with the landmark. Add the sound for beside or the words for on the right. Keep the order even when you ask a question.|Which shop is next to the entrance?|The bakery. The pharmacy is across the road.|Point as you practise. Your hand can remember the direction with you.|h,f
+入口在哪里？|Where's the entrance?|Ask a passer-by where the entrance is.|入口|entrance|The first sound means entering. Compare it with going out at the station.|Rùkǒu zài nǎlǐ?|rùkǒu
+在面包店旁边。|It's next to the bakery.|Locate it beside the bakery.|旁边|beside|You hear the shop first and beside last.|Zài miànbāodiàn pángbiān.|pángbiān
+药店旁边吗？|Next to the pharmacy?|Check whether you heard pharmacy.|药店|pharmacy|The last syllable means shop. Listen for what it sells.|Yàodiàn pángbiān ma?|yàodiàn
+不是，药店在对面。|No, the pharmacy is opposite.|Correct the guess and point across.|对面|opposite|That's the same opposite you heard between platforms.|Bú shì, yàodiàn zài duìmiàn.|duìmiàn
+哦，在面包店右边。|Oh, to the right of the bakery.|Say you've spotted it to the right of the bakery.|右边|on the right|Right falls sharply. Left dips low.|Ò, zài miànbāodiàn yòubian.|yòubian
+对，就是那里。|Yes, right there.|Confirm the exact spot.|那里|there|The little sound before is makes the location exact.|Duì, jiù shì nàlǐ.|nàlǐ
++s07|怎么走？|超市怎么走？|How do I get there? / How do I get to the supermarket?
++s14|旁边。|面包店旁边。|Beside it. / Beside the bakery.
+@04|Your neighbour is still looking for you. Tell him you'll wait at the supermarket entrance.|我在超市入口等你。|Wǒ zài chāoshì rùkǒu děng nǐ.|I'll wait for you at the supermarket entrance.|Keep the promise from the station. Trade the tree for the entrance.

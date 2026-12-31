@@ -1,0 +1,662 @@
+{
+  "01": [
+    {
+      "id": "s03",
+      "question": "How far has Jisoo got with the unpacking?",
+      "choices": [
+        "There are things left to unpack.",
+        "She's finished the last box.",
+        "She hasn't brought her bags yet."
+      ],
+      "why": "아직 다 못 means she hasn't managed to finish everything yet. It allows for some progress."
+    },
+    {
+      "id": "s12",
+      "question": "How does Minsu know the photo is on the wall?",
+      "choices": [
+        "He's passing on what he heard.",
+        "He hung it there himself.",
+        "He's guessing where it might go."
+      ],
+      "why": "걸었대요 carries someone else's report. 벌써 adds that it's up already."
+    }
+  ],
+  "02": [
+    {
+      "id": "s04",
+      "question": "Having opened one envelope today, when can you open another?",
+      "choices": [
+        "Next month",
+        "Tomorrow",
+        "Next week"
+      ],
+      "why": "한 달에 sets the pace at a month. 하나씩만 limits it to one each time."
+    },
+    {
+      "id": "s16",
+      "question": "Why did Sora mark the shop on the map?",
+      "choices": [
+        "She thought Jisoo might walk straight past it.",
+        "She wanted Jisoo to skip it.",
+        "She knew Jisoo had already visited."
+      ],
+      "why": "지나칠까 봐요 gives a worry that led to taking a precaution."
+    }
+  ],
+  "03": [
+    {
+      "id": "s07",
+      "question": "What has surprised the visitor at the door?",
+      "choices": [
+        "The shop is open after all.",
+        "The shop has closed for good.",
+        "It's the wrong shop."
+      ],
+      "why": "문 닫은 줄 알았어요 describes what she thought before finding out otherwise."
+    },
+    {
+      "id": "s10",
+      "question": "The door won't budge. What should you try next?",
+      "choices": [
+        "Pull a little harder.",
+        "Push with both hands.",
+        "Turn the handle more slowly."
+      ],
+      "why": "당겨 보세요 suggests trying a pull. 조금 더 세게 tells you to use a bit more force."
+    }
+  ],
+  "04": [
+    {
+      "id": "s09",
+      "question": "What's the downside of the quicker route?",
+      "choices": [
+        "There's a hill.",
+        "It's a longer walk.",
+        "You have to take a bus."
+      ],
+      "why": "대신 introduces the trade. You gain time but encounter an 언덕, a hill."
+    },
+    {
+      "id": "s16",
+      "question": "What changed as Jisoo kept walking?",
+      "choices": [
+        "She started going to bed early.",
+        "She decided to stop her walks.",
+        "She started getting home later."
+      ],
+      "why": "걷다 보니 sets up what happened over time. 일찍 자게 됐어요 gives the new bedtime habit."
+    }
+  ],
+  "05": [
+    {
+      "id": "s05",
+      "question": "Who should Jisoo ask if she needs the owner?",
+      "choices": [
+        "Yuna's older sister",
+        "Yuna herself",
+        "Yuna's younger sister"
+      ],
+      "why": "언니 is the word a woman uses here for her older sister."
+    },
+    {
+      "id": "s17",
+      "question": "How is the host treating a hesitant response?",
+      "choices": [
+        "There's no pressure to say yes.",
+        "An immediate answer is required.",
+        "The invitation has been withdrawn."
+      ],
+      "why": "부담 갖지 마세요 reassures the listener that they needn't feel obliged."
+    }
+  ],
+  "06": [
+    {
+      "id": "s07",
+      "question": "What happened by the water?",
+      "choices": [
+        "She nearly fell in.",
+        "She fell in and climbed back out.",
+        "She was about to dive in on purpose."
+      ],
+      "why": "빠질 뻔했어요 describes a close call. The fall into the water didn't happen."
+    },
+    {
+      "id": "s18",
+      "question": "Which kind of picture does the speaker like best?",
+      "choices": [
+        "One caught by accident",
+        "One with a carefully rehearsed pose",
+        "One she plans to take later"
+      ],
+      "why": "우연히 means by chance. 제일 좋아요 makes this the favourite."
+    }
+  ],
+  "07": [
+    {
+      "id": "s06",
+      "question": "How much of the shift has Minsu agreed to cover?",
+      "choices": [
+        "The morning only",
+        "The whole day",
+        "Any time after lunch"
+      ],
+      "why": "오전만이라면 sets a firm limit on his yes. It works if it's just the morning."
+    },
+    {
+      "id": "s17",
+      "question": "What do the friends still need to do after the event?",
+      "choices": [
+        "Choose a new date",
+        "Collect someone from the event",
+        "Cancel a confirmed second visit"
+      ],
+      "why": "날짜 다시 잡아요 is an invitation to set a date again. 끝나면 says when to do that."
+    }
+  ],
+  "08": [
+    {
+      "id": "s08",
+      "question": "How certain is the speaker that the meal invitation was just a greeting?",
+      "choices": [
+        "It's one possibility.",
+        "It's definitely just a greeting.",
+        "He rules that out completely."
+      ],
+      "why": "일 수도 leaves room for another reading. The invitation could still be genuine."
+    },
+    {
+      "id": "s16",
+      "question": "Which reply would move the plan forward on the day offered?",
+      "choices": [
+        "How about noon on Thursday?",
+        "Great, see you Wednesday.",
+        "So Thursday is definitely out."
+      ],
+      "why": "목요일이라면 돼요 offers Thursday as the day that works."
+    }
+  ],
+  "09": [
+    {
+      "id": "s08",
+      "question": "How has the heat of the noodles changed?",
+      "choices": [
+        "They're milder now.",
+        "They're hotter now.",
+        "They're exactly as spicy."
+      ],
+      "why": "예전에 비해 compares with before. 덜 매워요 brings the heat down."
+    },
+    {
+      "id": "s11",
+      "question": "Someone suggests the broth needs more seasoning. What does this reply imply?",
+      "choices": [
+        "It tastes right to this person as it is.",
+        "Everyone finds it too bland.",
+        "This person wants more seasoning."
+      ],
+      "why": "제 입에는 limits the judgement to one person's taste. 딱 맞아요 means it's just right."
+    }
+  ],
+  "10": [
+    {
+      "id": "s03",
+      "question": "Why did Junho give the speaker a tour?",
+      "choices": [
+        "He mistook her for a new hire.",
+        "He knew she was training him.",
+        "She had asked for a tour in advance."
+      ],
+      "why": "신입인 줄 알고 gives the mistaken assumption behind his helpful gesture."
+    },
+    {
+      "id": "s16",
+      "question": "What did Junho later discover about Hana?",
+      "choices": [
+        "She was in charge of his training.",
+        "She had just joined his class.",
+        "She was visiting from another company."
+      ],
+      "why": "알고 보니 introduces a discovery. 제 교육 담당자 is the person responsible for training him."
+    }
+  ],
+  "11": [
+    {
+      "id": "s12",
+      "question": "Which ticket would match the pool clerk's suggestion?",
+      "choices": [
+        "A day pass",
+        "A monthly membership",
+        "A course of lessons"
+      ],
+      "why": "일일권 covers one day. 끊으시면 돼요 tells the visitor what to get."
+    },
+    {
+      "id": "s18",
+      "question": "Has the swimmer decided to sign up for a month?",
+      "choices": [
+        "She wants one more try first.",
+        "She's already paid for the month.",
+        "She's decided never to go back."
+      ],
+      "why": "한 번 더 means once more. The unfinished thought after 해 보고요 puts the decision off until then."
+    }
+  ],
+  "12": [
+    {
+      "id": "s04",
+      "question": "What does the speaker concede about the station?",
+      "choices": [
+        "It's busy, though people are in a hurry.",
+        "It's almost empty during the day.",
+        "Everyone has plenty of time to look."
+      ],
+      "why": "많기는 해요 accepts the point about numbers. 그런데 leads into the reservation about people being busy."
+    },
+    {
+      "id": "s15",
+      "question": "How will they decide if the pictures are visible from the seats?",
+      "choices": [
+        "Sit down and try it themselves.",
+        "Ask the station to decide for them.",
+        "Make a decision before going there."
+      ],
+      "why": "직접 means personally. 앉아 보고 puts trying the seats before the decision."
+    }
+  ],
+  "13": [
+    {
+      "id": "s03",
+      "question": "What change between the two friends is being proposed?",
+      "choices": [
+        "Speaking casually to each other",
+        "Giving each other space to be quiet",
+        "Using more formal titles"
+      ],
+      "why": "말 놓을까요 asks about switching to informal speech. 괜찮으면 leaves the other person a choice."
+    },
+    {
+      "id": "s15",
+      "question": "You've just been handed a membership card. What should you do?",
+      "choices": [
+        "Check the name on the back.",
+        "Write a new name on the front.",
+        "Hand it back without looking."
+      ],
+      "why": "뒤에 points to the back. 이름 한번 확인해 주세요 asks for a quick check of the name."
+    }
+  ],
+  "14": [
+    {
+      "id": "s05",
+      "question": "Why did the group photo turn out blurry?",
+      "choices": [
+        "Everyone jumped together.",
+        "Everyone forgot to jump.",
+        "Only the photographer jumped."
+      ],
+      "why": "다 같이 means all together. 뛰는 바람에 links the jump to an unintended result."
+    },
+    {
+      "id": "s14",
+      "question": "You've asked to share a photo with Minsu. Who has permission to receive it?",
+      "choices": [
+        "Minsu alone",
+        "The whole group including Minsu",
+        "Anyone except Minsu"
+      ],
+      "why": "The little 만 in 그분한테만 restricts the audience to that one person."
+    }
+  ],
+  "15": [
+    {
+      "id": "s05",
+      "question": "A friend has had a setback. What would meet her request right now?",
+      "choices": [
+        "Give her time to talk.",
+        "Start calling other venues.",
+        "Explain what she did wrong."
+      ],
+      "why": "지금은 means for now. 그냥 들어 주시면 asks for someone simply to listen."
+    },
+    {
+      "id": "s16",
+      "question": "How far should you go when you call the library?",
+      "choices": [
+        "Just make an enquiry.",
+        "Confirm the booking.",
+        "Announce a final decision."
+      ],
+      "why": "문의 means an enquiry. 만 limits the request to asking for information."
+    }
+  ],
+  "16": [
+    {
+      "id": "s05",
+      "question": "What is the neighbour still uncertain about?",
+      "choices": [
+        "Whether water is leaking from above",
+        "Whether she noticed it last night",
+        "Whether she needs to wait until tomorrow"
+      ],
+      "why": "어젯밤부터 gives a definite starting point. 것 같아서요 marks the suspected cause as a guess."
+    },
+    {
+      "id": "s17",
+      "question": "When should someone be ready to let the repair person in?",
+      "choices": [
+        "At half past six",
+        "At six sharp",
+        "At half past seven"
+      ],
+      "why": "여섯 시 gives six o'clock and 반 adds half an hour."
+    }
+  ],
+  "17": [
+    {
+      "id": "s06",
+      "question": "What part of the delivery address is different?",
+      "choices": [
+        "Only the floor",
+        "Only the recipient's name",
+        "Only the street"
+      ],
+      "why": "층 means floor. The attached 만 rules out other differences."
+    },
+    {
+      "id": "s14",
+      "question": "You've offered to bring a package upstairs. What is the reply telling you?",
+      "choices": [
+        "No need to make a special trip.",
+        "Bring it up immediately.",
+        "Take it to a different building."
+      ],
+      "why": "일부러 suggests going out of your way. 필요 없어요 releases you from that effort."
+    }
+  ],
+  "18": [
+    {
+      "id": "s09",
+      "question": "What does the buyer want to know about the bike?",
+      "choices": [
+        "Whether the saddle can go lower",
+        "Whether the price includes a new saddle",
+        "Whether the saddle has a scratch"
+      ],
+      "why": "안장 is the saddle. 더 낮출 수 있나요 asks whether it can be lowered further."
+    },
+    {
+      "id": "s12",
+      "question": "After a buyer offers fifty thousand won, what does the seller propose?",
+      "choices": [
+        "Fifty-five thousand won",
+        "Fifty thousand won exactly",
+        "Forty-five thousand won"
+      ],
+      "why": "오만 is fifty thousand. 오천 adds another five thousand to the counteroffer."
+    }
+  ],
+  "19": [
+    {
+      "id": "s02",
+      "question": "The group is heading to a second place. What is this colleague doing?",
+      "choices": [
+        "Heading home ahead of the others",
+        "Going ahead to reserve seats",
+        "Waiting for everyone to leave together"
+      ],
+      "why": "At the end of an evening, 먼저 들어갈게요 is a familiar way to excuse yourself and go home."
+    },
+    {
+      "id": "s16",
+      "question": "Which drink should the server bring?",
+      "choices": [
+        "Sparkling water",
+        "A beer and a glass of water",
+        "Beer alone"
+      ],
+      "why": "대신 makes the swap clear. 탄산수 replaces the beer."
+    }
+  ],
+  "20": [
+    {
+      "id": "s03",
+      "question": "Which date does the speaker gently suggest checking against the poster?",
+      "choices": [
+        "June fifth",
+        "May fifth",
+        "June sixth"
+      ],
+      "why": "유월 is June and 오일 is the fifth day. 알고 있는데요 presents it as the speaker's understanding."
+    },
+    {
+      "id": "s15",
+      "question": "Where should the correction go?",
+      "choices": [
+        "In the group chat",
+        "On the library door",
+        "In a private message to the printer"
+      ],
+      "why": "단체방에 names the audience. 정정 공지 tells you it's a correction to a previous notice."
+    }
+  ],
+  "21": [
+    {
+      "id": "s08",
+      "question": "How is Jisoo feeling about her move?",
+      "choices": [
+        "She likes it here and still thinks of Seoul.",
+        "She's stopped thinking about Seoul entirely.",
+        "She dislikes everything about her new home."
+      ],
+      "why": "좋으면서도 lets two feelings coexist. Liking a new place leaves room for memories of the old one."
+    },
+    {
+      "id": "s12",
+      "question": "What would be most helpful to this friend right now?",
+      "choices": [
+        "Stay by her side.",
+        "Give her a list of solutions.",
+        "Leave her alone for the evening."
+      ],
+      "why": "옆에만 means just beside me. 있어 줘 makes a small request for company."
+    }
+  ],
+  "22": [
+    {
+      "id": "s01",
+      "question": "Which reply answers Yuna's mother's local greeting?",
+      "choices": [
+        "Yes, I had breakfast.",
+        "Yes, I packed my bags.",
+        "Yes, I can cook dinner."
+      ],
+      "why": "밥 묵었나 is a familiar local way of asking if someone has eaten. It can be a warm way to check in."
+    },
+    {
+      "id": "s18",
+      "question": "What does Jisoo do with expressions from the local dialect for now?",
+      "choices": [
+        "She listens to them.",
+        "She uses them in every conversation.",
+        "She avoids hearing them."
+      ],
+      "why": "듣기만 limits her activity to listening. 아직은 leaves room for a change later."
+    }
+  ],
+  "23": [
+    {
+      "id": "s10",
+      "question": "You're looking after a plant. What should trigger watering?",
+      "choices": [
+        "The soil has dried out.",
+        "It's the same time every morning.",
+        "The first flower has opened."
+      ],
+      "why": "흙이 마를 때 means when the soil dries. 만 makes that the only condition."
+    },
+    {
+      "id": "s16",
+      "question": "A neighbour credits Minsu for the flowers. How does he respond?",
+      "choices": [
+        "He downplays his part.",
+        "He asks to be paid.",
+        "He says he never watered them."
+      ],
+      "why": "물만 한 번 gives the sense of one small act. He watered the plant just once."
+    }
+  ],
+  "24": [
+    {
+      "id": "s12",
+      "question": "What does the visitor wish she'd done before moving?",
+      "choices": [
+        "Taken a photo as a keepsake",
+        "Left her camera behind",
+        "Thrown away the photos"
+      ],
+      "why": "찍을 걸 그랬네요 expresses regret about a missed chance. 사진이라도 means even just a photo."
+    },
+    {
+      "id": "s17",
+      "question": "What happened to the photograph when the exhibition was being planned?",
+      "choices": [
+        "It almost got left out.",
+        "It was definitely removed.",
+        "The speaker nearly forgot to take it."
+      ],
+      "why": "하마터면 and 뺄 뻔했어요 frame a close call. Removing the picture was a possibility that passed."
+    }
+  ],
+  "25": [
+    {
+      "id": "s06",
+      "question": "What has Junho offered to do about the weekend shift?",
+      "choices": [
+        "Cover it for someone else",
+        "Ask someone to cover his own shift",
+        "Cancel everyone's shifts"
+      ],
+      "why": "대신 서 주다 means to stand in for someone on duty. 준대요 passes on the offer."
+    },
+    {
+      "id": "s16",
+      "question": "When should Jisoo expect the message with the train time?",
+      "choices": [
+        "As soon as the ticket is booked",
+        "Just before Minsu buys the ticket",
+        "After the train arrives"
+      ],
+      "why": "예매하자마자 makes booking the trigger for sending the message."
+    }
+  ],
+  "26": [
+    {
+      "id": "s02",
+      "question": "What's left on this train?",
+      "choices": [
+        "Standing room only",
+        "Window seats only",
+        "No tickets at all"
+      ],
+      "why": "입석 is a standing ticket. 밖에 없어요 leaves that single option available."
+    },
+    {
+      "id": "s15",
+      "question": "Which seat best meets this request?",
+      "choices": [
+        "An aisle seat for easy access",
+        "A window seat for the view",
+        "A middle seat near friends"
+      ],
+      "why": "통로 쪽 specifies the aisle. 일어나기 편하게 gives the reason, so it's easy to get up."
+    }
+  ],
+  "27": [
+    {
+      "id": "s04",
+      "question": "What is the host asking the visitor to bring?",
+      "choices": [
+        "Nothing extra",
+        "A dish to share",
+        "A gift for the house"
+      ],
+      "why": "몸만 오세요 means just bring yourself. It's a way of easing the pressure on a guest."
+    },
+    {
+      "id": "s15",
+      "question": "A customer has bought two loaves. Which should you slice?",
+      "choices": [
+        "Only the one for eating now",
+        "Both loaves",
+        "Only the one to save for later"
+      ],
+      "why": "지금 먹을 것 identifies the one to eat now. 만 limits the slicing to that loaf."
+    }
+  ],
+  "28": [
+    {
+      "id": "s10",
+      "question": "Which position matches the directions?",
+      "choices": [
+        "Bakery behind you, look left.",
+        "Face the bakery, look left.",
+        "Bakery behind you, look right."
+      ],
+      "why": "등지고 puts the landmark behind your back. 왼쪽 tells you to look left from there."
+    },
+    {
+      "id": "s16",
+      "question": "What's the joke when the friends meet at the station?",
+      "choices": [
+        "She looks happier to see the bread than him.",
+        "He recognises her only by her bread.",
+        "She has forgotten to buy him bread."
+      ],
+      "why": "저보다 compares the bread with the speaker himself. 반갑죠 playfully asks who gets the warmer welcome."
+    }
+  ],
+  "29": [
+    {
+      "id": "s10",
+      "question": "How should you add the salted shrimp to the soup?",
+      "choices": [
+        "A little at a time",
+        "All in one go",
+        "Leave it out entirely"
+      ],
+      "why": "조금씩 breaks the amount into small additions. 넣어 보세요 suggests giving it a try."
+    },
+    {
+      "id": "s14",
+      "question": "A friend offers to buy lunch. What does the reply propose?",
+      "choices": [
+        "Everyone pays for their own meal.",
+        "The speaker pays for everyone.",
+        "The friend should cover the whole bill."
+      ],
+      "why": "각자 means each person individually. 내요 makes that a suggestion about paying."
+    }
+  ],
+  "30": [
+    {
+      "id": "s04",
+      "question": "What gives Jisoo away before the owner even sees her?",
+      "choices": [
+        "The sound of her footsteps",
+        "Her voice on the phone",
+        "The way she opens the gate"
+      ],
+      "why": "발소리 is the sound of footsteps. 만 들어도 tells you that just hearing them is enough."
+    },
+    {
+      "id": "s17",
+      "question": "How specific do the friends need to be about the meeting point now?",
+      "choices": [
+        "They can simply say their usual spot.",
+        "They need a new map each time.",
+        "They still have to pick a place."
+      ],
+      "why": "늘 가던 데 refers to somewhere familiar from shared visits. 만나면 되겠네요 suggests that meeting there will do."
+    }
+  ]
+}

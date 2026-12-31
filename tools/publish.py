@@ -1,0 +1,133 @@
+"""Upload only the reviewed Najimi audio ZIPs. No checkout or catalogue edits."""
+
+import argparse
+import hashlib
+import json
+import subprocess
+import time
+from pack import PACKS, TAG, read, validate_archive
+
+REPO = "ganeshapp/najimi-assets"
+GH = ["gh", "--repo", REPO]
+NOTES = """Shanghai • Mandarin Level 1 and Busan • Korean Level 2.
+
+Each of the 60 lessons is a separate ZIP. Download in [Najimi](https://github.com/ganeshapp/najimi/releases/latest) or import a ZIP from a lesson’s menu. You can practise the conversation and take a quick review using the same recording.
+
+[Lesson guide, including Korean Level 1](https://github.com/ganeshapp/najimi-assets)
+
+Made by [gapp](https://www.gapp.in)."""
+
+
+def release(current=None, *, wait_for_assets=False, wait_for_public=False, wait_for_draft=False):
+    base = "repos/" + REPO + "/releases"
+    for delay in (0, 2, 4, 8, 16):
+        time.sleep(delay)
+        target = base + ("/" + str(current["id"]) if current else "?per_page=100")
+        data = json.loads(
+            subprocess.check_output(["gh", "api", target, "-H", "Cache-Control: no-cache"])
+        )
+        entry = data if current else next((r for r in data if r["tag_name"] == TAG), None)
+        if not entry:
+            if wait_for_draft:
+                continue
+            return None
+        assert entry["tag_name"] == TAG
+        if wait_for_public and entry["draft"]:
+            continue
+        if len(entry["assets"]) < wait_for_assets:
+            continue
+        return entry
+    raise RuntimeError("GitHub has not returned the expected release state")
+
+
+def check(local, item, draft):
+    assert item["state"] == "uploaded" and item["size"] == local["downloadBytes"]
+    assert item["digest"] == "sha256:" + local["sha256"], item["name"]
+    if not draft:
+        assert item["browser_download_url"] == local["url"]
+
+
+def anonymous(p):
+    data = subprocess.check_output(
+        [
+            "/usr/bin/curl",
+            "--disable",
+            "-fsSL",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--connect-timeout",
+            "20",
+            "--max-time",
+            "180",
+            "--retry",
+            "3",
+            "--user-agent",
+            "Najimi-archive-check",
+            p["url"],
+        ]
+    )
+    assert len(data) == p["downloadBytes"] and hashlib.sha256(data).hexdigest() == p["sha256"]
+    print("Anonymous download verified", p["id"], len(data), flush=True)
+
+
+def main(action):
+    names = [f"{t}-{n:02}" for n in range(1, 31) for t in ("zh1", "ko2")]
+    packs = [
+        read(PACKS / (key + ".json"))["pack"] for key in names if (PACKS / (key + ".json")).exists()
+    ]
+    assert packs
+    assert action == "upload" or [p["id"] for p in packs] == names
+    expected = {p["id"] + "-r1.zip": p for p in packs}
+    if action in ("upload", "publish"):
+        for name, p in expected.items():
+            validate_archive(p, PACKS / name)
+    r = release()
+    if r is None and action == "upload":
+        subprocess.run(
+            GH
+            + [
+                "release",
+                "create",
+                TAG,
+                "--title",
+                "Najimi · Shanghai and Busan",
+                "--draft",
+                "--notes",
+                NOTES,
+            ],
+            check=True,
+        )
+        r = release(wait_for_draft=True)
+    assert r, "Missing Najimi release"
+    existing = {a["name"]: a for a in r["assets"]}
+    assert existing.keys() <= expected.keys()
+    for name, p in expected.items():
+        if name in existing:
+            check(p, existing[name], r["draft"])
+        else:
+            assert action == "upload" and r["draft"], name
+            print("Uploading", name, flush=True)
+            subprocess.run(GH + ["release", "upload", TAG, str(PACKS / name)], check=True)
+    r = release(r, wait_for_assets=len(expected))
+    assert len(r["assets"]) == len(expected)
+    for item in r["assets"]:
+        check(expected[item["name"]], item, r["draft"])
+    print(len(expected), "GitHub archive digests verified", flush=True)
+    if action == "publish" and r["draft"]:
+        subprocess.run(GH + ["release", "edit", TAG, "--draft=false"], check=True)
+        r = release(r, wait_for_public=True)
+    if action in ("publish", "verify"):
+        assert not r["draft"]
+        for item in r["assets"]:
+            check(expected[item["name"]], item, False)
+        for p in (packs[0], packs[1], packs[-2], packs[-1]):
+            anonymous(p)
+        print(r["html_url"])
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("action", choices=("upload", "publish", "verify"))
+    main(parser.parse_args().action)

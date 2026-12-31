@@ -1,0 +1,25 @@
+Whose code is it?|Buy fruit, understand a price and handle a phone payment that stalls.|Auntie Chen has put a crate of peaches by the door. Listen for the difference between buying and selling. Who wants to buy?|Xiao Zhang does. The sound for buying dips low. Selling has a sharp downward stroke.|Imagine a purchase at a street stall. Ask how much, name an amount, then find out who scans the code.
+# Peaches by the door|You've come back past the corner shop with an empty shopping bag. The peaches smell wonderful.|买 · 卖 · 多少钱一斤？|Buying and selling have the same consonant and vowel. The tones tell you which side of the counter you're on. Listen to the shopkeeper say selling, then try buying.|Is the price for a single peach?|No. It's for a unit of weight, half a kilo here.|Listen for the word after the price. It tells you what that amount gets you.|h,g
+陈阿姨，您卖水吗？|Auntie Chen, do you sell water?|Ask Auntie Chen politely if she sells water.|卖|sell|Start high and drop decisively on sell.|Chén āyí, nín mài shuǐ ma?|mài
+卖，在里面。|Yes, it's inside.|Confirm that you sell it and point inside.|里面|inside|You can answer by repeating the action from the question.|Mài, zài lǐmian.|lǐmian
+我还想买桃子。|I'd also like to buy peaches.|Add peaches to your shopping list.|买|buy|Keep buy low. Hear how it differs from sell.|Wǒ hái xiǎng mǎi táozi.|mǎi
+这种甜。|This kind is sweet.|Recommend this sweet variety.|甜|sweet|Let your voice rise gently on sweet.|Zhè zhǒng tián.|tián
+多少钱一斤？|How much for half a kilo?|Find out the price per half kilo.|一斤|half a kilo|At this stall the unit of weight is a jin, half a kilo.|Duōshao qián yì jīn?|yì jīn
+八块钱一斤。|Eight yuan per half kilo.|Give the price as eight per half kilo.|八块钱|eight yuan|Eight stays high. Then drop on the casual word for yuan.|Bā kuài qián yì jīn.|bā kuài qián
+# Which phone moves?|Two phones come out at the counter. One will show a code and the other will scan it.|我扫你 · 你扫我|Keep the person doing the action first. After scan, name the other person. Here each person stands for the code on their phone.|Does Xiao Zhang need to open the camera to scan?|No. He's showing his payment code for Auntie Chen to scan.|Imagine passing the action from one side of the counter to the other.|g,h
+要多少？|How much would you like?|Ask how much fruit to weigh.|多少|how much|The missing word for money makes this a question about amount.|Yào duōshao?|duōshao
+来一斤，再来一瓶水。|Half a kilo, and a bottle of water too.|Order half a kilo and add one bottle of water.|一瓶水|one bottle of water|Put the bottle between one and water.|Lái yì jīn, zài lái yì píng shuǐ.|yì píng shuǐ
+一共十块。|Ten yuan altogether.|Give the total as ten.|一共|altogether|Use the same beginning as the breakfast bill.|Yígòng shí kuài.|yígòng
+我扫你还是你扫我？|Do I scan you or do you scan me?|Find out who should scan whose code.|还是|or, in a question|Say both possibilities with or between them. No extra question sound needed.|Wǒ sǎo nǐ háishi nǐ sǎo wǒ?|háishi
+我扫你。|I'll scan you.|Volunteer to do the scanning.|扫|scan|The action has a low tone. Give the last word room too.|Wǒ sǎo nǐ.|sǎo
+好，这是付款码。|Okay, here's my payment code.|Show your payment code.|付款码|payment code|Listen for the low sound for code at the end.|Hǎo, zhè shì fùkuǎnmǎ.|fùkuǎnmǎ
+# A quiet scanner|There's no beep. The shopkeeper looks at her screen while you check yours.|…了吗？ · 还没…|Put the two light sounds for yet at the end of a question about a finished action. For a negative answer, put not yet before the action itself.|Does the customer need to pay twice?|No. The payment finally arrives while they're checking.|Give the other person a second to check before doing anything again.|h,g
+付好了吗？|Did the payment go through?|Check whether the payment is complete.|付好了|finished paying|The sound for good can mark an action as finished.|Fù hǎo le ma?|fù hǎo le
+还没收到。|I haven't received it yet.|Say it hasn't come through yet.|收到|receive|The final falling sound suggests it reached you.|Hái méi shōudào.|shōudào
+要再付一次吗？|Should I pay again?|Ask whether to pay again.|一次|once|Put again before pay and once after it.|Yào zài fù yí cì ma?|yí cì
+等一下，我看看。|Wait a moment. Let me check.|Ask for a moment to check.|看看|take a look|Repeat look with a lighter second sound for a quick check.|Děng yíxià, wǒ kànkan.|kànkan
+现在呢？|How about now?|Ask whether anything has changed now.|现在|now|The question you handed back in the office works with time too.|Xiànzài ne?|xiànzài
+收到了，正好十块。|Got it. Exactly ten yuan.|Confirm receipt of exactly ten.|正好|exactly|Now the light ending after receive tells us it's done.|Shōudào le, zhènghǎo shí kuài.|zhènghǎo
++s08|水。|一瓶水。|Water. / A bottle of water.
++s15|一次吗？|付一次吗？|Once? / Pay once?
+@05|The shop has run out of water. Ask if there's another supermarket nearby.|附近还有超市吗？|Fùjìn hái yǒu chāoshì ma?|Is there another supermarket nearby?|Insert the small word for more just before there is. The rest of yesterday's question stays put.

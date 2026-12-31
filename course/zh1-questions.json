@@ -1,0 +1,662 @@
+{
+  "01": [
+    {
+      "id": "s08",
+      "question": "You asked if she speaks English. What does she want to hear now?",
+      "choices": [
+        "How much English you speak",
+        "Where the meeting is",
+        "How to spell your name"
+      ],
+      "why": "She answers “a little”, then turns your question back to you with 你呢."
+    },
+    {
+      "id": "s16",
+      "question": "Your colleague says this in the middle of your directions. What would help?",
+      "choices": [
+        "Say the directions more slowly",
+        "Repeat just the street name louder",
+        "Write down your name"
+      ],
+      "why": "慢一点 asks you to slow down a little. It says nothing about volume."
+    }
+  ],
+  "02": [
+    {
+      "id": "s05",
+      "question": "You have a finger on the lift buttons. What should you say back?",
+      "choices": [
+        "The floor you're going to",
+        "The day you moved in",
+        "The number of bags you have"
+      ],
+      "why": "After naming the fifth floor, the speaker asks 你呢. The topic is still floors."
+    },
+    {
+      "id": "s09",
+      "question": "Which reply confirms the neighbour's guess?",
+      "choices": [
+        "Yes, I moved in yesterday.",
+        "Yes, I live on the sixth floor.",
+        "Yes, the lift is new."
+      ],
+      "why": "新来的 describes a person who has just arrived. 吧 makes it a friendly guess."
+    }
+  ],
+  "03": [
+    {
+      "id": "s09",
+      "question": "You're adding chilli to two pancakes. How many get it?",
+      "choices": [
+        "One",
+        "Both",
+        "Neither"
+      ],
+      "why": "Listen for 不 in the second half. It changes the order for the second pancake."
+    },
+    {
+      "id": "s16",
+      "question": "The customer handed over twenty yuan. What happens now?",
+      "choices": [
+        "They get four yuan back.",
+        "They owe four yuan more.",
+        "They get sixteen yuan back."
+      ],
+      "why": "At the till, 找您 introduces change going back to the customer. 四 is four."
+    }
+  ],
+  "04": [
+    {
+      "id": "s02",
+      "question": "You hear this before boarding. What should you check?",
+      "choices": [
+        "The direction of travel",
+        "The cost of a ticket",
+        "The number of seats left"
+      ],
+      "why": "反 signals the opposite direction. Check the destination before stepping on."
+    },
+    {
+      "id": "s10",
+      "question": "Where should you get off if you follow this advice?",
+      "choices": [
+        "At the third stop from here",
+        "At the very next stop",
+        "Three stops after the next one"
+      ],
+      "why": "再坐三站 means to stay on for three more stops, counting from now."
+    }
+  ],
+  "05": [
+    {
+      "id": "s06",
+      "question": "Your walk starts inside a residential compound. Which way out?",
+      "choices": [
+        "Through the side gate",
+        "Through the main gate",
+        "Through the shop entrance"
+      ],
+      "why": "侧 means side. 出去 takes you from inside to outside."
+    },
+    {
+      "id": "s16",
+      "question": "You thought the pharmacy was next door. Where should you look?",
+      "choices": [
+        "Across the way",
+        "Just behind the shop",
+        "On the next floor"
+      ],
+      "why": "不是 corrects the guess. 对面 puts the pharmacy opposite."
+    }
+  ],
+  "06": [
+    {
+      "id": "s10",
+      "question": "At a fruit stall, what are you trying to settle?",
+      "choices": [
+        "Who scans whose payment code",
+        "Who pays for the fruit",
+        "Who gets the payment receipt"
+      ],
+      "why": "The order of 我 and 你 switches around 扫. The person before the verb scans."
+    },
+    {
+      "id": "s14",
+      "question": "You ask if your phone payment went through. What does the seller know?",
+      "choices": [
+        "It hasn't reached them yet.",
+        "They received two payments.",
+        "The amount was too small."
+      ],
+      "why": "还没 leaves open the possibility that the money is on its way. 收到 means receive."
+    }
+  ],
+  "07": [
+    {
+      "id": "s04",
+      "question": "You suggested a favourite lunch spot. Why might your friend hesitate?",
+      "choices": [
+        "There's a long queue.",
+        "The portions are too big.",
+        "The kitchen is closed."
+      ],
+      "why": "排队 means queue up. 人太多了 gives the reason for the wait."
+    },
+    {
+      "id": "s15",
+      "question": "Two bowls of noodles are on order. Which change is requested?",
+      "choices": [
+        "Leave dried shrimp out of one bowl.",
+        "Leave dried shrimp out of both bowls.",
+        "Bring one extra bowl of shrimp."
+      ],
+      "why": "一碗 limits the request to one bowl. 不要 tells the cook what to leave out."
+    }
+  ],
+  "08": [
+    {
+      "id": "s04",
+      "question": "A meeting was set for three. What goes on the new calendar entry?",
+      "choices": [
+        "3:30",
+        "2:30",
+        "3:00"
+      ],
+      "why": "改到 introduces the new time. 半 adds half an hour to three."
+    },
+    {
+      "id": "s11",
+      "question": "You've been invited to a new place. What can you expect next?",
+      "choices": [
+        "A message with the address",
+        "A request for your own address",
+        "A picture of the meeting room"
+      ],
+      "why": "地址 is the address. The person after 发给 is the one who will receive it."
+    }
+  ],
+  "09": [
+    {
+      "id": "s02",
+      "question": "You asked if your friend enjoys photography. Which outing would they prefer?",
+      "choices": [
+        "A bike ride",
+        "A photo walk",
+        "They dislike both activities."
+      ],
+      "why": "喜欢 accepts your suggestion. 更喜欢 introduces the activity they enjoy more."
+    },
+    {
+      "id": "s08",
+      "question": "You asked, “Do you ride every day?” Which schedule fits the answer?",
+      "choices": [
+        "Tuesday and Saturday each week",
+        "Every other day",
+        "Twice each month"
+      ],
+      "why": "每周 sets a week as the period. 两次 counts two occasions in it."
+    }
+  ],
+  "10": [
+    {
+      "id": "s04",
+      "question": "You thought the fridge was leaking. Where should the repair person look?",
+      "choices": [
+        "At a pipe under the sink",
+        "Inside the fridge",
+        "At the tap above the sink"
+      ],
+      "why": "The speaker corrects the guess. 水槽下面 places the pipe below the sink."
+    },
+    {
+      "id": "s11",
+      "question": "The tenant is asking for an earlier appointment. Which slot would work?",
+      "choices": [
+        "9:30",
+        "10:00",
+        "10:30"
+      ],
+      "why": "十点之前 puts the visit before ten. Ten itself is the boundary."
+    }
+  ],
+  "11": [
+    {
+      "id": "s04",
+      "question": "You're using an old photo to find someone's sister. What may be different now?",
+      "choices": [
+        "Her hair is shorter.",
+        "Her hair is longer.",
+        "Her hair is a different colour."
+      ],
+      "why": "剪短 says she cut it short. 上周 tells you the change happened last week."
+    },
+    {
+      "id": "s16",
+      "question": "You ask about a drawing. What did the artist use as a reference?",
+      "choices": [
+        "A photograph",
+        "A live model",
+        "A friend's sketch"
+      ],
+      "why": "照着照片 means following a photograph as a guide. 画 tells you she drew it."
+    }
+  ],
+  "12": [
+    {
+      "id": "s04",
+      "question": "You're the courier. Where should you take the parcel?",
+      "choices": [
+        "Building 3, flat 502",
+        "Building 5, flat 302",
+        "Building 3, flat 520"
+      ],
+      "why": "The number before 号楼 identifies the building. Then the flat is read digit by digit."
+    },
+    {
+      "id": "s09",
+      "question": "Why does the delivery plan need to change?",
+      "choices": [
+        "The parcel won't fit in the locker.",
+        "The locker code has expired.",
+        "There's no locker at this address."
+      ],
+      "why": "放不下 means there's too little space to put the parcel in."
+    }
+  ],
+  "13": [
+    {
+      "id": "s02",
+      "question": "Which invitation would suit this friend's schedule?",
+      "choices": [
+        "A Saturday ride",
+        "A Sunday ride",
+        "A ride on both days"
+      ],
+      "why": "有空 means free. The second day is followed by 有事, already having plans."
+    },
+    {
+      "id": "s18",
+      "question": "A friend says this after you mention missing helmets. What is the offer?",
+      "choices": [
+        "You can borrow two of theirs.",
+        "They want to borrow yours.",
+        "They'll buy you two new ones."
+      ],
+      "why": "我有两个 establishes who has the two. 借给你们 sends them in your direction."
+    }
+  ],
+  "14": [
+    {
+      "id": "s10",
+      "question": "Someone praises your choice of dishes. How does this reply take the compliment?",
+      "choices": [
+        "It gives the owner credit.",
+        "It asks where the owner is.",
+        "It tells the owner to choose next time."
+      ],
+      "why": "哪里哪里 is a modest response to praise. The next part says the owner recommended the dishes."
+    },
+    {
+      "id": "s17",
+      "question": "You paid for dinner tonight. What is your friend promising?",
+      "choices": [
+        "To treat you next time",
+        "To pay half right now",
+        "To invite another friend tonight"
+      ],
+      "why": "下次 moves the offer to another occasion. At dinner 我请 means it's on me."
+    }
+  ],
+  "15": [
+    {
+      "id": "s08",
+      "question": "What's still wrong with the jacket after the zip closes?",
+      "choices": [
+        "The sleeves are short.",
+        "The zip keeps sticking.",
+        "The sleeves are too long."
+      ],
+      "why": "拉得上 confirms it closes. 就是 turns to the remaining problem, 袖子短."
+    },
+    {
+      "id": "s17",
+      "question": "You're handling an exchange. Which replacement should you fetch?",
+      "choices": [
+        "Same colour, one size larger",
+        "Same colour, one size smaller",
+        "Different colour, same size"
+      ],
+      "why": "同一个颜色 keeps the colour. 大一号 moves up by one size."
+    }
+  ],
+  "16": [
+    {
+      "id": "s06",
+      "question": "A friend is watching the rain from the bakery. What's happening outside?",
+      "choices": [
+        "It's raining harder.",
+        "It's nearly stopped.",
+        "The rain hasn't changed."
+      ],
+      "why": "越…越… links the continuing rain to a growing intensity. 大 means heavier here."
+    },
+    {
+      "id": "s09",
+      "question": "What has to happen for the planned bike ride to go ahead?",
+      "choices": [
+        "The rain has to stop.",
+        "The rain just has to ease a little.",
+        "The sun has to come out."
+      ],
+      "why": "如果 introduces a condition. 雨停了 names the change that would let them ride."
+    }
+  ],
+  "17": [
+    {
+      "id": "s03",
+      "question": "Three friends want cinema tickets for one screening. What's the problem?",
+      "choices": [
+        "They're one ticket short.",
+        "They have an extra ticket.",
+        "The two remaining seats cost more."
+      ],
+      "why": "只剩 limits what's left to two tickets. A group of three needs another showing."
+    },
+    {
+      "id": "s16",
+      "question": "Someone is in your cinema seat. What have they just realised?",
+      "choices": [
+        "They should be in row nine.",
+        "They should be in seat nine.",
+        "They bought a ticket for nine o'clock."
+      ],
+      "why": "看错了 admits a reading mistake. 排 after the number identifies a row."
+    }
+  ],
+  "18": [
+    {
+      "id": "s04",
+      "question": "A driver asks which street you're standing on. Where should they look?",
+      "choices": [
+        "On Xiangyang North Road near Changle Road",
+        "On Changle Road near Xiangyang North Road",
+        "At the north end of Changle Road"
+      ],
+      "why": "In this Shanghai address, the road before 靠 is the one you're on. The second name helps narrow it down."
+    },
+    {
+      "id": "s17",
+      "question": "Your passenger says this as you slow down. What do they want?",
+      "choices": [
+        "Go a little further ahead.",
+        "Back up a little.",
+        "Turn at the next corner."
+      ],
+      "why": "往前 means forwards. 一点 keeps the requested distance small."
+    }
+  ],
+  "19": [
+    {
+      "id": "s10",
+      "question": "The rent is quoted per month. What does this payment arrangement require?",
+      "choices": [
+        "One month's deposit and three months' rent",
+        "Three months' deposit and one month's rent",
+        "One month's deposit and monthly rent"
+      ],
+      "why": "押 introduces the deposit. 付 gives the number of months of rent paid at a time."
+    },
+    {
+      "id": "s18",
+      "question": "The drawing table still needs measuring. When will she take the flat?",
+      "choices": [
+        "If there's room for the table",
+        "Only if the landlord buys the table",
+        "Once she has sold the table"
+      ],
+      "why": "放得下 means there's space for it. 就租 links that condition to the decision to rent."
+    }
+  ],
+  "20": [
+    {
+      "id": "s06",
+      "question": "Your colleague calls before a meeting. What is she asking you to do?",
+      "choices": [
+        "Tell the others she's off for a day.",
+        "Move tomorrow's meeting by an hour.",
+        "Take a day off with her."
+      ],
+      "why": "请一天假 gives the length of the absence. 帮我说一声 asks you to pass it on."
+    },
+    {
+      "id": "s17",
+      "question": "The pharmacist has misunderstood the question. What does the customer want clarified?",
+      "choices": [
+        "How often to take the medicine",
+        "How much to take each time",
+        "How many days the medicine will last"
+      ],
+      "why": "一天 sets one day as the period. 几次 asks how many times within that day."
+    }
+  ],
+  "21": [
+    {
+      "id": "s01",
+      "question": "Would a newcomer listening to this message know where to meet?",
+      "choices": [
+        "No, the friends share a familiar spot.",
+        "Yes, the speaker names a street.",
+        "Yes, it gives a building and entrance."
+      ],
+      "why": "老地方 is a place both friends know. The time is explicit, but the location relies on their shared history."
+    },
+    {
+      "id": "s16",
+      "question": "Which situation brings the pain on?",
+      "choices": [
+        "Going down the stairs",
+        "Going up the stairs",
+        "Standing still downstairs"
+      ],
+      "why": "下楼 means going downstairs. 的时候 places the pain during that movement."
+    }
+  ],
+  "22": [
+    {
+      "id": "s06",
+      "question": "A friend says this about travelling by metro. What are they conceding?",
+      "choices": [
+        "It's quick.",
+        "It has a fine river view.",
+        "It runs along the riverbank."
+      ],
+      "why": "快是快 accepts the speed advantage. The speaker then points out that you can't see the river."
+    },
+    {
+      "id": "s15",
+      "question": "A stranger is taking your picture by the river. How should they frame it?",
+      "choices": [
+        "Landscape, including the buildings opposite",
+        "Portrait, including the buildings opposite",
+        "Landscape, leaving out the buildings"
+      ],
+      "why": "横着 asks for a horizontal picture. 拍进去 brings the buildings into the frame."
+    }
+  ],
+  "23": [
+    {
+      "id": "s06",
+      "question": "Someone suggests this while you look for a phone. What would you check next?",
+      "choices": [
+        "Whether you left it in the shop",
+        "Whether it's in your coat pocket",
+        "Whether the shop sells replacements"
+      ],
+      "why": "是不是 offers a guess. 忘在店里 means having left something behind in the shop."
+    },
+    {
+      "id": "s16",
+      "question": "The assistant is asking about your current lock screen. Would a cat picture identify the phone?",
+      "choices": [
+        "No, that picture changed today.",
+        "Yes, the cat picture was added today.",
+        "Yes, the picture has never changed."
+      ],
+      "why": "原来 introduces the old picture. 今天换了 tells you it was replaced today."
+    }
+  ],
+  "24": [
+    {
+      "id": "s03",
+      "question": "A friend asks about visiting Suzhou. How many visits has this speaker made?",
+      "choices": [
+        "None",
+        "Exactly one",
+        "Several"
+      ],
+      "why": "一次 appears first, but 都没去过 rules out even a single visit."
+    },
+    {
+      "id": "s14",
+      "question": "You ask to change a train booking. What does the clerk still need to know?",
+      "choices": [
+        "Whether to change both tickets",
+        "Whether you want a return ticket",
+        "Whether you have two suitcases"
+      ],
+      "why": "两张 refers to two tickets. 都 asks whether the change applies to both."
+    }
+  ],
+  "25": [
+    {
+      "id": "s05",
+      "question": "You ask whether a neighbour has always lived here. What do you learn?",
+      "choices": [
+        "She moved to Pudong at one point.",
+        "She has never lived outside this lane.",
+        "She's planning to move to Pudong."
+      ],
+      "why": "没有 rejects the idea of staying put. 后来 introduces a move that already happened."
+    },
+    {
+      "id": "s11",
+      "question": "Your neighbour describes a walk with an old friend. When do they chat?",
+      "choices": [
+        "As they walk",
+        "Before they set off",
+        "Only when they stop"
+      ],
+      "why": "边 before each action lets walking and chatting happen together."
+    }
+  ],
+  "26": [
+    {
+      "id": "s03",
+      "question": "Your friend is puzzled by a phone bill. What's known for sure?",
+      "choices": [
+        "It's fifty yuan higher.",
+        "The total is fifty yuan.",
+        "The company definitely charged twice."
+      ],
+      "why": "多了 gives the increase. 是不是 raises a possible explanation that still needs checking."
+    },
+    {
+      "id": "s14",
+      "question": "You're considering a data add-on. What's clear from this offer?",
+      "choices": [
+        "It costs ten yuan.",
+        "It lasts ten days.",
+        "It doubles your allowance."
+      ],
+      "why": "十块钱 is a price. The offer gives neither a duration nor the amount of data."
+    }
+  ],
+  "27": [
+    {
+      "id": "s05",
+      "question": "You can't cover the whole weekend. What is your friend doing with this reply?",
+      "choices": [
+        "Giving you room to say no",
+        "Asking you to change your plans",
+        "Insisting you cover both days"
+      ],
+      "why": "不方便 describes a request that doesn't work for you. 没关系 takes the pressure off."
+    },
+    {
+      "id": "s08",
+      "question": "You're looking after the cat. Which job comes first?",
+      "choices": [
+        "Change the water.",
+        "Give the cat food.",
+        "Do both at the same time."
+      ],
+      "why": "先 introduces the first job. 再 tells you what follows."
+    }
+  ],
+  "28": [
+    {
+      "id": "s10",
+      "question": "Which block of tofu is the stallholder recommending?",
+      "choices": [
+        "The softer one",
+        "The firmer one",
+        "The smaller one"
+      ],
+      "why": "嫩 describes texture. 一点 makes it a small difference in softness."
+    },
+    {
+      "id": "s14",
+      "question": "The seller has just weighed some greens. What does the scale show?",
+      "choices": [
+        "A little under one jin",
+        "Exactly one jin",
+        "A little over one jin"
+      ],
+      "why": "不到 says the amount hasn't reached the weight that follows."
+    }
+  ],
+  "29": [
+    {
+      "id": "s03",
+      "question": "You brought a gift to a friend's home. What's a warm reply to this greeting?",
+      "choices": [
+        "“Just a little something for dinner.”",
+        "“Sorry, I'll take it straight back.”",
+        "“I thought you wanted a bigger gift.”"
+      ],
+      "why": "来就来嘛 is a friendly way to say you needn't have gone to the trouble."
+    },
+    {
+      "id": "s14",
+      "question": "You offer a guest a second helping. What do they mean?",
+      "choices": [
+        "They're full and enjoyed it.",
+        "They dislike the taste.",
+        "They'd like a larger portion."
+      ],
+      "why": "真好吃 praises the food. 吃不下 says there's no room for more."
+    }
+  ],
+  "30": [
+    {
+      "id": "s05",
+      "question": "You're getting out of the lift together. What has your neighbour just realised?",
+      "choices": [
+        "Your flats are next door to each other.",
+        "You live one floor apart.",
+        "You live in adjacent buildings."
+      ],
+      "why": "隔壁 means right next door. It pinpoints more than just a shared floor."
+    },
+    {
+      "id": "s17",
+      "question": "An old friend is teasing you as you give directions. What are they remembering?",
+      "choices": [
+        "You used to struggle to find the supermarket.",
+        "You showed them the supermarket on day one.",
+        "You used to work at the supermarket."
+      ],
+      "why": "刚来的时候 looks back to your arrival. 连…都 adds the idea of even the supermarket."
+    }
+  ]
+}

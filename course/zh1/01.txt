@@ -1,0 +1,25 @@
+The desk by the window|Greet a new colleague, exchange names and tell someone when you need a little Mandarin help.|It's your first morning in a Shanghai office near Jing’an Temple. Two people meet by the window. Listen for the two names. Which one do you hear twice?|Lin Yue. She says her name, then the newcomer tries it out as a question. You can do that too.|Imagine a new person sitting beside you. Greet them, give your real name and ask theirs. Leave a moment for the answer.
+# A new face|A colleague gets up to greet the new arrival. You can take either side of this conversation.|我叫… · 你呢？|Start with I. Add the sound for being called. Your own name fits right on the end. Once you've said yours, two small sounds can pass the question back.|Who invites the other person to sit down?|Lin Yue. She finishes with a polite invitation.|Try the greeting in one breath. Listen for the voice lifting on the first syllable and dipping on the second.|f,h
+你好！|Hello!|Greet someone you've just met.|你好|hello|Each part of this greeting usually has a low tone. Together the first one rises.|Nǐ hǎo!|nǐ hǎo
+你好，我叫小张。|Hi, I'm Xiao Zhang.|Say hello and introduce yourself as Xiao Zhang.|我叫|I'm called|That sharp falling sound comes right before the name.|Nǐ hǎo, wǒ jiào Xiǎo Zhāng.|wǒ jiào
+我叫林悦。|I'm Lin Yue.|Introduce yourself as Lin Yue.|林悦|Lin Yue|Her family name comes first. Listen to how the second part falls.|Wǒ jiào Lín Yuè.|Lín Yuè
+林悦？|Lin Yue?|Check you caught the name.|悦|Yue, her given name|Keep the tones of the name even when you're checking it.|Lín Yuè?|Yuè
+对，请坐。|That's right. Please sit down.|Confirm it and offer a seat.|请坐|please sit down|The first sound of the invitation makes it polite.|Duì, qǐng zuò.|qǐng zuò
+谢谢。|Thank you.|Thank her for the seat.|谢谢|thank you|The first syllable falls. Let the second one land lightly.|Xièxie.|xièxie
+# A language in common|A few minutes later Xiao Zhang wants to ask a question. What language will they use?|会说…吗？ · 一点|Put the person first, then can speak, then the language. One light sound on the end makes that a yes or no question. The name of the language is the bit you can swap.|Do they both speak some English?|Yes. Lin Yue speaks a little, and Xiao Zhang does too.|For a short answer, borrow the action from the question. You can leave out the language.|h,f
+你会说英语吗？|Do you speak English?|Ask your colleague if she speaks English.|英语|English|Hear the high first sound and the lower one after it.|Nǐ huì shuō Yīngyǔ ma?|Yīngyǔ
+会一点。你呢？|A little. How about you?|Say you can a little and ask the same question back.|你呢|how about you|The second syllable is very light. The conversation gives it meaning.|Huì yìdiǎn. Nǐ ne?|nǐ ne
+我也会。|I can too.|Say that you can as well.|也|also|Put also just after I. Then say what you can do.|Wǒ yě huì.|yě
+你会说中文吗？|Do you speak Chinese?|Keep the question and change English to Chinese.|中文|Chinese language|That last syllable of the language name rises.|Nǐ huì shuō Zhōngwén ma?|Zhōngwén
+一点。|A little.|Give the shortest honest answer. Just a little.|一点|a little|Listen for a short fall followed by a low dip. The dip is the part to hold on to.|Yìdiǎn.|yìdiǎn
+那我们说中文吧。|Then let's speak Chinese.|Suggest speaking Chinese together.|我们|we|The little sound at the end makes this a suggestion.|Nà wǒmen shuō Zhōngwén ba.|wǒmen
+# Too fast already|Lin Yue points out a room, but the name goes past too quickly. Here's how to stay in the conversation.|请再说一遍 · 慢一点|For please, borrow the first sound of please sit down. Put again before speak. Add one time at the end if you want just one more hearing.|What's the room called?|The meeting room. The same three syllables come back twice.|You needn't understand everything. Catch the name of the room and try it back.|f,h
+这是会议室。|This is the meeting room.|Show the new colleague the meeting room.|这是|this is|The second syllable links this to the name of a place.|Zhè shì huìyìshì.|zhè shì
+请再说一遍。|Please say that again.|Ask to hear that once more.|再说|say again|Again falls quickly. Speak stays high and level.|Qǐng zài shuō yí biàn.|zài shuō
+会议室。|The meeting room.|Give just the name of the room.|会议室|meeting room|Three falling tones in a row. Give each one a fresh start.|Huìyìshì.|huìyìshì
+请说慢一点。|Please speak a little more slowly.|Ask politely for a slower pace.|慢一点|a little slower|That same little amount can soften a request.|Qǐng shuō màn yìdiǎn.|màn yìdiǎn
+好，会议室。|Sure. The meeting room.|Agree, then give the room name again.|好|okay|The second half of hello works on its own for okay.|Hǎo, huìyìshì.|hǎo
+明白了，谢谢。|Got it, thank you.|Let her know you understand and thank her.|明白了|got it|That light final sound marks the moment it makes sense.|Míngbai le, xièxie.|míngbai le
++s10|中文吗？|说中文吗？|Chinese? / Speak Chinese?
++s16|一点。|慢一点。|A little. / A little slower.
+@00|A second colleague joins you. Greet them as Lin Yue, then give the question back.|你好，我叫林悦。你呢？|Nǐ hǎo, wǒ jiào Lín Yuè. Nǐ ne?|Hi, I'm Lin Yue. And you?|Once your own name is out, the short question lets the other person join in.

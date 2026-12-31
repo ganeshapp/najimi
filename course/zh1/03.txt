@@ -1,0 +1,25 @@
+Breakfast on the corner|Order breakfast at a Shanghai pancake stall, choose fillings and ask how much it costs.|There's a queue at a breakfast cart. One friend orders for both. How many people want chilli?|Just one. Listen for a tiny change before the word for chilli. You'll soon be able to order yours either way.|Think of your favourite breakfast. Order two portions and change one thing on the second one. Finish by asking the price.
+# Two different pancakes|Lin Yue and Xiao Zhang have found a stall selling crisp folded grain pancakes on the way to work.|要… · 不要…|Start with want, then say the thing. To turn it down, put the small negative sound immediately before want. See how little you have to change.|Who wants the spicy one?|Lin Yue does. Xiao Zhang wants a pancake without chilli.|Say the choices as if the cook has a spoon poised over the pan.|f,h
+早！吃早饭了吗？|Morning! Had breakfast yet?|Greet a colleague and ask about breakfast.|早饭|breakfast|The same sound for early begins the greeting and the meal.|Zǎo! Chī zǎofàn le ma?|zǎofàn
+还没呢。|Not yet.|Tell her you haven't eaten yet.|还没|not yet|Two rising sounds together. Let the last little syllable fall away.|Hái méi ne.|hái méi
+吃煎饼吗？|Want a savoury pancake?|Suggest a pancake for breakfast.|煎饼|savoury pancake|A high sound and a low one. Imagine the batter spreading on the hot plate.|Chī jiānbǐng ma?|jiānbǐng
+好，我不要辣椒。|Okay. I don't want chilli.|Agree but leave off the chilli.|不要|don't want|Before the falling sound of want, the negative rises.|Hǎo, wǒ bú yào làjiāo.|bú yào
+我要辣椒。|I want chilli.|Say you want chilli on yours.|辣椒|chilli|Listen for the fall on the first part and the level sound after it.|Wǒ yào làjiāo.|làjiāo
+那你帮我点吧。|Then order for me, please.|Ask your friend to order for you.|帮我|help me|Put help me before the action you need.|Nà nǐ bāng wǒ diǎn ba.|bāng wǒ
+# The cook checks|The cook has two pancakes on the griddle. She needs to know which is which.|一个 · 两个 · 都|A short counting word comes between the number and the thing. Before that counting word, two has a special form. Listen to the cook checking both orders together.|Do both pancakes get an egg?|Yes. Both get an egg. Only the chilli is different.|When you're ordering at a busy cart, a short phrase with the amount is enough.|f,g
+师傅，来两个煎饼。|Two pancakes, please.|Address the cook politely and order two pancakes.|两个|two|Listen for the light counting syllable after two.|Shīfu, lái liǎng ge jiānbǐng.|liǎng ge
+都要辣椒吗？|Chilli on both?|Check whether both should have chilli.|都|both|Hold this one high. It tells you the question covers the whole order.|Dōu yào làjiāo ma?|dōu
+一个要，一个不要。|One with, one without.|Separate the two orders. One with, one without.|一个|one|Listen to how the same counting word follows one and two.|Yí ge yào, yí ge bú yào.|yí ge
+加鸡蛋吗？|Add an egg?|Offer an egg.|鸡蛋|egg|Say chicken and egg together as one word.|Jiā jīdàn ma?|jīdàn
+两个都加。|Add one to both.|Get an egg on each pancake.|都加|add to both|Put both before the action. No need to repeat egg.|Liǎng ge dōu jiā.|dōu jiā
+好嘞！|Coming right up!|Give the cook's cheerful reply.|好嘞|coming right up|You might hear this brisk answer from a vendor at a busy stall.|Hǎo lei!|hǎo lei
+# A little change|Lin Yue is holding both bags. Xiao Zhang steps forward to pay.|多少钱？ · 一共…块|Ask how much by putting the question before money. You'll hear the amount followed by a casual word for yuan. The first part of the question asks for the total.|How much change comes back from twenty?|Four yuan. The whole order costs sixteen.|Listen to the end of each number. Sixteen begins with ten. Twenty ends with it.|h,g
+一共多少钱？|How much altogether?|Ask for the total.|多少钱|how much money|The first two sounds ask about an amount. Money tells you which amount.|Yígòng duōshao qián?|duōshao qián
+十六块。|Sixteen yuan.|Give the total as sixteen.|十六|sixteen|Ten comes first. Put six after it.|Shíliù kuài.|shíliù
+给您二十。|Here's twenty.|Hand over twenty politely.|二十|twenty|Here's the other two. It goes in front of ten to make twenty.|Gěi nín èrshí.|èrshí
+找您四块。|Four yuan change.|Give back four yuan.|四块|four yuan|The first sound falls sharply. Compare that with the rising ten.|Zhǎo nín sì kuài.|sì kuài
+哪个不辣？|Which one isn't spicy?|Check which bag to take.|哪个|which one|Replace the number before the counting word with which.|Nǎ ge bú là?|nǎ ge
+这个不辣。|This one isn't spicy.|Point out the mild one.|这个|this one|This and which fit in the same place. Point as you answer.|Zhè ge bú là.|zhè ge
++s07|煎饼。|两个煎饼。|Pancakes. / Two pancakes.
++s13|钱？|多少钱？|Money? / How much?
+@02|The cook asks if you're from Shanghai. Say no, you're Singaporean.|不是，我是新加坡人。|Bú shì, wǒ shì Xīnjiāpō rén.|No, I'm Singaporean.|You know the answer from the gate. Give it a small correction at the start.

@@ -1,0 +1,51 @@
+# najimi.
+
+*A little more at home, every day.*
+
+Learn Mandarin and Korean through conversations with the same people over time. Follow a commute, make a plan, change it, and get to know a neighbourhood well enough that “the usual place” means something.
+
+[Install the Android app](https://github.com/ganeshapp/najimi/releases/latest) · [Browse all 90 lessons](https://github.com/ganeshapp/najimi-assets)
+
+## Three ways in
+
+| Course | First meeting | Where it goes |
+| --- | --- | --- |
+| Shanghai · Mandarin 1 | Introduce yourself by the office window near Jing’an Temple. | Get around Changning, share a meal, handle a move and welcome the next neighbour. |
+| Seoul · Korean 1 | Order coffee for two. | Find a home, make plans and organise a farewell for Jisoo. |
+| Busan · Korean 2 | Jisoo calls after her move. | Pass on news, read the mood, soften a refusal and plan a visit. |
+
+Each course contains thirty 30-minute lessons. **Today** opens in Shanghai on first use. Tap the language at the top to switch courses. Your place in each one stays on this phone.
+
+- **Listen** to a whole exchange, learn it in pieces, then speak in the pauses before the other person answers. Earlier phrases return in later lessons.
+- **Take a role** for just the conversational practice or choose **Review** to answer from memory. All three modes have their own bookmarks. The player resumes with a two-second lead-in.
+- **Explore** sentences, words and grammar without downloading audio. Search by characters, pinyin with or without tones, Hangul or English. Tap a line for its notes, related clips and recording position.
+- **Practise** with a listening question or try saying a reply before revealing the model. Save lines for later. Review intervals grow when you remember them.
+- **You** holds reading preferences, saved material, downloads and progress. No account, microphone, analytics or system speech voices are required.
+
+## Installing and managing audio
+
+Choose the regular APK for a modern 64-bit ARM phone. The arm32 download is for older 32-bit ARM devices. The application ID is `in.gapp.najimi`. Updates use the same local development signing identity.
+
+Tap **Download & play** to keep a lesson offline. The recording includes the speaking pauses, chapter markers and both short modes. The player supports background playback, media controls, five-second skips, line replay and variable speed.
+
+Audio comes directly from public GitHub Releases. Each download is checked against the expected length and SHA-256 before installation. If the phone can’t reach GitHub, transfer the ZIP from the [lesson library](https://github.com/ganeshapp/najimi-assets) and choose **Import a lesson ZIP** from that lesson’s menu. Removing recordings leaves progress, written help and saved lines intact. Uninstalling the app removes local data.
+
+## Development
+
+The app uses Flutter 3.29.3, Dart 3.7, Java 17 and the Android SDK. It targets Android 8 and later. The catalogue, illustrations and fonts are included. No speech model or synthesis tooling is required to build the APK.
+
+```sh
+flutter pub get
+(cd tools && flutter pub get)
+flutter analyze
+flutter test --concurrency=1
+flutter build apk --release --split-per-abi
+```
+
+The release build uses the local Android development keystore. Builds signed on another machine need their own installation unless they use the original key. Keep keystores private.
+
+The [course production notes](tools/README.md) cover the lesson format, synthetic voices, timing and archive checks. Korean 1 uses the original [Everyday V3](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v3) recordings. The app is independent of Teum and contains only everyday language material.
+
+[City artwork](tools/artwork.md) · [Manrope licence](assets/OFL-Manrope.txt)
+
+Made by [gapp](https://www.gapp.in)
