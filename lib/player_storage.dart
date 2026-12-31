@@ -256,6 +256,14 @@ class LessonStore {
           _report(
             'Select the original ZIP for this lesson and check your free space.',
           );
+        } else if (e is TlsException) {
+          _report(
+            'Couldn’t verify the secure connection. Try another network or import the ZIP.',
+          );
+        } else if (e is SocketException || e is TimeoutException) {
+          _report(
+            'GitHub didn’t respond. Check your connection or import the ZIP.',
+          );
         } else if (e is FormatException) {
           _report('This download didn’t match the lesson. Please try again.');
         } else if (e is FileSystemException || e is PlatformException) {

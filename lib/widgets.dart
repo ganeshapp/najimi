@@ -364,11 +364,14 @@ Widget lessonMenu(BuildContext c, Lesson l) {
               value: 'import',
               child: Text('Import a lesson ZIP'),
             ),
+          if (!p.installed(l))
+            const PopupMenuItem(value: 'help', child: Text('Download options')),
           if (p.installed(l))
             const PopupMenuItem(value: 'remove', child: Text('Remove audio')),
           const PopupMenuItem(value: 'url', child: Text('Copy download link')),
         ],
     onSelected: (v) async {
+      if (v == 'help') downloadOptions(c, l);
       if (v == 'import') {
         await p.importArchive(l);
       }
@@ -519,4 +522,67 @@ Widget star(BuildContext c, Lesson l, RowData r) {
       color: on ? clay : dim,
     ),
   );
+}
+
+Future<void> downloadOptions(BuildContext c, Lesson l) async {
+  final p = app(c).player;
+  final name = Uri.parse(l.url).pathSegments.last;
+  final action = await sheet<String>(
+    c,
+    Builder(
+      builder:
+          (d) => Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              label('${location(l.track)}  ·  Lesson ${two(l.number)}'),
+              gap,
+              Text(l.title, style: style(22, 800)),
+              gap,
+              Text(
+                'If GitHub is unavailable, try another network or transfer this ZIP from a computer. Keep the file zipped.',
+                style: style(15, 600, dim, 1.5),
+              ),
+              gap,
+              panel(
+                color: mint,
+                border: false,
+                child: Text(
+                  '$name  ·  ${mb(l.downloadBytes)}',
+                  style: style(14, 800, teal),
+                ),
+              ),
+              gap,
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                leading: const Icon(Icons.open_in_browser_rounded),
+                title: const Text('Download in browser'),
+                onTap: () => visit(d, l.url),
+              ),
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                leading: const Icon(Icons.copy_rounded),
+                title: const Text('Copy ZIP link'),
+                onTap: () async {
+                  await Clipboard.setData(ClipboardData(text: l.url));
+                  if (d.mounted) Navigator.pop(d, 'copied');
+                },
+              ),
+              gap,
+              FilledButton.icon(
+                onPressed: () => Navigator.pop(d, 'import'),
+                icon: const Icon(Icons.folder_open_rounded),
+                label: const Text('Choose downloaded ZIP'),
+              ),
+              TextButton(
+                onPressed: () => Navigator.pop(d, 'retry'),
+                child: const Text('Retry in Najimi'),
+              ),
+            ],
+          ),
+    ),
+  );
+  if (!c.mounted) return;
+  if (action == 'import') await p.importArchive(l);
+  if (action == 'retry') await p.download(l);
+  if (action == 'copied' && c.mounted) toast(c, 'Download link copied');
 }

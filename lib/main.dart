@@ -159,17 +159,38 @@ class _NajimiState extends State<Najimi> {
     }
   }
 
+  final navigation = GlobalKey<NavigatorState>();
   bool reporting = false;
   void report() {
     final p = lib?.player;
     if (reporting || p == null || p.error.isEmpty) return;
+    final failedLesson = lib?.byId[p.downloadId];
     reporting = true;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       reporting = false;
       if (!mounted || p.error.isEmpty) return;
       messages.currentState
         ?..hideCurrentSnackBar()
-        ..showSnackBar(SnackBar(content: Text(p.error), showCloseIcon: true));
+        ..showSnackBar(
+          SnackBar(
+            content: Text(p.error),
+            showCloseIcon: failedLesson == null,
+            duration: Duration(seconds: failedLesson == null ? 4 : 9),
+            action:
+                failedLesson == null
+                    ? null
+                    : SnackBarAction(
+                      label: 'Options',
+                      textColor: sun,
+                      onPressed: () {
+                        final c = navigation.currentState?.overlay?.context;
+                        if (c != null && !p.installed(failedLesson)) {
+                          downloadOptions(c, failedLesson);
+                        }
+                      },
+                    ),
+          ),
+        );
       p.clearError();
     });
     WidgetsBinding.instance.ensureVisualUpdate();
@@ -186,6 +207,7 @@ class _NajimiState extends State<Najimi> {
   Widget build(BuildContext context) => MaterialApp(
     title: 'Najimi',
     debugShowCheckedModeBanner: false,
+    navigatorKey: navigation,
     scaffoldMessengerKey: messages,
     theme: ThemeData(
       fontFamily: 'Manrope',
