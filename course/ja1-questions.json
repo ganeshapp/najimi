@@ -1,0 +1,662 @@
+{
+  "01": [
+    {
+      "id": "s10",
+      "question": "Ken has just checked Maya's floor. What is she inviting him to say?",
+      "choices": [
+        "Which floor he lives on",
+        "How to spell his name",
+        "Where the lift is"
+      ],
+      "why": "After his name, は turns the question they just discussed back to Ken."
+    },
+    {
+      "id": "s14",
+      "question": "Your new neighbour says this after you mention a place. What would help?",
+      "choices": [
+        "Say the place name again",
+        "Take her to the third floor",
+        "Introduce yourself to somebody else"
+      ],
+      "why": "もう一度 asks for another hearing. The opening apology makes the interruption polite."
+    }
+  ],
+  "02": [
+    {
+      "id": "s09",
+      "question": "Which reply would fit this question by the mailboxes?",
+      "choices": [
+        "I design things for a living",
+        "I live on the third floor",
+        "Yes, I speak English"
+      ],
+      "why": "お仕事 asks about work. A job title would be enough."
+    },
+    {
+      "id": "s17",
+      "question": "Ken has asked if Japanese is okay. What should he do next?",
+      "choices": [
+        "Keep speaking Japanese, more slowly",
+        "Switch to English immediately",
+        "Repeat her name more loudly"
+      ],
+      "why": "She agrees with はい, then asks for a small change in speed."
+    }
+  ],
+  "03": [
+    {
+      "id": "s09",
+      "question": "You have reached the postbox. What does Ken want you to do?",
+      "choices": [
+        "Keep going a bit further",
+        "Turn around",
+        "Cross the road right there"
+      ],
+      "why": "先 places your next landmark ahead of where you are."
+    },
+    {
+      "id": "s18",
+      "question": "A friend is waiting at the north exit. Are you there yet?",
+      "choices": [
+        "No, you need the other side",
+        "Yes, look to the left",
+        "No, the station is five minutes away"
+      ],
+      "why": "南口 and 北口 are on opposite sides. 反対側 is your clue."
+    }
+  ],
+  "04": [
+    {
+      "id": "s10",
+      "question": "The baker pauses here with the bag open. What fits?",
+      "choices": [
+        "Add another item if you want one",
+        "Give your address",
+        "Say where the tray came from"
+      ],
+      "why": "ほかに asks what else you might want. The order is still open."
+    },
+    {
+      "id": "s13",
+      "question": "Which choice is the baker offering here?",
+      "choices": [
+        "Eating inside the shop",
+        "Getting another bag",
+        "Having milk in the coffee"
+      ],
+      "why": "店内 means inside the shop. The polite verb asks about eating there."
+    }
+  ],
+  "05": [
+    {
+      "id": "s09",
+      "question": "You have offered a card. What do you need instead?",
+      "choices": [
+        "Cash",
+        "Another card",
+        "A receipt"
+      ],
+      "why": "だけ limits payment to 現金. The apology before it softens the news."
+    },
+    {
+      "id": "s14",
+      "question": "You hold out a little bag and hear this. What does Ken want?",
+      "choices": [
+        "Reassurance that he can accept it",
+        "A price for the biscuit",
+        "Directions to the bakery"
+      ],
+      "why": "いいんですか checks that something is really all right. Here it shows surprise at a gift."
+    }
+  ],
+  "06": [
+    {
+      "id": "s06",
+      "question": "How does Ken suggest Maya gets there?",
+      "choices": [
+        "They can go together",
+        "She should go ahead alone",
+        "He will meet her at home"
+      ],
+      "why": "一緒に includes both travellers in his suggestion."
+    },
+    {
+      "id": "s08",
+      "question": "The lines on the diagram cross. What's Ken's advice?",
+      "choices": [
+        "Stay on the same train",
+        "Change at the next stop",
+        "Get off and wait for Ken"
+      ],
+      "why": "このまま says that things can stay as they are."
+    }
+  ],
+  "07": [
+    {
+      "id": "s04",
+      "question": "Ken is looking for Emi. Where should he look now?",
+      "choices": [
+        "Just outside the bakery",
+        "Inside the bookshop",
+        "Under the station clock"
+      ],
+      "why": "パン屋さんの前 puts the person in front of the bakery."
+    },
+    {
+      "id": "s15",
+      "question": "What do you know about Emi when she says this at the shop?",
+      "choices": [
+        "She shares the interest and visits often",
+        "She came here for work today",
+        "She has never visited before"
+      ],
+      "why": "私も shares the taste in music. よく says this is a regular stop."
+    }
+  ],
+  "08": [
+    {
+      "id": "s04",
+      "question": "How could you respond naturally to this reaction to curry?",
+      "choices": [
+        "Suggest a milder dish",
+        "Ask for extra chilli",
+        "Assume she has already eaten"
+      ],
+      "why": "Ending on ちょっと can soften a refusal. She is hesitant about spicy food today."
+    },
+    {
+      "id": "s11",
+      "question": "What does the server need from your group?",
+      "choices": [
+        "Agreement to sit at the counter",
+        "A new count of the guests",
+        "A choice of noodles"
+      ],
+      "why": "カウンターでも offers the counter as an alternative and よろしいですか asks for agreement."
+    }
+  ],
+  "09": [
+    {
+      "id": "s04",
+      "question": "Which feature matters most to this customer?",
+      "choices": [
+        "Enough room for a sketchbook",
+        "Short sleeves for the summer",
+        "A low price"
+      ],
+      "why": "スケッチブックが入る describes something that can hold the sketchbook."
+    },
+    {
+      "id": "s11",
+      "question": "What could the assistant offer at this point?",
+      "choices": [
+        "A jacket with shorter sleeves",
+        "A longer coat",
+        "A bigger sketchbook"
+      ],
+      "why": "袖 means sleeves. 長すぎます says that they are too long."
+    }
+  ],
+  "10": [
+    {
+      "id": "s06",
+      "question": "What has changed since Ken looked at the sky?",
+      "choices": [
+        "The rain has started",
+        "The sun has come out",
+        "The rain has stopped"
+      ],
+      "why": "降ってきました brings the start of the rain right up to this moment."
+    },
+    {
+      "id": "s16",
+      "question": "Why is there a small bird on the umbrella?",
+      "choices": [
+        "To help Ken pick his out",
+        "To show the shop where he bought it",
+        "To mark a damaged part"
+      ],
+      "why": "目印 is a feature you recognise something by. Look for that little bird again."
+    }
+  ],
+  "11": [
+    {
+      "id": "s09",
+      "question": "The building has a lobby. Does Maya want her parcel left there?",
+      "choices": [
+        "No, take it to her flat door",
+        "Yes, by the main entrance",
+        "No, hand it to her neighbour"
+      ],
+      "why": "部屋のドア specifies the door to her own flat. 前 is the space in front."
+    },
+    {
+      "id": "s16",
+      "question": "Which detail does Maya give Ken about the sender?",
+      "choices": [
+        "Her younger sister lives in Canada",
+        "Her older sister works nearby",
+        "Her neighbour is from Canada"
+      ],
+      "why": "妹 names a younger sister, and から identifies her as the sender."
+    }
+  ],
+  "12": [
+    {
+      "id": "s07",
+      "question": "Which detail would Ken give in a direct answer?",
+      "choices": [
+        "The place where he took the photo",
+        "The day he took the photo",
+        "The price of the camera"
+      ],
+      "why": "どこで asks about the place of an action. The question with いつ will come later."
+    },
+    {
+      "id": "s17",
+      "question": "What difference is Maya pointing out?",
+      "choices": [
+        "The quality of the light",
+        "The colour of the door",
+        "The location of the shop"
+      ],
+      "why": "違います marks a difference. 明かり names the light in each view."
+    }
+  ],
+  "13": [
+    {
+      "id": "s04",
+      "question": "You suggested Saturday. How does Maya keep the outing possible?",
+      "choices": [
+        "She offers Sunday instead",
+        "She invites a colleague",
+        "She asks you to wait until next month"
+      ],
+      "why": "日曜日なら introduces Sunday as a workable alternative."
+    },
+    {
+      "id": "s17",
+      "question": "You want to arrive first. Where should you wait?",
+      "choices": [
+        "Outside the record shop",
+        "Inside the fruit shop",
+        "By the south exit"
+      ],
+      "why": "レコード屋さんの前 names the front of the record shop. The fruit shop comes later."
+    }
+  ],
+  "14": [
+    {
+      "id": "s05",
+      "question": "What has Maya told the person waiting?",
+      "choices": [
+        "She expects to arrive in roughly ten minutes",
+        "She arrived ten minutes ago",
+        "She will call again in ten minutes"
+      ],
+      "why": "あと introduces the remaining time. 着きます tells you what will happen then."
+    },
+    {
+      "id": "s11",
+      "question": "Walking from home, where do you look for the postbox?",
+      "choices": [
+        "Before reaching the traffic light",
+        "Just after crossing the intersection",
+        "Under the station sign"
+      ],
+      "why": "手前 is the nearer side of the landmark, so stop short of the light."
+    }
+  ],
+  "15": [
+    {
+      "id": "s06",
+      "question": "The owner points at a dog as he says this. What's funny?",
+      "choices": [
+        "He gives the dog the manager’s job title",
+        "He is selling the dog instead of fruit",
+        "He thinks the dog drew the picture"
+      ],
+      "why": "店長 is a shop manager. The owner treats the dog as the boss."
+    },
+    {
+      "id": "s15",
+      "question": "What would the two friends do if they tried this idea?",
+      "choices": [
+        "Place the two pictures next to each other",
+        "Trade cameras for the day",
+        "Take the dog home"
+      ],
+      "why": "並べて puts things side by side. みませんか offers to try it together."
+    }
+  ],
+  "16": [
+    {
+      "id": "s05",
+      "question": "What would answer Maya's question here?",
+      "choices": [
+        "Pointing out Ken's umbrella",
+        "Telling her where he bought it",
+        "Giving the time he left"
+      ],
+      "why": "どっち asks for a choice between the two. ケンさんの tells us whose umbrella she needs to find."
+    },
+    {
+      "id": "s11",
+      "question": "What happened to the paper?",
+      "choices": [
+        "It stayed dry.",
+        "It got soaked.",
+        "It was left behind."
+      ],
+      "why": "ぬれませんでした gives the negative past. おかげで thanks the person who made that possible."
+    }
+  ],
+  "17": [
+    {
+      "id": "s12",
+      "question": "You want to browse on Wednesday. Does the weekly closure get in the way?",
+      "choices": [
+        "No, Tuesday is the only scheduled closure.",
+        "Yes, the shop opens only on Tuesdays.",
+        "Yes, Tuesday and Wednesday are both days off."
+      ],
+      "why": "火曜日 names Tuesday. だけ limits the closure to that day."
+    },
+    {
+      "id": "s14",
+      "question": "The shop is open until eight. Can you still find Yu there at seven?",
+      "choices": [
+        "No, Yu leaves earlier.",
+        "Yes, he finishes at eight.",
+        "Yes, he starts at six."
+      ],
+      "why": "僕は sets his own hours apart. 帰ります means he's going home."
+    }
+  ],
+  "18": [
+    {
+      "id": "s10",
+      "question": "You're holding a coin and the dryer is still open. What comes first?",
+      "choices": [
+        "Shut the door.",
+        "Insert the coin.",
+        "Press the button."
+      ],
+      "why": "閉めてから gives the step that comes before paying."
+    },
+    {
+      "id": "s16",
+      "question": "Emi sees that the towels are damp. What is she offering Maya?",
+      "choices": [
+        "The idea of another drying cycle",
+        "A different machine",
+        "A refund for this cycle"
+      ],
+      "why": "もう一回 adds one more go at the same thing."
+    }
+  ],
+  "19": [
+    {
+      "id": "s06",
+      "question": "What would make a useful reply to Maya's suggestion?",
+      "choices": [
+        "Offer her a day next week.",
+        "Tell her how to get to the shop.",
+        "Check if she wants a drawing."
+      ],
+      "why": "来週 sets the time. でもいいですか checks whether it works."
+    },
+    {
+      "id": "s17",
+      "question": "Which note would you add to the symptoms Maya already mentioned?",
+      "choices": [
+        "Cough, no fever",
+        "Fever, no cough",
+        "Cough and fever"
+      ],
+      "why": "ありません rules out fever. 出ます tells you the cough is present."
+    }
+  ],
+  "20": [
+    {
+      "id": "s06",
+      "question": "Your visit is at three. When does the receptionist want you there?",
+      "choices": [
+        "Ten to three",
+        "Three ten",
+        "Ten in the morning"
+      ],
+      "why": "十分前 means ten minutes before the time you've just agreed."
+    },
+    {
+      "id": "s18",
+      "question": "What information does the doctor have now?",
+      "choices": [
+        "The right side hurts more.",
+        "Only the left side hurts.",
+        "The two sides hurt equally."
+      ],
+      "why": "右のほうが selects the right as the more painful side. You still don't know if the left is pain free."
+    }
+  ],
+  "21": [
+    {
+      "id": "s09",
+      "question": "Which greeting would follow Emi's invitation?",
+      "choices": [
+        "Say hello using just Emi.",
+        "Switch to using her family name.",
+        "Add a professional title after her name."
+      ],
+      "why": "エミでいい offers her first name on its own. She hasn't asked Maya to use a title."
+    },
+    {
+      "id": "s14",
+      "question": "What can Emi infer about the apple?",
+      "choices": [
+        "Maya hasn't eaten it yet.",
+        "Maya has already eaten it.",
+        "Maya needs another apple."
+      ],
+      "why": "まだ answers the question about eating. The drawing is what Maya is doing now."
+    }
+  ],
+  "22": [
+    {
+      "id": "s05",
+      "question": "Which return would still keep Maya's promise?",
+      "choices": [
+        "Quarter to four",
+        "Quarter past four",
+        "After Ken's evening trip"
+      ],
+      "why": "四時までに makes four the deadline. An earlier return works too."
+    },
+    {
+      "id": "s08",
+      "question": "Which key would Ken hand over?",
+      "choices": [
+        "The one with a bird attached",
+        "The one without a charm",
+        "Either key will do"
+      ],
+      "why": "鳥がついてる describes the bird attached to the key. ほう singles it out from the pair."
+    }
+  ],
+  "23": [
+    {
+      "id": "s09",
+      "question": "Which reply fits what Maya is checking?",
+      "choices": [
+        "About half an hour.",
+        "Fifteen hundred yen.",
+        "The back wheel."
+      ],
+      "why": "時間 at the start narrows どのくらい to an amount of time."
+    },
+    {
+      "id": "s13",
+      "question": "When is Maya calling?",
+      "choices": [
+        "Before she knows for sure she'll be late",
+        "After arriving late",
+        "After cancelling the visit altogether"
+      ],
+      "why": "遅れそうです warns of a likely delay. She still has time to make a new plan."
+    }
+  ],
+  "24": [
+    {
+      "id": "s05",
+      "question": "Which journey should the attendant check?",
+      "choices": [
+        "The train she boarded at Shinjuku and just got off",
+        "The next train going to Shinjuku",
+        "The train she needs to catch tomorrow"
+      ],
+      "why": "さっき降りた identifies a train she just left. 新宿から gives her starting point."
+    },
+    {
+      "id": "s12",
+      "question": "There are several red sketchbooks. What would distinguish Maya's?",
+      "choices": [
+        "A drawing inside the book",
+        "A yellow cover",
+        "A bird attached to the outside"
+      ],
+      "why": "最初のページ places the yellow bird on page one. 描いてあります says it's a drawing."
+    }
+  ],
+  "25": [
+    {
+      "id": "s04",
+      "question": "Which plan would suit Emi?",
+      "choices": [
+        "Meet later that afternoon.",
+        "Meet before work at the bookshop.",
+        "Cancel the visit."
+      ],
+      "why": "お昼まで places her at work until noon. 後でもいい asks to move the visit later."
+    },
+    {
+      "id": "s14",
+      "question": "You're at Maya's front door. When would you use this line?",
+      "choices": [
+        "As the guest stepping inside",
+        "As the host opening the door",
+        "As the guest saying goodbye"
+      ],
+      "why": "お邪魔します marks entering someone's space. The listener is the host."
+    }
+  ],
+  "26": [
+    {
+      "id": "s06",
+      "question": "How would you serve Maya's noodles?",
+      "choices": [
+        "Leave off the spring onions.",
+        "Add extra spring onions.",
+        "Leave out the egg."
+      ],
+      "why": "ねぎ抜き asks for the spring onions to be left out. Emi's checking a preference she remembers."
+    },
+    {
+      "id": "s11",
+      "question": "Emi has a spoon ready. What should Maya do next?",
+      "choices": [
+        "Try a little broth.",
+        "Fetch a bowl.",
+        "Read the label aloud."
+      ],
+      "why": "味を見る means to check the flavour. Here it comes as a small favour between friends."
+    }
+  ],
+  "27": [
+    {
+      "id": "s08",
+      "question": "What should Ken do after this answer?",
+      "choices": [
+        "Keep the baker's face out of the picture.",
+        "Ask her to turn towards the camera.",
+        "Take a close up of her face."
+      ],
+      "why": "顔はちょっと trails away after naming the face. That hesitation sets a boundary."
+    },
+    {
+      "id": "s16",
+      "question": "What does the baker want now?",
+      "choices": [
+        "A copy of the photo for herself",
+        "One more portrait session",
+        "A different sign for the bread"
+      ],
+      "why": "私にも一枚 asks for a copy for her as well. ぜひ already gives her enthusiastic agreement."
+    }
+  ],
+  "28": [
+    {
+      "id": "s08",
+      "question": "How many individual pictures is Maya bringing?",
+      "choices": [
+        "Six, with three for each kind",
+        "Three shared across both kinds",
+        "Two spaces in total"
+      ],
+      "why": "三枚ずつ gives three of each kind. Two kinds make six individual pictures."
+    },
+    {
+      "id": "s14",
+      "question": "Yu opens at eleven. Which arrival would follow his request?",
+      "choices": [
+        "Ten in the morning",
+        "Just after eleven",
+        "Midday"
+      ],
+      "why": "開く前に means before opening. The pictures need to go up before customers arrive."
+    }
+  ],
+  "29": [
+    {
+      "id": "s10",
+      "question": "What can the owner see of the dog in the photograph?",
+      "choices": [
+        "Only his tail",
+        "Everything except the tail",
+        "No part of the dog at all"
+      ],
+      "why": "しっぽしか and the negative 見えません work together. The tail is the one visible part."
+    },
+    {
+      "id": "s16",
+      "question": "What's different for Maya these days?",
+      "choices": [
+        "She can now talk with more kinds of people.",
+        "She wants to avoid conversations.",
+        "She's still waiting for her first chance to talk."
+      ],
+      "why": "話せる says she can talk. ようになりました tells you this is a change she has already made."
+    }
+  ],
+  "30": [
+    {
+      "id": "s08",
+      "question": "What does Maya expect Ken to understand?",
+      "choices": [
+        "Which place the two of them normally use",
+        "Where Hana has just moved",
+        "How long the exhibition has been open"
+      ],
+      "why": "いつものところ relies on a shared routine. A newcomer would still need a landmark."
+    },
+    {
+      "id": "s17",
+      "question": "Hana doesn't know her way. What has Maya offered to do?",
+      "choices": [
+        "Meet her at the lift and go with her",
+        "Wait at the record shop entrance",
+        "Give her directions by phone"
+      ],
+      "why": "迎えに行きます is an offer to go and meet someone. The lift is where their walk together starts."
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 import gzip, json, re
 from functools import lru_cache
-from voices import ADVANCED, story, parts as note_parts, say, ROOT, WORK, punct
+from voices import ADVANCED, BEGINNER, CURRENT, story, parts as note_parts, say, ROOT, WORK, punct
 
 
 @lru_cache(maxsize=1)
@@ -17,9 +17,9 @@ def study(track, n, legacy=False):
         k = n - lag
         if legacy and k > 0:
             continue
-        if k <= 0 and track == "zh1":
+        if k <= 0 and track in BEGINNER:
             continue
-        if track in ADVANCED:
+        if track in (*ADVANCED, *CURRENT):
             origin = track if k > 0 else f"ko{int(track[-1])-1}"
             number = k if k > 0 else k + 30
             rows = [r for a in story(origin, number)[1] for r in a["rows"]]
@@ -61,11 +61,13 @@ def study(track, n, legacy=False):
 
 
 def local(track, t):
-    return t.replace("Korean", "Mandarin") if track == "zh1" else t
+    return t.replace(
+        "Korean", {"zh1": "Mandarin", "es1": "Spanish", "ja1": "Japanese"}.get(track, "Korean")
+    )
 
 
 def cues(classic=False):
-    for track in ["zh1", "ko2"] if classic else ["ko3"]:
+    for track in ["zh1", "ko2"] if classic else ["ko3", *CURRENT]:
         for role, pools in [
             ("soft", [INTRO, RESPOND, SWAP, RECAP]),
             ("cue", [CHAIN, REVIEW, CALL, HOME, FREE, MINI, PAIRS, BRIDGE, SPOT, ROLE]),
@@ -135,7 +137,13 @@ FREE = [
     "One for you to try on your own.",
     "Try this in your own words.",
 ]
-MINI = ["Try the whole thing.", "Put it together.", "All of it now.", "From the top.", "Join it up."]
+MINI = [
+    "Try the whole thing.",
+    "Put it together.",
+    "All of it now.",
+    "From the top.",
+    "Join it up.",
+]
 PAIRS = ["Hear the two sides together.", "Listen to the exchange.", "Listen to them together."]
 BRIDGE = [
     "Now change the situation.",
@@ -167,7 +175,15 @@ RECALL = ["One last round, from memory.", "Without the script.", "Find the words
 
 
 def syllables(t):
-    return len(re.findall("[가-힣一-鿿]", t))
+    # Approximate the time needed to reproduce a phrase. Japanese kanji
+    # often occupy two beats. In Spanish count vowel groups, not letters.
+    han = len(re.findall("[一-鿿]", t))
+    kana = len(re.findall("[ぁ-んァ-ヴー]", t))
+    if kana:
+        return 2 * han + kana - len(re.findall("[ゃゅょャュョ]", t))
+    if han or re.search("[가-힣]", t):
+        return han + len(re.findall("[가-힣]", t))
+    return len(re.findall(r"[aeiouáéíóúü]+|\by\b", t.lower()))
 
 
 def compose(track, n, extra=0):
@@ -182,12 +198,12 @@ def compose(track, n, extra=0):
     section = None
 
     def put(actor, text, gap=0.87, r=None, tag="", focus=""):
-        e = say(actor, text)
+        e = say(actor, text, track)
         e.update(section=section, gap=gap, tag=tag, refId=r["id"] if r else "", focus=focus)
         events.append(e)
 
     def pick(pool, k=0):
-        if track in ADVANCED:
+        if track in ADVANCED or (track in CURRENT and n > 2):
             if pool is CALL:
                 pool = QUICK
             elif pool is RESPOND:
@@ -196,6 +212,8 @@ def compose(track, n, extra=0):
                 pool = SWITCH_SIDES
             elif pool is RECAP:
                 pool = RECALL
+        if track in CURRENT and n <= 2 and pool in (RESPOND, SWAP, RECAP):
+            return local(track, pool[n - 1])
         return local(track, pool[(n + k) % len(pool)])
 
     def wait(t, mode="recall"):
@@ -267,7 +285,9 @@ def compose(track, n, extra=0):
         put("host", a["scene"], 1.32)
         if j:
             conversation(rows)
-        if j == 0 and (track not in ADVANCED or n == 1):
+        if j == 0 and (
+            track not in (*ADVANCED, *CURRENT) or n == 1 or (track in CURRENT and n <= 3)
+        ):
             put("soft", INTRO[min(n - 1, 4)] if n <= 5 else pick(INTRO[2:]), 1.18)
         for i, r in enumerate(rows):
             if i == 2:
@@ -330,7 +350,7 @@ def compose(track, n, extra=0):
         put("soft", a["solution"], 1.55)
         if j == 0:
             chapter("return", "Another day")
-            put("cue", pick(CALL if n == 1 and track == "zh1" else REVIEW), 1.12)
+            put("cue", pick(CALL if n == 1 and track in BEGINNER else REVIEW), 1.12)
             for r in reviews[:2]:
                 recall(r, True)
         elif j == 1:
@@ -343,7 +363,7 @@ def compose(track, n, extra=0):
             ko(bridge, gap=1.6)
         else:
             chapter("distance", "A familiar voice")
-            put("cue", pick(CALL if n < 4 and track == "zh1" else REVIEW, 3))
+            put("cue", pick(CALL if n < 4 and track in BEGINNER else REVIEW, 3))
             for r in reviews[2:]:
                 recall(r, True)
         if extra >= 10 + j:

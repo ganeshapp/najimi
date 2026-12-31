@@ -3,10 +3,23 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 typedef RowData = Map<String, dynamic>;
-const tracks = ['zh1', 'ko1', 'ko2', 'ko3', 'ko4', 'ko5'];
+const tracks = ['zh1', 'es1', 'ja1', 'ko1', 'ko2', 'ko3', 'ko4', 'ko5'];
+String languageCode(String track) => track.substring(0, 2);
+String? nextTrack(String track) {
+  final candidate = '${languageCode(track)}${level(track) + 1}';
+  return tracks.contains(candidate) ? candidate : null;
+}
+
+(String, String)? readingHelp(String track) => switch (languageCode(track)) {
+  'zh' => ('pinyin', 'Pinyin'),
+  'ja' => ('romaji', 'Rōmaji'),
+  _ => null,
+};
 int level(String t) => int.parse(t.substring(2));
 String storyName(String t) => switch (t) {
   'zh1' => 'The usual place',
+  'es1' => 'The green bench',
+  'ja1' => 'One corner, two views',
   'ko1' => 'First encounters',
   'ko2' => 'A new home',
   'ko3' => 'Neighbourhood life',
@@ -14,9 +27,17 @@ String storyName(String t) => switch (t) {
   'ko5' => 'Back among friends',
   _ => throw ArgumentError.value(t),
 };
-String language(String track) => track == 'zh1' ? 'Mandarin' : 'Korean';
+String language(String track) => switch (languageCode(track)) {
+  'zh' => 'Mandarin',
+  'es' => 'Spanish',
+  'ja' => 'Japanese',
+  'ko' => 'Korean',
+  _ => throw ArgumentError.value(track),
+};
 String location(String track) => switch (track) {
   'zh1' => 'Shanghai',
+  'es1' => 'Madrid',
+  'ja1' => 'Tokyo',
   'ko1' || 'ko5' => 'Seoul',
   'ko2' || 'ko3' => 'Busan',
   'ko4' => 'Jeonju',
@@ -34,7 +55,9 @@ class Lesson {
   String get id => json['id'];
   String get title => json['title'];
   String get track => json['track'];
-  bool get chinese => track == 'zh1';
+  String get code => languageCode(track);
+  String? get readingKey => readingHelp(track)?.$1;
+  String? get nextLevel => nextTrack(track);
   int get number => json['number'];
   String get outcome => json['outcome'];
   String get url => json['url'];
@@ -74,12 +97,7 @@ class Lesson {
         'text': text,
         'repeat': isReply,
         'recall': isReply || role == 'prompt',
-        'language':
-            ref == null
-                ? 'en'
-                : chinese
-                ? 'zh'
-                : 'ko',
+        'language': ref == null ? 'en' : code,
         'korean': ref == null ? '' : text,
         'english': ref?['en'] ?? '',
         if (track != 'ko1') 'py': ref?['py'] ?? '',
@@ -97,7 +115,8 @@ class Lesson {
   late final String searchable = normalized(
     '$title $outcome ${references.map(referenceText).join(" ")} ${grammar.map((g) => g["pattern"]).join(" ")}',
   );
-  bool matches(String s) => containsQuery(searchable, s);
+  bool matches(String s) =>
+      containsQuery(searchable, s, japanese: code == 'ja');
 }
 
 String referenceText(RowData r) =>
@@ -109,13 +128,34 @@ String normalized(String s) {
   for (var i = 0; i < vowels.length; i++) {
     v = v.replaceAll(RegExp('[${vowels[i]}]'), 'aeiouu'[i]);
   }
-  return v.replaceAll(RegExp(r'[\s.,!?，。！？、’“”·\x27\-]+'), '');
+  // Make a Spanish line findable without a Spanish keyboard. Treat the
+  // two kana syllabaries alike for Japanese words such as マヤ and まや.
+  return v
+      .replaceAll('ñ', 'n')
+      .replaceAllMapped(
+        RegExp('[ァ-ヶ]'),
+        (m) => String.fromCharCode(m[0]!.codeUnitAt(0) - 0x60),
+      )
+      .replaceAll(RegExp(r'[\s.,!?¡¿，。！？、’“”「」·・\x27\-\u0300-\u0308]+'), '');
 }
 
-bool containsQuery(String value, String query) {
+// Japanese keyboards often spell a long vowel with two letters, while
+// the reading on screen uses a macron. Match either form without changing
+// the displayed spelling.
+String japaneseQuery(String v) {
+  return v
+      .replaceAll('ou', 'o')
+      .replaceAll('oo', 'o')
+      .replaceAll('uu', 'u')
+      .replaceAll('aa', 'a')
+      .replaceAll('ee', 'e');
+}
+
+bool containsQuery(String value, String query, {bool japanese = false}) {
   if (query.trim().isEmpty) return true;
   final q = normalized(query);
   if (value.contains(q)) return true;
+  if (japanese && japaneseQuery(value).contains(japaneseQuery(q))) return true;
   final unnumbered = q.replaceAll(RegExp(r'(?<=[a-z])[1-5]'), '');
   if (unnumbered.isEmpty) return false;
   if (unnumbered != q && value.contains(unnumbered)) return true;

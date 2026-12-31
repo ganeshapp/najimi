@@ -32,7 +32,12 @@ TextStyle native(Lesson l, [double size = 22, Color color = ink]) => TextStyle(
   color: color,
   fontWeight: FontWeight.w600,
   height: 1.45,
-  locale: l.chinese ? const Locale('zh', 'CN') : const Locale('ko', 'KR'),
+  locale: switch (l.code) {
+    'zh' => const Locale('zh', 'CN'),
+    'ja' => const Locale('ja', 'JP'),
+    'es' => const Locale('es', 'ES'),
+    _ => const Locale('ko', 'KR'),
+  },
 );
 RoundedRectangleBorder rounded(double radius) =>
     RoundedRectangleBorder(borderRadius: BorderRadius.circular(radius));
@@ -43,14 +48,24 @@ String speedText(double s) =>
     '${s.toStringAsFixed(2).replaceAll(RegExp(r"\.?0+$"), "")}×';
 String cityName(String t) => switch (t) {
   'zh1' => '上海',
+  'es1' => 'Delicias',
+  'ja1' => '東京',
   'ko1' || 'ko5' => '서울',
   'ko4' => '전주',
   _ => '부산',
 };
-String initials(String t) => switch (t) {
-  'zh1' => '中',
-  'ko1' => '한',
-  _ => '한',
+// The pictures use two or three equal-height panels. Their order stays
+// fixed even when we reorder the courses in the picker.
+(String, double) _cover(String track) => switch (track) {
+  'zh1' => ('cities', -1.0),
+  'ko1' => ('cities', 0.0),
+  'ko2' => ('cities', 1.0),
+  'ko3' => ('korea', -1.0),
+  'ko4' => ('korea', 0.0),
+  'ko5' => ('korea', 1.0),
+  'es1' => ('madrid-tokyo', -1.0),
+  'ja1' => ('madrid-tokyo', 1.0),
+  _ => throw ArgumentError.value(track),
 };
 String refKey(Lesson l, RowData r) => '${l.id}/${r['id']}';
 void go(BuildContext c, Widget w) =>
@@ -183,9 +198,9 @@ class City extends StatelessWidget {
             width: 1000,
             height: 325,
             child: Image.asset(
-              level(track) >= 3 ? 'assets/korea.png' : 'assets/cities.png',
+              'assets/${_cover(track).$1}.webp',
               fit: BoxFit.cover,
-              alignment: Alignment(0, tracks.indexOf(track) % 3 - 1.0),
+              alignment: Alignment(0, _cover(track).$2),
               excludeFromSemantics: true,
             ),
           ),

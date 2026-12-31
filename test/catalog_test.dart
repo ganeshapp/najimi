@@ -18,7 +18,7 @@ void _checkCaptions(Lesson lesson) {
   expect(chapters, hasLength(lesson.chapters.length), reason: id);
   final visits = <String>[];
   final firstUse = <String, int>{};
-  final target = lesson.chinese ? 'zh' : 'ko';
+  final target = lesson.track.substring(0, 2);
   final pauses = RegExp(r'[\s,.!?，。！？、…]+');
   var previousEnd = 0;
   for (final cue in lesson.timeline) {
@@ -75,7 +75,7 @@ void _checkCaptions(Lesson lesson) {
         cue['py'] != ref['py'] ||
         (cue['text'] as String).replaceAll(pauses, '') !=
             (ref['ko'] as String).replaceAll(pauses, '')) {
-      fail('$where disagrees with the text, translation or pinyin of $key.');
+      fail('$where disagrees with the text, translation or reading of $key.');
     }
   }
   expect(visits, orderedEquals(chapters.keys), reason: id);
@@ -94,7 +94,7 @@ void main() {
   final byId = {for (final lesson in lessons) lesson.id: lesson};
 
   test('each city has a consecutive series of half-hour lessons', () {
-    expect(lessons, hasLength(180));
+    expect(lessons, hasLength(240));
     expect(byId, hasLength(lessons.length));
     for (final track in tracks) {
       const count = 30;
@@ -153,40 +153,37 @@ void main() {
     },
   );
 
-  test(
-    'cards include translations, Mandarin readings and linked word help',
-    () {
-      for (final lesson in lessons) {
-        final refs = lesson.byId;
-        expect(refs, hasLength(lesson.references.length), reason: lesson.id);
-        expect(refs.values.map((r) => r['kind']).toSet(), {'sentence', 'word'});
-        for (final ref in lesson.references) {
-          final key = ref['id'] as String;
-          final where = '${lesson.id}/$key';
-          _requireText(ref, [
-            'id',
-            'ko',
-            'en',
-            'audio',
-            if (lesson.chinese) 'py',
-          ], where);
-          expect(ref['audio'], 'reference/$key.m4a', reason: where);
-          if (lesson.url.isNotEmpty) {
-            expect(lesson.files, contains(ref['audio']), reason: where);
-          }
-          for (final part in ref['parts'] as List) {
-            expect(refs[part]?['kind'], 'word', reason: where);
-            expect(refs[part]?['parent'], key, reason: where);
-          }
-          final parent = ref['parent'];
-          if (parent != null) {
-            expect(refs[parent]?['kind'], 'sentence', reason: where);
-            expect(refs[parent]?['parts'], contains(key), reason: where);
-          }
+  test('cards include translations, pinyin, rōmaji and linked word help', () {
+    for (final lesson in lessons) {
+      final refs = lesson.byId;
+      expect(refs, hasLength(lesson.references.length), reason: lesson.id);
+      expect(refs.values.map((r) => r['kind']).toSet(), {'sentence', 'word'});
+      for (final ref in lesson.references) {
+        final key = ref['id'] as String;
+        final where = '${lesson.id}/$key';
+        _requireText(ref, [
+          'id',
+          'ko',
+          'en',
+          'audio',
+          if (lesson.track == 'zh1' || lesson.track == 'ja1') 'py',
+        ], where);
+        expect(ref['audio'], 'reference/$key.m4a', reason: where);
+        if (lesson.url.isNotEmpty) {
+          expect(lesson.files, contains(ref['audio']), reason: where);
+        }
+        for (final part in ref['parts'] as List) {
+          expect(refs[part]?['kind'], 'word', reason: where);
+          expect(refs[part]?['parent'], key, reason: where);
+        }
+        final parent = ref['parent'];
+        if (parent != null) {
+          expect(refs[parent]?['kind'], 'sentence', reason: where);
+          expect(refs[parent]?['parts'], contains(key), reason: where);
         }
       }
-    },
-  );
+    }
+  });
 
   test('grammar examples open sentences from the same lesson', () {
     for (final lesson in lessons) {
@@ -279,7 +276,7 @@ void main() {
   );
 
   test(
-    'spaced review brings back actual earlier lines across Korean levels',
+    'spaced review brings back actual earlier lines within each language',
     () {
       final seen = <String>{};
       for (final lesson in lessons) {
@@ -295,7 +292,7 @@ void main() {
           final prior = byId[sourceId];
           if (prior == null ||
               !seen.contains(sourceId) ||
-              prior.chinese != lesson.chinese) {
+              prior.code != lesson.code) {
             fail('$id references an unavailable earlier lesson ($sourceId).');
           }
           sources.add(sourceId);
@@ -326,13 +323,16 @@ void main() {
   );
 
   test(
-    'advanced units preserve the voices, chapter structure and reusable phrases',
+    'new courses preserve the voices, chapter structure and reusable phrases',
     () {
-      for (final l in lessons.where((l) => level(l.track) >= 3)) {
+      for (final l in lessons.where(
+        (l) => level(l.track) >= 3 || ['es1', 'ja1'].contains(l.track),
+      )) {
         final where = l.id;
+        final tag = l.code == 'ko' ? 'korean-3-5-v1' : 'spanish-japanese-1-v1';
         expect(
           l.url,
-          'https://github.com/ganeshapp/najimi-assets/releases/download/korean-3-5-v1/$where-r1.zip',
+          'https://github.com/ganeshapp/najimi-assets/releases/download/$tag/$where-r1.zip',
         );
         expect(l.grammar, hasLength(3));
         expect(
@@ -355,10 +355,61 @@ void main() {
             );
           }
         }
-        if (l.number == 1) {
+        if (l.number == 1 && l.code == "ko") {
           expect(l.previous, contains(lessonId('ko${level(l.track) - 1}', 30)));
         }
       }
     },
   );
+
+  test('the next course stays within the same language', () {
+    for (final track in tracks) {
+      final lesson = byId[lessonId(track, 30)]!;
+      expect(
+        lesson.nextLevel,
+        <String, String>{
+          'ko1': 'ko2',
+          'ko2': 'ko3',
+          'ko3': 'ko4',
+          'ko4': 'ko5',
+        }[track],
+      );
+    }
+  });
+
+  test('Madrid searches accept unaccented text and Spanish punctuation', () {
+    final lesson = byId['es1-01']!;
+    for (final q in [
+      '¿De dónde eres?',
+      'de donde eres',
+      'hablas espanol',
+      '¿HABLAS INGLÉS?',
+      'más despacio',
+    ]) {
+      expect(lesson.matches(q), isTrue, reason: q);
+    }
+    expect(lesson.readingKey, isNull);
+    expect(lesson.matches('Konnichiwa'), isFalse);
+  });
+
+  test('Tokyo searches accept either kana script and keyboard romaji', () {
+    final first = byId['ja1-01']!;
+    expect(first.readingKey, 'romaji');
+    for (final q in [
+      'こんにちは',
+      'まやです',
+      'マヤです',
+      'konnichiwa',
+      'hajimemashite',
+      'sō desu',
+      'sou desu',
+    ]) {
+      expect(first.matches(q), isTrue, reason: q);
+    }
+    final station = byId['ja1-03']!;
+    for (final q in ['高円寺駅', 'Kōenji-eki', 'Koenji eki', 'Kouenji eki']) {
+      expect(station.matches(q), isTrue, reason: q);
+    }
+    expect(first.matches('me llamo'), isFalse);
+  });
 }

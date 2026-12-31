@@ -21,7 +21,14 @@ def lesson(track, n, title, outcome, patterns, previous):
 
 def card(sid, kind, ko, en, task="", note="", prior=None):
     obj = dict(
-        id=sid, kind=kind, ko=ko, en=en, task=task, note=note, parts=[], audio=f"reference/{sid}.m4a"
+        id=sid,
+        kind=kind,
+        ko=ko,
+        en=en,
+        task=task,
+        note=note,
+        parts=[],
+        audio=f"reference/{sid}.m4a",
     )
     if prior:
         obj["reviewLesson"] = prior
@@ -83,11 +90,14 @@ def info(track, n, events):
     meta, acts, builds, bridge = story(track, n)
     reviews = [r for r in study(track, n) if "reviewLesson" in r]
     k = bridge["src"]
-    if k:
+    if k < 0:
         prev = "v3" if track == "ko2" else f"ko{int(track[-1])-1}"
-        bridge["reviewLesson"] = f"{prev}-{-k:02}" if k < 0 else f"{track}-{k:02}"
+        bridge["reviewLesson"] = f"{prev}-{-k:02}"
+    elif k:
+        bridge["reviewLesson"] = f"{track}-{k:02}"
+    readings = {"zh1": "parts.json", "ja1": "ja1-parts.json"}.get(track)
     subpy = iter(
-        json.loads((ROOT / "course/parts.json").read_text())[f"{n:02}"] if track == "zh1" else []
+        json.loads((ROOT / "course" / readings).read_text())[f"{n:02}"] if readings else []
     )
     outline = lesson(
         track,
@@ -116,22 +126,24 @@ def info(track, n, events):
         )
         sentence.update(py=r["py"], speaker=r["voice"])
         refs.append(sentence)
-        audio[sid] = say(r["voice"].upper() if r not in reviews else r["voice"], r["ko"])
+        audio[sid] = say(r["voice"].upper() if r not in reviews else r["voice"], r["ko"], track)
         if r in reviews or r == bridge:
             continue
         wordid = "w" + sid[1:]
         sentence["parts"].append(wordid)
         refs.append(
-            card(wordid, "word", r["word"], r["gloss"], note=r["coach"], prior=r.get("reviewLesson"))
+            card(
+                wordid, "word", r["word"], r["gloss"], note=r["coach"], prior=r.get("reviewLesson")
+            )
         )
         refs[-1].update(py=r["wpy"], parent=sid)
-        audio[wordid] = say("slow", punct(r["word"]))
+        audio[wordid] = say("slow", punct(r["word"]), track)
         for k, (ko, en) in enumerate(builds.get(sid, [])):
             sub = f"{sid}-part-{k+1}"
             refs.append(card(sub, "word", ko, en, note="Build up to " + r["ko"]))
             sentence["parts"].append(sub)
             refs[-1].update(py=next(subpy, ""), parent=sid)
-            audio[sub] = say(r["voice"].upper(), ko)
+            audio[sub] = say(r["voice"].upper(), ko, track)
             for e in events:
                 if e["refId"] == sid and e["text"] == ko:
                     e["refId"] = sub

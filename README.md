@@ -2,28 +2,30 @@
 
 *A little more at home, every day.*
 
-Learn Mandarin and Korean through conversations with the same people over time. Follow a commute, make a plan, change it, and get to know a neighbourhood well enough that “the usual place” means something.
+Learn Mandarin, Spanish, Japanese and Korean through conversations with the same people over time. Follow a commute, make a plan, change it, and get to know a neighbourhood well enough that “the usual place” means something.
 
-[Install the Android app](https://github.com/ganeshapp/najimi/releases/latest) · [Browse all 180 lessons](https://github.com/ganeshapp/najimi-assets)
+[Install the Android app](https://github.com/ganeshapp/najimi/releases/latest) · [Browse all 240 lessons](https://github.com/ganeshapp/najimi-assets)
 
-## Six courses
+## Eight courses
 
 | Course | First meeting | Where it goes |
 | --- | --- | --- |
 | Shanghai · Mandarin 1 | Introduce yourself by the office window near Jing’an Temple. | Get around Changning, share a meal, handle a move and welcome the next neighbour. |
+| Madrid · Spanish 1 | Meet Vera at the front door in Delicias. | Navigate the Metro, make friends, plan a surprise and show a newcomer the neighbourhood. |
+| Tokyo · Japanese 1 | Meet Ken by the lift in Kōenji. | Take a local train, return a borrowed umbrella and put on a small exhibition at a record shop. |
 | Seoul · Korean 1 | Order coffee for two. | Find a home, make plans and organise a farewell for Jisoo. |
 | Busan · Korean 2 | Jisoo calls after her move. | Pass on news, read the mood, soften a refusal and plan a visit. |
 | Busan · Korean 3 | Sora comes to visit with the map Minsu brought home. | Sort out a delivery, join a game, get to know neighbours and organise a photo walk. |
 | Jeonju · Korean 4 | Sora’s aunt shows Jisoo around her guesthouse. | Interpret a hesitant answer, negotiate a change, untangle crossed messages and help guests feel at home. |
 | Seoul · Korean 5 | Minsu is waiting at the station with an umbrella Jisoo left behind. | Pick up on teasing, repair a misunderstanding, tell stories together and welcome a newcomer. |
 
-Each course contains thirty 30-minute lessons. **Today** opens in Shanghai on first use. Tap the language at the top to switch courses. Your place in each one stays on this phone. At the end of a Korean course you can jump straight to the next level. You can also start at any level from the course menu.
+Each course contains thirty 30-minute lessons. That’s 120 hours across the library. **Today** opens in Shanghai on first use. Tap the language at the top to switch courses. Your place in each one stays on this phone. At the end of a Korean course you can jump straight to the next level. You can also start at any level from the course menu.
 
 - **Listen** to a whole exchange, learn it in pieces, then speak in the pauses before the other person answers. Earlier phrases return in later lessons, even across level changes. Each new course picks up a thread from the one before.
 - **Take a role** for just the conversational practice or choose **Review** to answer from memory. All three modes have their own bookmarks. The player resumes with a two-second lead-in.
-- **Explore** sentences, words and grammar without downloading audio. Search by characters, pinyin with or without tones, Hangul or English. Choose **All levels** in Korean to include the other four courses. Tap a line for its notes, related clips and recording position.
+- **Explore** sentences, words and grammar without downloading audio. Search in English or the local script. Type Spanish without accents, use Mandarin pinyin with or without tones, or enter Japanese rōmaji with or without macrons. Choose **All levels** in Korean to include the other four courses. Tap a line for its notes, related clips and recording position.
 - **Practise** with a listening question or try saying a reply before revealing the model. Save lines for later. Review intervals grow when you remember them.
-- **You** holds reading preferences, saved material, downloads and progress. No account, microphone, analytics or system speech voices are required.
+- **You** holds reading preferences, saved material, downloads and progress. Toggle rōmaji and pinyin independently. No account, microphone, analytics or system speech voices are required.
 
 ## Installing and managing audio
 

@@ -1,0 +1,25 @@
+The new neighbour|Meet a neighbour, catch a name and ask to hear something again.|A cardboard box is holding the lift door open in a Tokyo apartment building. Two neighbours meet. Which name do you hear twice?|Ken. Maya tries his name back with a little lift in her voice. That's one way to check you heard it.|Imagine you're by the lift. Greet a neighbour, give your own name and try asking theirs. Add a friendly closing.
+# At the lift|Maya puts her box down. Ken steps out of the lift to help.|はじめまして · …です|Say your name, then add a short polite ending. That's a whole introduction. You can leave the word for I out of it.|Who checks the name first?|Maya checks Ken's name. He confirms it.|Use the greeting for a first meeting just once with each new person.|f,m
+こんにちは。|Hello.|Greet a neighbour in the afternoon.|こんにちは|hello|The last sound is a clear open vowel. Let it ring for a beat.|Konnichiwa.|konnichiwa
+こんにちは。はじめまして。|Hello. Nice to meet you.|Greet her back and mark this as your first meeting.|はじめまして|nice to meet you|Try five little beats, with a light touch on the fourth.|Konnichiwa. Hajimemashite.|hajimemashite
+マヤです。|I'm Maya.|Introduce yourself as Maya.|マヤ|Maya|Listen for the name before the polite ending. Your own name fits there too.|Maya desu.|Maya
+ケンです。|I'm Ken.|Give your name as Ken.|ケン|Ken|Let the nasal sound at the end of his name take a beat of its own.|Ken desu.|Ken
+ケンさん？|Ken?|Check that his name is Ken.|ケンさん|Ken, addressed politely|The little title after a name is for the other person. Leave it off your own name.|Ken-san?|Ken-san
+はい、そうです。|Yes, that's right.|Confirm she got your name right.|そうです|that's right|Hold the first vowel a little longer. You can use this to confirm a guess.|Hai, sō desu.|sō desu
+# Upstairs|The lift doors open again. Ken points to the buttons.|何階ですか · …階です|The word for floor comes after the number. To ask which floor, replace the number with a question word and add a small question sound at the end.|Who lives higher up?|Maya is on the third floor. Ken is one floor below her.|Try the question as one flowing phrase. Keep the final sound light.|m,f
+何階ですか？|Which floor?|Your hand is on the buttons. Ask which floor.|何階|which floor|Listen for the hard sound in the middle. It changes with the number.|Nangai desu ka?|nangai
+三階です。|The third floor.|Ask for the third floor by naming it.|三階|third floor|The number three runs straight into the sound for floor.|Sangai desu.|sangai
+三階ですね。|The third floor, right?|Check that she said the third floor.|ですね|right|A tiny ending asks for agreement. Try it after a statement you think is true.|Sangai desu ne.|desu ne
+はい。ケンさんは？|Yes. And you, Ken?|Confirm and ask Ken the same question.|ケンさんは|what about you, Ken|The name and one extra sound carry the whole question.|Hai. Ken-san wa?|Ken-san wa
+僕の部屋は二階です。|My flat's on the second floor.|As Ken, say your flat is on the second floor.|二階|second floor|Ken uses a gentle, often masculine word for I. A short linking sound turns it into my.|Boku no heya wa nikai desu.|nikai
+あ、二階ですか。|Oh, the second floor?|Show you just found out he's on the second floor.|二階ですか|the second floor|That little opening sound buys you a moment to take in the news.|A, nikai desu ka.|nikai desu ka
+# A second hearing|Ken mentions the area as the lift goes up. Maya misses the name.|もう一度 · お願いします|Start with once more. Add the polite request you hear at the end. You can reuse that ending whenever someone can give you what you need.|What was the word Maya missed?|The name of their neighbourhood, Koenji. She gets it the second time.|If you lose a word, stop the conversation briefly. Repeat back just the part you caught.|m,f
+高円寺は初めてですか？|Is this your first time in Koenji?|Ask if this is her first time in Koenji.|初めて|for the first time|There's a family resemblance to the greeting you used at the lift.|Kōenji wa hajimete desu ka?|hajimete
+すみません。もう一度お願いします。|Sorry. Once more, please.|Apologise briefly and ask to hear that again.|もう一度|once more|Give the first vowel two beats. The rest means one time.|Sumimasen. Mō ichido onegaishimasu.|mō ichido
+高円寺。|Koenji.|Give just the neighbourhood name.|高円寺|Koenji|Keep the long opening vowel separate from the next vowel.|Kōenji.|Kōenji
+あ、はい。初めてです。|Oh, yes. It's my first time.|Say you understand now and it's your first time.|はい|yes|A short yes can also tell someone you're listening.|A, hai. Hajimete desu.|hai
+よろしくお願いします。|It's good to have you here.|Give the polite closing to a first introduction.|よろしくお願いします|I look forward to knowing you|Think of this as opening a relationship. The exact English words depend on the occasion.|Yoroshiku onegaishimasu.|yoroshiku onegaishimasu
+こちらこそ。|Likewise.|Return his warm wish in two short parts.|こちらこそ|likewise|This puts the feeling back on your side. It makes a warm reply.|Kochira koso.|kochira koso
++s11|二階です。|部屋は二階です。|The second floor. / The flat is on the second floor.
++s14|お願いします。|もう一度お願いします。|Please. / Once more, please.
+@00|A different neighbour gets in. Give Maya's name and her floor.|マヤです。三階です。|Maya desu. Sangai desu.|I'm Maya. I'm on the third floor.|Join two little statements. Each one already has its own polite finish.

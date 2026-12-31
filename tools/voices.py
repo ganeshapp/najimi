@@ -5,11 +5,16 @@ from concurrent.futures import ThreadPoolExecutor
 import hashlib, json, os, re, sys, subprocess, time, traceback
 
 ADVANCED = ("ko3", "ko4", "ko5")
+CURRENT = ("es1", "ja1")
+BEGINNER = ("zh1", *CURRENT)
+READINGS = ("zh1", "ja1")
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 WORK = ROOT / "artifacts"
 CLIPS = WORK / "clips"
-DART = Path(os.getenv("NAJIMI_DART", Path.home() / "development/flutter/bin/cache/dart-sdk/bin/dart"))
+DART = Path(
+    os.getenv("NAJIMI_DART", Path.home() / "development/flutter/bin/cache/dart-sdk/bin/dart")
+)
 PKG = HERE / ".dart_tool/package_config.json"
 for f in (CLIPS, WORK / "logs", WORK / "packs"):
     f.mkdir(exist_ok=True, parents=True)
@@ -23,13 +28,77 @@ EN = {
 }
 
 
-def say(role, text):
+# Keep kanji on the cards. Give the model kana for ambiguous readings
+# where the lesson is teaching a particular counter or time expression.
+def pronunciation(text):
+    if text == "鳥。":
+        return "とり。"
+    for written, spoken in (
+        ("三〇二号室", "さんまるにごうしつ"),
+        ("四階", "よんかい"),
+        ("八百円", "はっぴゃくえん"),
+        ("千五百円", "せんごひゃくえん"),
+        ("十一時", "じゅういちじ"),
+        ("何号室", "なんごうしつ"),
+        ("何名様", "なんめいさま"),
+        ("何曜日", "なんようび"),
+        ("何枚", "なんまい"),
+        ("一台", "いちだい"),
+        ("一本", "いっぽん"),
+        ("二本", "にほん"),
+        ("三人", "さんにん"),
+        ("一回", "いっかい"),
+        ("辛い", "からい"),
+        ("描い", "かい"),
+        ("描き", "かき"),
+        ("描く", "かく"),
+        ("端で", "はしで"),
+        ("入ります", "はいります"),
+        ("展示会を開き", "展示会をひらき"),
+        ("降って", "ふって"),
+        ("空いて", "あいて"),
+        ("降ります", "おります"),
+        ("降りた", "おりた"),
+        ("降りました", "ふりました"),
+        ("降りそう", "ふりそう"),
+        ("三十分", "さんじゅっぷん"),
+        ("開きます", "あきます"),
+        ("開く前", "あく前"),
+        ("何時", "なんじ"),
+        ("明日", "あした"),
+        ("阿佐ヶ谷", "あさがや"),
+        ("角", "かど"),
+        ("何階", "なんがい"),
+        ("三階", "さんがい"),
+        ("十分", "じゅっぷん"),
+        ("何分", "なんぷん"),
+        ("七時", "しちじ"),
+        ("四時", "よじ"),
+        ("九時", "くじ"),
+    ):
+        text = text.replace(written, spoken)
+    return text
+
+
+def say(role, text, track=None):
     text = text.strip().replace("’", "'").replace("…", "...")
     if role in EN:
         lang = "en"
         voice = 9
         speed, level = EN[role]
-        assert text and not re.search("[가-힣一-鿿]", text), text
+        assert text and not re.search("[가-힣一-鿿ぁ-ヿ]", text), text
+    elif track in CURRENT:
+        lang = track[:2]
+        if lang == "es":
+            assert re.search("[a-zA-ZáéíóúüñÁÉÍÓÚÜÑ]", text) and not re.search(
+                "[0-9가-힣一-鿿ぁ-ヿ]", text
+            ), text
+        else:
+            assert re.search("[一-鿿ぁ-ヿ]", text) and not re.search("[가-힣a-zA-Z0-9]", text), text
+        voice = {"f": 0, "m": 5, "g": 3, "h": 7}["f" if role == "slow" else role.lower()]
+        speed, level = (
+            (0.70, -18.9) if role == "slow" else (0.77, -19.1) if role.isupper() else (0.94, -19.7)
+        )
     else:
         zh = bool(re.search("[一-鿿]", text))
         assert zh or re.search("[가-힣]", text), text
@@ -41,14 +110,28 @@ def say(role, text):
         speed, level = (
             ((0.73 if zh else 0.70), -18.9)
             if role == "slow"
-            else ((0.80 if zh else 0.75), -19.1) if role.isupper() else ((0.98 if zh else 0.96), -19.7)
+            else (
+                ((0.80 if zh else 0.75), -19.1)
+                if role.isupper()
+                else ((0.98 if zh else 0.96), -19.7)
+            )
         )
-    key = hashlib.sha256(f"njm1|{voice}|{lang}|{speed:.2f}|{text}".encode()).hexdigest()[:24]
-    return dict(key=key, text=text, voice=voice, lang=lang, speed=speed, level=level, actor=role)
+    spoken = pronunciation(text) if lang == "ja" else text
+    key = hashlib.sha256(f"njm1|{voice}|{lang}|{speed:.2f}|{spoken}".encode()).hexdigest()[:24]
+    return dict(
+        key=key,
+        text=text,
+        spoken=spoken,
+        voice=voice,
+        lang=lang,
+        speed=speed,
+        level=level,
+        actor=role,
+    )
 
 
 def punct(t):
-    return t if t[-1] in ".?!。？！" else t + ("。" if re.search("[一-鿿]", t) else ".")
+    return t if t[-1] in ".?!。？！" else t + ("。" if re.search("[一-鿿ぁ-ヿ]", t) else ".")
 
 
 def parts(t):
@@ -76,9 +159,9 @@ def story(track, n):
         assert len(cast) == 2 and cast[0] != cast[1], cast
         rows = []
         for i in range(6):
-            fields = split(lines[2 + a * 7 + i], 8 if track == "zh1" else 6)
+            fields = split(lines[2 + a * 7 + i], 8 if track in READINGS else 6)
             ko, en, prompt, word, gloss, coach = fields[:6]
-            py, wpy = fields[6:] if track == "zh1" else ("", "")
+            py, wpy = fields[6:] if track in READINGS else ("", "")
             rows.append(
                 dict(
                     id=f"s{a*6+i+1:02}",
@@ -130,7 +213,12 @@ def inventory(track, n):
     yield say("soft", m[3])
     yield say("soft", m[4])
     for a in acts:
-        for key, voice in [("scene", "host"), ("check", "ask"), ("solution", "soft"), ("tip", "aside")]:
+        for key, voice in [
+            ("scene", "host"),
+            ("check", "ask"),
+            ("solution", "soft"),
+            ("tip", "aside"),
+        ]:
             yield say(voice, a[key])
         for k, s in enumerate(parts(a["note"])):
             yield say("soft" if k == 0 else "host", s)
@@ -144,9 +232,9 @@ def inventory(track, n):
                 ("ask", r["prompt"]),
                 ("soft" if i % 2 == 0 else "aside", r["coach"]),
             ]:
-                yield say(role, t)
+                yield say(role, t, track)
             for ko, en in chains.get(r["id"], []):
-                yield say(r["voice"].upper(), ko)
+                yield say(r["voice"].upper(), ko, track)
                 yield say("mark", punct(en))
     for role, t in [
         ("ask", b["prompt"]),
@@ -155,16 +243,18 @@ def inventory(track, n):
         ("host", b["en"]),
         ("soft", b["coach"]),
     ]:
-        yield say(role, t)
+        yield say(role, t, track)
 
 
 def render(items, name):
-    items = list({e["key"]: e for e in items if not (CLIPS / (e["key"] + ".wav")).exists()}.values())
+    items = list(
+        {e["key"]: e for e in items if not (CLIPS / (e["key"] + ".wav")).exists()}.values()
+    )
     if not items:
         return
     count = min(int(os.getenv("NAJIMI_WORKERS", "4")), len(items))
     groups = [[] for _ in range(count)]
-    for lang in ["en", "ko", "zh"]:
+    for lang in ["en", "ko", "zh", "es", "ja"]:
         cost = [0] * count
 
         def effort(e):
@@ -195,20 +285,20 @@ def render(items, name):
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:] or [f"{track}-{n:02}" for track in ADVANCED for n in range(1, 31)]
+    args = sys.argv[1:] or [f"{track}-{n:02}" for n in range(1, 31) for track in CURRENT]
     from script import compose
 
     errors = []
     for key in args:
         t, n = key.split("-")
         try:
-            for _ in range(120):
+            for _ in range(720):
                 if path(t, int(n)).exists():
                     break
                 time.sleep(5)
             items = list(inventory(t, int(n)))
             # Bring back earlier takes even after local recording caches were cleared.
-            if t in ADVANCED:
+            if t in (*ADVANCED, *CURRENT):
                 items.extend(compose(t, int(n), 15))
             render(items, key)
             cues = WORK / "cues.json"

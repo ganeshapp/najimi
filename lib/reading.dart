@@ -60,13 +60,14 @@ class _ExploreState extends State<Explore> {
   @override
   Widget build(BuildContext c) {
     final lib = app(c), l = widget.lesson;
+    final track = l?.track ?? lib.track;
+    final code = languageCode(track);
     final scope =
         l != null
             ? [l]
             : allLevels
-            ? lib.all.where((unit) => !unit.chinese)
+            ? lib.all.where((unit) => unit.code == code)
             : lib.course;
-    final z = l?.chinese ?? lib.track == 'zh1';
     final grammar = filter == 2;
     final q = normalized(query);
     bool match(RowData r) =>
@@ -81,6 +82,7 @@ class _ExploreState extends State<Explore> {
             ),
           ),
           q,
+          japanese: code == "ja",
         );
     final data = <Entry>[
       for (final unit in scope)
@@ -100,10 +102,12 @@ class _ExploreState extends State<Explore> {
           child: Row(
             children: [
               Expanded(
-                child: SearchBox(
-                  z ? '汉字, pinyin or English' : '한국어 or English',
-                  (v) => setState(() => query = v),
-                ),
+                child: SearchBox(switch (code) {
+                  'zh' => '汉字, pinyin or English',
+                  'ja' => '日本語, rōmaji or English',
+                  'es' => 'Español or English',
+                  _ => '한국어 or English',
+                }, (v) => setState(() => query = v)),
               ),
               IconButton(
                 tooltip: saved ? 'Show all' : 'Show saved only',
@@ -131,7 +135,7 @@ class _ExploreState extends State<Explore> {
                       onSelected: (_) => setState(() => filter = i),
                     ),
                   ),
-                if (!z && l == null)
+                if (code == 'ko' && l == null)
                   FilterChip(
                     label: const Text('All levels'),
                     showCheckmark: true,
@@ -160,7 +164,7 @@ class _ExploreState extends State<Explore> {
                 ),
               IconButton(
                 tooltip: 'Reading settings',
-                onPressed: () => readingSettings(c, z),
+                onPressed: () => readingSettings(c, track),
                 icon: const Icon(Icons.tune_rounded),
               ),
             ],
@@ -258,7 +262,7 @@ class _ExploreState extends State<Explore> {
   }
 }
 
-void readingSettings(BuildContext c, bool zh) => sheet(
+void readingSettings(BuildContext c, String track) => sheet(
   c,
   Builder(
     builder:
@@ -267,7 +271,7 @@ void readingSettings(BuildContext c, bool zh) => sheet(
           children: [
             Text('Reading help', style: style(22, 800)),
             gap,
-            ...settings(c, zh),
+            ...settings(c, track),
             Text(
               'Tap a line to see its meaning and notes at any time.',
               style: style(14, 500, dim),
@@ -314,7 +318,7 @@ Widget smallRef(BuildContext c, Lesson l, RowData r) => InkWell(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(r['ko'], style: native(l, 18)),
-              if (l.chinese && app(c).setting('pinyin'))
+              if (app(c).showReading(l))
                 Text(r['py'], style: style(14, 600, teal)),
               Text(r['en'], style: style(14, 500, dim)),
             ],
@@ -346,7 +350,7 @@ class ReferenceCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(r['ko'], style: native(l)),
-                  if (l.chinese && lib.setting('pinyin'))
+                  if (lib.showReading(l))
                     Text(r['py'], style: style(16, 600, teal, 1.6)),
                   if (lib.setting('meaning')) ...[
                     const SizedBox(height: 5),
@@ -398,7 +402,7 @@ void reference(BuildContext c, Lesson l, RowData r) {
                 ],
               ),
               SelectableText(r['ko'], style: native(l, 26)),
-              if (l.chinese)
+              if (l.readingKey != null)
                 SelectableText(r['py'], style: style(17, 700, teal, 1.6)),
               const SizedBox(height: 6),
               SelectableText(r['en'], style: style(17, 600, ink, 1.5)),
@@ -570,8 +574,7 @@ class _DeckState extends State<Deck> {
                                   textAlign: TextAlign.center,
                                 ),
                                 if (open ||
-                                    !widget.review &&
-                                        lib.setting('pinyin')) ...[
+                                    !widget.review && lib.showReading(l)) ...[
                                   if (widget.review) ...[
                                     gap,
                                     Text(
@@ -580,7 +583,7 @@ class _DeckState extends State<Deck> {
                                       textAlign: TextAlign.center,
                                     ),
                                   ],
-                                  if (l.chinese) ...[
+                                  if (l.readingKey != null) ...[
                                     gap,
                                     Text(
                                       r['py'],

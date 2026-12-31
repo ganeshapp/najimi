@@ -49,7 +49,7 @@ void main(List<String> args) {
         final file = File('$root/${j["key"]}.wav');
         if (file.existsSync()) continue;
         final clip = engine.generateWithConfig(
-          text: j['text'],
+          text: j['spoken'] ?? j['text'],
           config: sherpa.OfflineTtsGenerationConfig(
             speed: (j['speed'] as num).toDouble(),
             sid: j['voice'],

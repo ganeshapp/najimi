@@ -327,11 +327,10 @@ class Today extends StatelessWidget {
                   ],
                 ),
               ),
-              if (!l.chinese &&
-                  level(l.track) < 5 &&
+              if (l.nextLevel != null &&
                   lib.done(l.track) == lib.course.length) ...[
                 gap,
-                nextCourse(c, lib, 'ko${level(l.track) + 1}'),
+                nextCourse(c, lib, l.nextLevel!),
               ],
               const SizedBox(height: 14),
               heading(
@@ -683,7 +682,7 @@ class You extends StatelessWidget {
                 padding: EdgeInsets.zero,
                 child: Column(
                   children: [
-                    ...settings(c, lib.track == 'zh1'),
+                    ...settings(c, lib.track),
                     const Divider(),
                     live(
                       p,
@@ -704,7 +703,7 @@ class You extends StatelessWidget {
                 child: Column(
                   children: [
                     const Brand(),
-                    Text('馴染み   ·   1.1.0', style: style(13, 600, dim)),
+                    Text('馴染み   ·   1.2.0', style: style(13, 600, dim)),
                     TextButton(
                       onPressed: () => visit(c, 'https://www.gapp.in'),
                       child: const Text('Made by gapp  ↗'),
@@ -719,7 +718,7 @@ class You extends StatelessWidget {
                           () => showLicensePage(
                             context: c,
                             applicationName: 'Najimi',
-                            applicationVersion: '1.1.0',
+                            applicationVersion: '1.2.0',
                           ),
                       child: const Text('Open source licences'),
                     ),
@@ -734,12 +733,12 @@ class You extends StatelessWidget {
   }
 }
 
-List<Widget> settings(BuildContext c, bool zh) {
+List<Widget> settings(BuildContext c, String track) {
   final lib = app(c);
   return [
     for (final (key, name) in [
       ('captions', 'Live captions'),
-      if (zh) ('pinyin', 'Pinyin'),
+      if (readingHelp(track) case final option?) option,
       ('meaning', 'English meanings'),
     ])
       SwitchListTile(

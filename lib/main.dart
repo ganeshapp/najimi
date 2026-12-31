@@ -72,6 +72,11 @@ class Library extends ChangeNotifier {
   int done(String t) =>
       courses[t]!.where((l) => player.bookmark(l).completed).length;
   bool setting(String name) => prefs.getBool(name) ?? true;
+  bool showReading(Lesson lesson) {
+    final key = lesson.readingKey;
+    return key != null && setting(key);
+  }
+
   void change(String name, bool on) {
     prefs.setBool(name, on);
     notifyListeners();

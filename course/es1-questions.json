@@ -1,0 +1,662 @@
+{
+  "01": [
+    {
+      "id": "s10",
+      "question": "What would Leo naturally give Vera now?",
+      "choices": [
+        "His home country or city",
+        "His flat number",
+        "The language he wants to use"
+      ],
+      "why": "De dónde asks about his origin. The building where he's standing could be quite new to him."
+    },
+    {
+      "id": "s17",
+      "question": "Vera has just offered to speak Spanish. What does Leo want her to change?",
+      "choices": [
+        "Her pace",
+        "The language",
+        "Her volume"
+      ],
+      "why": "He says yes to Spanish. Más despacio asks for a slower delivery."
+    }
+  ],
+  "02": [
+    {
+      "id": "s05",
+      "question": "You have your hand on the lift buttons. Which stop does Vera need?",
+      "choices": [
+        "The second floor",
+        "The third floor",
+        "The ground floor"
+      ],
+      "why": "Vera says en el segundo. It's Leo who's going to the third."
+    },
+    {
+      "id": "s15",
+      "question": "Who else would probably have a key like this?",
+      "choices": [
+        "The other people in the building",
+        "Only someone staying in Leo's flat",
+        "Only the person who owns the bike"
+      ],
+      "why": "El portal is the shared entrance from the street. Each flat has a separate door inside."
+    }
+  ],
+  "03": [
+    {
+      "id": "s03",
+      "question": "You're carrying two cups over. Which one goes to Vera?",
+      "choices": [
+        "The small black coffee",
+        "The coffee with milk",
+        "A glass of milk on its own"
+      ],
+      "why": "Solo describes the coffee. It tells you what goes in her cup, even though she has company."
+    },
+    {
+      "id": "s16",
+      "question": "Your friend says this as you reach for your card. What can you do?",
+      "choices": [
+        "Put your card away and thank her",
+        "Find a smaller banknote",
+        "Ask when the invitation is for"
+      ],
+      "why": "At the counter invito yo means she's covering the bill."
+    }
+  ],
+  "04": [
+    {
+      "id": "s09",
+      "question": "You're halfway down the street. When should you stop going straight?",
+      "choices": [
+        "When you reach the light",
+        "As soon as you see the first shop",
+        "When you pass the bank"
+      ],
+      "why": "Hasta marks the endpoint. El semáforo is the traffic light."
+    },
+    {
+      "id": "s16",
+      "question": "Why does Vera need to give another clue?",
+      "choices": [
+        "Leo has found a bank instead of a bench",
+        "Leo has found two green benches",
+        "Leo needs to take out cash first"
+      ],
+      "why": "Banco can be either. Con cajero tells us he's looking at a bank with a cash machine."
+    }
+  ],
+  "05": [
+    {
+      "id": "s02",
+      "question": "Who should Leo keep track of while he waits?",
+      "choices": [
+        "The customer carrying a blue bag",
+        "The person standing nearest the counter",
+        "The baker handing over the bread"
+      ],
+      "why": "La de la bolsa azul identifies the speaker by the bag she's holding. She's last in the queue for now."
+    },
+    {
+      "id": "s16",
+      "question": "Pilar has just offered a bag. What should she do?",
+      "choices": [
+        "Give Leo the bread without an extra bag",
+        "Add one bag to the bill",
+        "Take one of the rolls away"
+      ],
+      "why": "Tengo una means he has one already. The first part of his answer politely declines the offer."
+    }
+  ],
+  "06": [
+    {
+      "id": "s06",
+      "question": "What can Leo do once he's on the right train?",
+      "choices": [
+        "Stay on until Sol",
+        "Change at the very next stop",
+        "Walk from Delicias instead"
+      ],
+      "why": "Vas directo answers his question about changing trains. He's going straight there."
+    },
+    {
+      "id": "s11",
+      "question": "Which journey does Leo want a ticket for?",
+      "choices": [
+        "The trip to Sol only",
+        "Both directions",
+        "The way back only"
+      ],
+      "why": "Solo ida covers the outward trip. Vuelvo a pie tells you how he plans to get home."
+    }
+  ],
+  "07": [
+    {
+      "id": "s05",
+      "question": "The new contact is open. What should you do when Vera says this?",
+      "choices": [
+        "Start saying your number",
+        "Wait another minute",
+        "Pass her your phone"
+      ],
+      "why": "Dime invites you to speak. She's ready to listen now."
+    },
+    {
+      "id": "s11",
+      "question": "Vera entered nine and then four. Which edit should she make?",
+      "choices": [
+        "Swap the last two digits",
+        "Change the nine to a zero",
+        "Keep them as they are"
+      ],
+      "why": "The correction puts cuatro before nueve. She needs four, then nine."
+    }
+  ],
+  "08": [
+    {
+      "id": "s05",
+      "question": "Someone asks where Vera works. What could you do there?",
+      "choices": [
+        "Buy a novel",
+        "Borrow a book with a library card",
+        "Order lunch"
+      ],
+      "why": "A librería is a shop that sells books. A library is a biblioteca."
+    },
+    {
+      "id": "s14",
+      "question": "Which suggestion fits Leo's availability?",
+      "choices": [
+        "Meeting at half past seven",
+        "Meeting at half past six",
+        "Meeting before work"
+      ],
+      "why": "A partir de las siete sets seven as the earliest time he gives. Later is fine for Leo."
+    }
+  ],
+  "09": [
+    {
+      "id": "s05",
+      "question": "You're holding a bottle at the market. What is Leo checking?",
+      "choices": [
+        "Whether they need oil",
+        "How much a bottle costs",
+        "Whether the oil is local"
+      ],
+      "why": "Nos falta asks what's missing. Vera's answer will tell him whether to put the bottle in the basket."
+    },
+    {
+      "id": "s09",
+      "question": "What does the stallholder need to know to choose the tomatoes?",
+      "choices": [
+        "How ready to eat they should be",
+        "How many people are eating",
+        "How much change Leo needs"
+      ],
+      "why": "Maduros means ripe. If the meal is tonight, he can pick tomatoes that are ready now."
+    }
+  ],
+  "10": [
+    {
+      "id": "s02",
+      "question": "How could Leo identify Dani from this reply alone?",
+      "choices": [
+        "Look for the man with the guitar",
+        "Ask the man behind the counter",
+        "Find the man with a blue bag"
+      ],
+      "why": "El de la guitarra is a little description standing in for Dani's name."
+    },
+    {
+      "id": "s17",
+      "question": "Two people disagree about the onion. What is Vera proposing?",
+      "choices": [
+        "Try both versions",
+        "Choose only the one with onion",
+        "Drop the omelette entirely"
+      ],
+      "why": "Una de cada gives them one of each kind, so both preferences are covered."
+    }
+  ],
+  "11": [
+    {
+      "id": "s04",
+      "question": "Leo has an hour to himself. Which activity does he say he prefers?",
+      "choices": [
+        "Drawing",
+        "Reading",
+        "Playing an instrument"
+      ],
+      "why": "Más gives drawing the edge. Leo does like reading too."
+    },
+    {
+      "id": "s18",
+      "question": "What is Leo doing with the drawing?",
+      "choices": [
+        "Giving it to Vera",
+        "Asking for it back",
+        "Offering to sell it"
+      ],
+      "why": "Para ti makes this a gift for the person he's talking to."
+    }
+  ],
+  "12": [
+    {
+      "id": "s10",
+      "question": "Where should Leo look for Vera's café?",
+      "choices": [
+        "Across the street from the park",
+        "Inside the park",
+        "Beside the Metro entrance"
+      ],
+      "why": "Enfrente del parque puts the café opposite the park. The terrace helps identify the right one."
+    },
+    {
+      "id": "s15",
+      "question": "It's five past four and Leo sends this message. When does he expect to arrive?",
+      "choices": [
+        "Around a quarter past four",
+        "At ten past four",
+        "In an hour"
+      ],
+      "why": "En diez minutos means ten minutes from now. He's describing the wait, not naming a clock time."
+    }
+  ],
+  "13": [
+    {
+      "id": "s06",
+      "question": "Vera has asked Leo about his legs. What does this answer tell her?",
+      "choices": [
+        "The pain is elsewhere",
+        "Both legs hurt badly",
+        "Just one leg hurts"
+      ],
+      "why": "Las piernas no rules out his legs. He has already mentioned his head and throat."
+    },
+    {
+      "id": "s11",
+      "question": "The pharmacist needs to know when the problem began. Which detail does Leo give?",
+      "choices": [
+        "It started last night",
+        "It began this morning",
+        "It has lasted a week"
+      ],
+      "why": "Desde sets a starting point. Anoche is last night."
+    }
+  ],
+  "14": [
+    {
+      "id": "s05",
+      "question": "What can the delivery man do now?",
+      "choices": [
+        "Leave the parcel with Leo on the third floor",
+        "Wait for Vera to come to the third floor",
+        "Return the parcel to the shop"
+      ],
+      "why": "Leo corrects the floor and volunteers to pass the parcel on himself. Se lo doy yo is his offer."
+    },
+    {
+      "id": "s15",
+      "question": "Vera asks this from her flat. What is she offering to do?",
+      "choices": [
+        "Come up and collect the parcels",
+        "Go down to open the street door",
+        "Ask the delivery man to wait"
+      ],
+      "why": "Subo points upstairs. A por ellos explains she's going to fetch the two parcels."
+    }
+  ],
+  "15": [
+    {
+      "id": "s05",
+      "question": "Why can Vera leave out the street name here?",
+      "choices": [
+        "They have a regular meeting spot",
+        "She's about to send a street number",
+        "She hasn't decided where to go"
+      ],
+      "why": "El sitio de siempre relies on shared experience. Leo can now recognise the place without needing fresh directions."
+    },
+    {
+      "id": "s18",
+      "question": "What changes if Vera agrees to this suggestion?",
+      "choices": [
+        "The meeting becomes a weekly plan",
+        "Next Sunday's picnic is cancelled",
+        "They'll meet on a different street"
+      ],
+      "why": "Todos los domingos means every Sunday. Leo wants to make this a regular event."
+    }
+  ],
+  "16": [
+    {
+      "id": "s05",
+      "question": "Which place would you add after the bench on Vera's route yesterday?",
+      "choices": [
+        "The park",
+        "Her flat",
+        "The bakery"
+      ],
+      "why": "Fui al parque describes where she went. Leo's suggestion that she went home was a guess."
+    },
+    {
+      "id": "s16",
+      "question": "What sort of answer is Vera looking for now?",
+      "choices": [
+        "A convenient time to call round",
+        "The name of the shop",
+        "A description of the scarf"
+      ],
+      "why": "Cuándo asks when. Pasar a por ella is her plan to stop by and collect the scarf."
+    }
+  ],
+  "17": [
+    {
+      "id": "s11",
+      "question": "Which change would help this customer?",
+      "choices": [
+        "A larger size",
+        "A lower price",
+        "A different colour"
+      ],
+      "why": "Me queda pequeña describes a fit that's too small. The ending on pequeña belongs to the jacket."
+    },
+    {
+      "id": "s16",
+      "question": "What should Dani avoid throwing away?",
+      "choices": [
+        "His receipt",
+        "The paper bag",
+        "A numbered ticket for the fitting room"
+      ],
+      "why": "Hay que guardar gives a requirement. El recibo is the proof of purchase this shop wants him to keep."
+    }
+  ],
+  "18": [
+    {
+      "id": "s04",
+      "question": "Does the salon have a space at Vera's requested time?",
+      "choices": [
+        "No, but there's one an hour later",
+        "Yes, six is still free",
+        "No, the whole day is booked"
+      ],
+      "why": "The no goes with six and the sí goes with seven. Each comes after the time it belongs to."
+    },
+    {
+      "id": "s12",
+      "question": "Vera's booking was Tuesday at seven. She has just asked for Wednesday. What should she put in her calendar?",
+      "choices": [
+        "Wednesday at seven",
+        "Tuesday at seven",
+        "Wednesday at six"
+      ],
+      "why": "A la misma hora keeps the original hour while accepting the change of day."
+    }
+  ],
+  "19": [
+    {
+      "id": "s05",
+      "question": "Where should Vera picture the wet patch?",
+      "choices": [
+        "Under the kitchen sink",
+        "On top of the tap",
+        "Upstairs on the next floor"
+      ],
+      "why": "Debajo locates the water underneath something. Del fregadero identifies the sink."
+    },
+    {
+      "id": "s18",
+      "question": "You've agreed to come at half past five. What else is Leo asking you to do?",
+      "choices": [
+        "Phone him before you come",
+        "Send him a photo afterwards",
+        "Arrive at four instead"
+      ],
+      "why": "Antes de venir puts the phone call before the visit. The time has already been agreed."
+    }
+  ],
+  "20": [
+    {
+      "id": "s02",
+      "question": "Why would boarding this bus delay Leo?",
+      "choices": [
+        "It runs in the opposite direction",
+        "It no longer stops anywhere",
+        "It goes to a different city"
+      ],
+      "why": "En sentido contrario tells him the direction is wrong. The route number can still be right."
+    },
+    {
+      "id": "s17",
+      "question": "What should Leo do while Dani moves?",
+      "choices": [
+        "Wait in the same place",
+        "Go back to the bus stop",
+        "Walk round the building"
+      ],
+      "why": "Quédate ahí asks him to stay where he is. Dani will do the walking."
+    }
+  ],
+  "21": [
+    {
+      "id": "s05",
+      "question": "Maya is trying to pick Vera out of a group. What clue does she use?",
+      "choices": [
+        "The map in her hands",
+        "Her place beside the guitar",
+        "Her blue jacket"
+      ],
+      "why": "La que tiene el mapa singles out the woman holding a map."
+    },
+    {
+      "id": "s11",
+      "question": "What has Leo told Vera about himself and Maya?",
+      "choices": [
+        "There's a two-year age gap",
+        "They've lived apart for two years",
+        "They've shared a flat for two years"
+      ],
+      "why": "Nos llevamos dos años answers a question about their ages. He's comparing the two siblings."
+    }
+  ],
+  "22": [
+    {
+      "id": "s04",
+      "question": "Leo suggests Friday. What's getting in the way?",
+      "choices": [
+        "Vera has to work late",
+        "Dani is working in the morning",
+        "The shop closes too early"
+      ],
+      "why": "Trabaja hasta tarde describes Vera's shift. They need to find another time to celebrate."
+    },
+    {
+      "id": "s18",
+      "question": "What should Leo do when he next sees Vera?",
+      "choices": [
+        "Keep the celebration to himself",
+        "Ask her to choose the music",
+        "Tell her to invite Pilar"
+      ],
+      "why": "No le digas nada asks him to give nothing away. The last two words identify the person who shouldn't hear."
+    }
+  ],
+  "23": [
+    {
+      "id": "s06",
+      "question": "How should Leo understand Pilar's answer?",
+      "choices": [
+        "She likes the idea but has a shift",
+        "She's confirming she'll be there at eleven",
+        "She doesn't want to celebrate"
+      ],
+      "why": "Me encantaría shows warmth. Pero trabajo explains the obstacle, so it's worth checking if another time would work."
+    },
+    {
+      "id": "s13",
+      "question": "What is Pilar offering to change between them?",
+      "choices": [
+        "How Leo addresses her",
+        "Who helps at the bakery",
+        "The time he should collect bread"
+      ],
+      "why": "Hablarme de tú invites a switch from polite usted forms to the familiar language of friends."
+    }
+  ],
+  "24": [
+    {
+      "id": "s11",
+      "question": "Which of these prices is outside Leo's budget?",
+      "choices": [
+        "Twenty-five euros",
+        "Twenty euros",
+        "Eighteen euros"
+      ],
+      "why": "Hasta veinte euros sets the upper limit at twenty. Only twenty-five goes over it."
+    },
+    {
+      "id": "s17",
+      "question": "What has Dani decided by the time he asks for wrapping?",
+      "choices": [
+        "They're buying the notebook in front of him",
+        "They need to see more choices",
+        "He wants the larger notebook instead"
+      ],
+      "why": "Nos quedamos con este settles the choice. The question that follows asks for gift wrapping."
+    }
+  ],
+  "25": [
+    {
+      "id": "s04",
+      "question": "Vera has just heard a birthday greeting on Sunday. What is she pointing out?",
+      "choices": [
+        "Her birthday already happened",
+        "Her birthday is the coming Friday",
+        "She can only stay until Friday"
+      ],
+      "why": "Fue puts the event in the past. This celebration is two days after her birthday."
+    },
+    {
+      "id": "s12",
+      "question": "Who is Vera thanking with this choice of words?",
+      "choices": [
+        "The friends as a group",
+        "Leo alone",
+        "Someone outside the group"
+      ],
+      "why": "Os reaches more than one familiar person in this variety of Spanish. She's including everyone who gave her the gift."
+    }
+  ],
+  "26": [
+    {
+      "id": "s10",
+      "question": "What would make Leo doubt that he's found Dani's key ring?",
+      "choices": [
+        "The little guitar is blue",
+        "There is a small red guitar",
+        "A guitar hangs from the ring"
+      ],
+      "why": "Roja gives a definite colour. Dani remembers a red guitar on his keys."
+    },
+    {
+      "id": "s16",
+      "question": "Dani can see someone. How many people is he addressing?",
+      "choices": [
+        "At least two people",
+        "Just Leo",
+        "Only himself"
+      ],
+      "why": "Os is used for a familiar group in Madrid. Here it includes both Leo and Vera."
+    }
+  ],
+  "27": [
+    {
+      "id": "s04",
+      "question": "What could Leo show Maya that best fits her request?",
+      "choices": [
+        "The local streets and shops he uses",
+        "A second museum across town",
+        "The inside of the railway station"
+      ],
+      "why": "Tu barrio means your neighbourhood. Maya wants Leo to show her his corner of Madrid."
+    },
+    {
+      "id": "s10",
+      "question": "The departure time is half past six. When does Maya want to be at the station?",
+      "choices": [
+        "At six",
+        "At half past six",
+        "At seven"
+      ],
+      "why": "Media hora antes puts her there half an hour before departure. She confirms it by giving the hour first."
+    }
+  ],
+  "28": [
+    {
+      "id": "s06",
+      "question": "What can Leo put next to Vera's name?",
+      "choices": [
+        "She's coming and will bring notebooks",
+        "She has to check her work schedule",
+        "She'll only lend them a map"
+      ],
+      "why": "Me apunto is a definite yes. The rest of her answer volunteers a job."
+    },
+    {
+      "id": "s17",
+      "question": "A neighbour doesn't own a notebook. What does the invitation suggest?",
+      "choices": [
+        "Bring one if possible and still come along",
+        "Buy one before Sunday or miss the walk",
+        "Bring notebooks for the whole group"
+      ],
+      "why": "Si podéis makes the instruction conditional. The notebook is welcome if they can bring one."
+    }
+  ],
+  "29": [
+    {
+      "id": "s11",
+      "question": "A walker was about to go straight on. Where should they go now?",
+      "choices": [
+        "Take the right turn",
+        "Keep going straight",
+        "Turn round and go back"
+      ],
+      "why": "A la derecha is the new direction. En vez de introduces the route they're replacing."
+    },
+    {
+      "id": "s14",
+      "question": "Should Dani go looking for the two missing walkers?",
+      "choices": [
+        "No, they're already coming",
+        "Yes, they're still at the bakery",
+        "Yes, only one has come back"
+      ],
+      "why": "The first half says two are missing. Ya vienen updates the situation as Vera spots them."
+    }
+  ],
+  "30": [
+    {
+      "id": "s01",
+      "question": "What has changed since Leo's first morning at this door?",
+      "choices": [
+        "Leo is offering to help the other person",
+        "Leo needs someone to carry his own suitcase",
+        "Leo is asking which key to use"
+      ],
+      "why": "Te ayudo puts the help in the other person's hands. Earlier me ayudas asked a neighbour to help him."
+    },
+    {
+      "id": "s18",
+      "question": "Has Clara accepted the invitation or left the plan open?",
+      "choices": [
+        "She's agreed to meet them at the bench",
+        "She's asking Leo to choose a different spot",
+        "She'll decide later and send a message"
+      ],
+      "why": "Nos vemos allí confirms they'll see each other there. The word allí points back to the green bench."
+    }
+  ]
+}

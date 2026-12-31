@@ -137,7 +137,7 @@ class _PracticeState extends State<Practice> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(r['ko'], style: native(l, 22)),
-              if (l.chinese && app(c).setting('pinyin')) ...[
+              if (app(c).showReading(l)) ...[
                 gap,
                 Text(r['py'], style: style(16, 600, teal)),
               ],

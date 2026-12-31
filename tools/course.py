@@ -1,7 +1,7 @@
 """Build a signed-in-app index and the public, human-readable lesson list."""
 
 import json, random
-from voices import ROOT, WORK, ADVANCED
+from voices import ROOT, WORK, ADVANCED, CURRENT, READINGS
 from pack import read, write, PACKS, validate_archive
 from catalog import info
 from master import direct
@@ -49,7 +49,10 @@ def practice(c):
                 explanation=r["en"],
                 hints=[
                     dict(label="One clue", text=clue),
-                    dict(label="Start with", text=r["ko"][:2] + "…"),
+                    dict(
+                        label="Start with",
+                        text=(r["ko"].split()[0] if t == "es1" else r["ko"][:2]) + "…",
+                    ),
                 ],
             )
         )
@@ -67,7 +70,10 @@ def unit(t, n):
     assert c == current, "Stale recording " + lid
     return dict(
         c,
-        **{k: p[k] for k in ["url", "sha256", "files", "downloadBytes", "installedBytes", "revision"]},
+        **{
+            k: p[k]
+            for k in ["url", "sha256", "files", "downloadBytes", "installedBytes", "revision"]
+        },
         practice=practice(c),
     )
 
@@ -102,13 +108,15 @@ def publish(lessons):
         "",
         "*A little more at home, every day.*",
         "",
-        "Six courses, 180 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.",
+        "Eight courses, 240 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.",
         "",
         "The [catalog](catalog.json) lists file sizes, checksums and earlier lessons to revisit. Korean Level 1 uses the original [Life in Korea V3 recordings](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v3).",
         "",
     ]
     for t, title in [
         ("zh1", "Shanghai · Mandarin 1"),
+        ("es1", "Madrid · Spanish 1"),
+        ("ja1", "Tokyo · Japanese 1"),
         ("ko1", "Seoul · Korean 1"),
         ("ko2", "Busan · Korean 2"),
         ("ko3", "Busan · Korean 3 · Neighbourhood life"),
@@ -156,11 +164,11 @@ def main():
     # Published archives are immutable. Keep their metadata even when the
     # original studio takes have been removed from this machine.
     index = ROOT / "assets/course.json"
-    lessons = [l for l in read(index) if l["track"] not in ADVANCED]
+    lessons = [l for l in read(index) if l["track"] not in CURRENT]
     assert [l["id"] for l in lessons] == [
-        f"{t}-{n:02}" for t in ("zh1", "v3", "ko2") for n in range(1, 31)
+        f"{t}-{n:02}" for t in ("zh1", "v3", "ko2", *ADVANCED) for n in range(1, 31)
     ]
-    for t in ADVANCED:
+    for t in CURRENT:
         lessons.extend(unit(t, n) for n in range(1, 31))
     seen = set()
     for c in lessons:
@@ -170,8 +178,8 @@ def main():
         assert len(c["practice"]) >= 4 and c["url"].startswith("https://github.com/ganeshapp/")
         for r in c["references"]:
             assert r["audio"] in c["files"]
-            assert c["track"] != "zh1" or r.get("py"), r
-    assert len(seen) == 180
+            assert c["track"] not in READINGS or r.get("py"), r
+    assert len(seen) == 240
     publish(lessons)
     write(index, [compact(l) for l in lessons])
     print(

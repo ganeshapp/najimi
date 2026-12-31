@@ -8,12 +8,12 @@ import sys
 import tempfile
 import zipfile
 import time
-from voices import WORK
+from voices import WORK, ADVANCED, CURRENT
 from catalog import info
 from master import direct, assemble, reference, mix, FF, GOAL, RATE, take
 import audioop
 
-TAG = "korean-3-5-v1"
+TAG = "spanish-japanese-1-v1"
 URL = "https://github.com/ganeshapp/najimi-assets/releases/download/" + TAG + "/"
 PACKS = WORK / "packs"
 
@@ -40,7 +40,8 @@ def check_audio(file):
     # Decode the entire track (including every reference clip). Use decoded
     # sample counts so that chapters cannot inflate the reported duration.
     data = subprocess.check_output(
-        FF + ["-i", str(file), "-map", "0:a:0", "-ar", str(RATE), "-ac", "1", "-f", "s16le", "pipe:1"]
+        FF
+        + ["-i", str(file), "-map", "0:a:0", "-ar", str(RATE), "-ac", "1", "-f", "s16le", "pipe:1"]
     )
     if file.name == "lesson.m4a":
         assert abs(len(data) // 2 - GOAL) <= RATE / 20, (file, len(data) // 2)
@@ -57,7 +58,9 @@ def validate_archive(pack, archive):
         assert {i.filename: i.file_size for i in z.infolist()} == pack["files"]
         assert {s: sha(z.read(s)) for s in z.namelist()} == pack["fileSha256"]
         c = pack["course"]
-        assert json.loads(z.read("reference.json")) == {k: v for k, v in c.items() if k != "timeline"}
+        assert json.loads(z.read("reference.json")) == {
+            k: v for k, v in c.items() if k != "timeline"
+        }
         assert {r["audio"] for r in c["references"]} == set(z.namelist()) - {
             "lesson.m4a",
             "reference.json",
@@ -105,7 +108,11 @@ def pack(track, n):
             kind="course",
             title=outline["title"],
             description=outline["outcome"],
-            url=(URL if track in ("ko3", "ko4", "ko5") else URL.replace(TAG, "najimi-v1"))
+            url=(
+                URL
+                if track in CURRENT
+                else URL.replace(TAG, "korean-3-5-v1" if track in ADVANCED else "najimi-v1")
+            )
             + archive.name,
             sha256=sha(temp.read_bytes()),
             downloadBytes=temp.stat().st_size,

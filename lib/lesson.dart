@@ -142,7 +142,7 @@ class _LessonState extends State<LessonPage> {
           IconButton(
             tooltip: 'Reading settings',
             icon: const Icon(Icons.tune_rounded),
-            onPressed: () => readingSettings(c, l.chinese),
+            onPressed: () => readingSettings(c, l.track),
           ),
           lessonMenu(c, l),
         ],
@@ -238,9 +238,9 @@ class _LessonState extends State<LessonPage> {
                   ],
                 ),
               ),
-              if (l.number == 30 && !l.chinese && level(l.track) < 5) ...[
+              if (l.number == 30 && l.nextLevel != null) ...[
                 space,
-                nextCourse(c, lib, 'ko${level(l.track) + 1}'),
+                nextCourse(c, lib, l.nextLevel!),
               ],
               if (l.previous.isNotEmpty) ...[
                 space,
@@ -496,8 +496,12 @@ class _LessonState extends State<LessonPage> {
 
   Widget liveCaption(BuildContext c, Library lib, Player p, RowData e) {
     final ref = l.byId[e['refId']];
-    final chinese = l.chinese && ref != null;
     final en = e['language'] == 'en';
+    // Reserve two more lines for rōmaji, including during the guide's
+    // turn, so the transport controls stay put as the language changes.
+    final fullJapanese =
+        l.code == 'ja' && lib.showReading(l) && lib.setting('meaning');
+    final height = fullJapanese ? 250.0 : 193.0;
     return panel(
       color: p.yourTurn ? peach : cream,
       padding: const EdgeInsets.fromLTRB(18, 12, 14, 18),
@@ -509,7 +513,9 @@ class _LessonState extends State<LessonPage> {
                 reference(c, l, ref);
               },
       child: SizedBox(
-        height: MediaQuery.textScalerOf(c).scale(193).clamp(193, 275),
+        height: MediaQuery.textScalerOf(
+          c,
+        ).scale(height).clamp(height, fullJapanese ? 332 : 275),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           mainAxisAlignment: MainAxisAlignment.center,
@@ -538,7 +544,7 @@ class _LessonState extends State<LessonPage> {
                               style:
                                   en ? style(18, 600, ink, 1.5) : native(l, 24),
                             ),
-                            if (chinese && lib.setting('pinyin')) ...[
+                            if (ref != null && lib.showReading(l)) ...[
                               const SizedBox(height: 5),
                               Text(ref['py'], style: style(17, 700, teal)),
                             ],

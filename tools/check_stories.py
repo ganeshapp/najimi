@@ -1,9 +1,8 @@
-"""Validate the advanced Korean scripts and practice questions before recording."""
+"""Validate the lesson scripts and practice questions before recording."""
 
 from collections import Counter
 import json
-import re
-from voices import ADVANCED, ROOT, story, inventory
+from voices import BEGINNER, CURRENT, ROOT, story, inventory
 from script import study, syllables
 
 
@@ -22,9 +21,24 @@ def check_unit(track, n, questions):
         assert large.endswith(small) and rows[sid]["ko"].endswith(large), (where, sid)
         assert 0 < syllables(small) < syllables(large) < syllables(rows[sid]["ko"]), (where, sid)
     k = transfer["src"]
-    assert -30 <= k < n and k != 0, (where, k)
+    if track in BEGINNER:
+        assert k == 0 if n == 1 else 0 < k < n, (where, k)
+    else:
+        assert -30 <= k < n and k != 0, (where, k)
     earlier = study(track, n)
-    assert len(earlier) == 5 and len(set(r["reviewLesson"] for r in earlier)) == 5, where
+    expected = [lag for lag in (1, 3, 7, 14, 25) if track not in BEGINNER or n > lag]
+    assert len(set(r["reviewLesson"] for r in earlier if "reviewLesson" in r)) == len(
+        expected
+    ), where
+    if track in CURRENT:
+        assert all(
+            r["reviewLesson"].startswith(track + "-") for r in earlier if "reviewLesson" in r
+        )
+        assert all(bool(r["py"] and r["wpy"]) == (track == "ja1") for r in rows.values())
+        assert bool(transfer["py"]) == (track == "ja1")
+        if track == "ja1":
+            parts = json.loads((ROOT / "course/ja1-parts.json").read_text())[f"{n:02}"]
+            assert len(parts) == 4 and all(parts), where
     assert len(questions) == 2 and len(set(q["id"] for q in questions)) == 2, where
     for q in questions:
         assert q["id"] in rows and q["question"] and q["why"], where
@@ -34,11 +48,11 @@ def check_unit(track, n, questions):
 
 if __name__ == "__main__":
     titles = Counter()
-    for track in ADVANCED:
+    for track in CURRENT:
         questions = json.loads((ROOT / "course" / f"{track}-questions.json").read_text())
         assert len(questions) == 30
         for n in range(1, 31):
             title = check_unit(track, n, questions[f"{n:02}"])
             titles[title] += 1
         print(track, "30 lessons, 540 dialogue turns and 60 questions checked")
-    assert len(titles) == 90, [t for t in titles if titles[t] > 1]
+    assert len(titles) == 30 * len(CURRENT), [t for t in titles if titles[t] > 1]

@@ -1,7 +1,7 @@
 name: najimi
-description: Everyday conversations in Mandarin and Korean.
+description: Everyday conversations in Mandarin, Korean, Spanish and Japanese.
 publish_to: none
-version: 1.1.0+2
+version: 1.2.0+3
 environment:
   sdk: '>=3.7.0 <4.0.0'
 dependencies:
@@ -18,8 +18,9 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/cities.png
-    - assets/korea.png
+    - assets/cities.webp
+    - assets/korea.webp
+    - assets/madrid-tokyo.webp
     - assets/course.json
     - assets/OFL-Manrope.txt
   fonts:

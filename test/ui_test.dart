@@ -93,11 +93,11 @@ void main() {
     expect(find.text('No downloads'), findsOneWidget);
   });
 
-  testWidgets('all five Korean levels are reachable on a narrow screen', (
+  testWidgets('all eight courses are reachable on a narrow screen', (
     tester,
   ) async {
     final lib = await launch(tester, width: 340);
-    for (final t in tracks.where((t) => t.startsWith('ko'))) {
+    for (final t in tracks) {
       await tester.tap(find.byType(CourseButton).hitTestable().first);
       await tester.pumpAndSettle();
       final choice = find.text(storyName(t)).last;
@@ -159,6 +159,59 @@ void main() {
       expect(lib.saved, contains(refKey(old, old.references.first)));
       expect(lib.prefs.getString('track'), 'ko4');
       expect(find.text(lib.course.first.title), findsOneWidget);
+    },
+  );
+
+  testWidgets('rōmaji and pinyin have separate switches across the app', (
+    tester,
+  ) async {
+    final lib = await launch(tester, width: 340);
+    await tap(tester, 'Mandarin 1');
+    await tap(tester, 'Tokyo');
+    expect(lib.track, 'ja1');
+    expect(lib.showReading(lib.next), isTrue);
+    await tap(tester, 'Explore');
+    expect(find.text('All levels'), findsNothing);
+    expect(find.text('Konnichiwa.'), findsWidgets);
+    await tester.tap(find.byTooltip('Reading settings').hitTestable().first);
+    await tester.pumpAndSettle();
+    await tap(tester, 'Rōmaji');
+    expect(lib.setting('romaji'), isFalse);
+    expect(lib.setting('pinyin'), isTrue);
+    Navigator.pop(tester.element(find.text('Reading help')));
+    await tester.pumpAndSettle();
+    expect(find.text('Konnichiwa.'), findsNothing);
+    await tester.enterText(find.byType(TextField), 'hajimemashite');
+    await tester.pumpAndSettle();
+    expect(find.text('こんにちは。はじめまして。'), findsWidgets);
+    expect(lib.prefs.getBool('romaji'), isFalse);
+    lib.choose('zh1');
+    await tester.pumpAndSettle();
+    expect(find.text('Nǐ hǎo!'), findsWidgets);
+  });
+
+  testWidgets(
+    'switching from Japanese to Spanish resets search and keeps saves',
+    (tester) async {
+      final lib = await launch(tester, width: 340);
+      lib.choose('ja1');
+      await tester.pumpAndSettle();
+      await tap(tester, 'Explore');
+      await tester.tap(find.byTooltip('Save').hitTestable().first);
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextField), 'ken');
+      await tester.pumpAndSettle();
+      lib.choose('es1');
+      await tester.pumpAndSettle();
+      expect(find.text('Español or English'), findsOneWidget);
+      expect(find.text('All levels'), findsNothing);
+      expect(find.text('Hola, soy Vera.'), findsWidgets);
+      expect(lib.saved, contains('ja1-01/s01'));
+      expect(lib.showReading(lib.next), isFalse);
+      await tester.enterText(find.byType(TextField), 'de donde eres');
+      await tester.pumpAndSettle();
+      expect(find.text('¿De dónde eres?'), findsWidgets);
+      expect(find.text('ケンです。'), findsNothing);
     },
   );
 }
