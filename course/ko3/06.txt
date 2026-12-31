@@ -1,0 +1,25 @@
+One player short|Join a group without overstating your ability, ask how turns work and get invited back.|On her way home Jisoo stops to watch a game in the park. Why does a stranger offer her a badminton racket?|They're one person short for doubles. A player had to leave early.|Try joining a game or club. Describe your experience honestly and ask what you should bring the next time.
+# By the net|A woman named Eunji waves a spare racket at Jisoo. Listen for how Jisoo sets expectations before she steps onto the court.|…긴 하는데 · 한 명이 모자라다|Acknowledge you can do something before adding a reservation. The first part sounds like a yes. Give the second half enough space to be heard.|Has Jisoo taken lessons?|She can play a little but has never had formal instruction.|Say what you've done before. Other players can decide how to fit you in.|g,f
+혹시 배드민턴 좀 치세요?|Do you happen to play badminton?|Approach someone watching your game.|배드민턴 좀 치세요|do you play badminton|A small amount makes the question easy to answer.
+치긴 하는데 잘하진 못해요.|I do play, though I'm not very good.|Admit you play and qualify your answer.|치긴 하는데|I do play, but|The repeated action carries a concession.
+한 분이 먼저 가셔서 한 명이 모자라요.|Someone left early so we're one player short.|Explain why you're looking for another player.|한 명이 모자라요|we're one person short|Name the amount missing.
+저는 따로 배운 적도 없는데요.|I've never even taken lessons.|Say you've had no special instruction.|따로 배운 적|experience of taking lessons|The ending after experience rules it out.
+복식 한 판만 같이 하실래요?|Would you join us for one game of doubles?|Invite her to a single game.|복식 한 판|a game of doubles|Use this counter for a round of play.
+그럼 라켓 좀 빌릴 수 있을까요?|Could I borrow a racket then?|Accept by asking for equipment.|라켓 좀 빌릴|borrow a racket|The borrower asks to use something temporarily.
+# A quiet signal|Jisoo and Eunji are on the same side. Jisoo's used to playing singles and twice they've gone for the same shot.|…을 테니까 · …면 돼요|Tell your partner the part you'll handle. That gives them a reason to take the other part. Listen for a short cue that will settle any doubt.|Who's taking the back of the court?|Eunji will cover the back. Jisoo can stay near the net.|Brief calls can be more useful than long apologies in the middle of a game.|f,g
+자꾸 동선이 겹치네요.|We keep getting in each other's way.|Notice your paths keep crossing.|동선이 겹치네요|our paths overlap|A word for the route someone takes works on court.
+제가 뒤를 맡을 테니까 앞에 계세요.|I'll take the back, so stay at the front.|Divide the court between you.|뒤를 맡을 테니까|since I'll cover the back|A promise supports the suggestion that follows.
+가운데로 오면 누가 쳐요?|Who hits it if it comes down the middle?|Ask about a shot between you.|가운데로|towards the middle|The direction creates a special case.
+먼저 보신 분이 치면 돼요.|Whoever sees it first can take it.|Give a simple rule about who goes.|먼저 보신 분|whoever sees it first|A short description takes the place of a name.
+그럴 때 뭐라고 외치세요?|What do you call out then?|Ask what to shout.|뭐라고 외치세요|what do you shout|You're asking for the actual words.
+그냥 제가요, 하고 외치세요.|Just call out that you'll take it.|Give the short call for taking a shot.|제가요|mine, I'll take it|With strangers a polite tail stays on the short call.
+# Under the lights|The game is over. A group gathers around the benches to plan the next session.|…에 한 번 · …만 있으면|A stretch of time sets the rhythm of a habit. Later, listen for the one thing that will be enough to get started.|Does Jisoo need to buy a racket before she comes back?|No. Her trainers are enough for now. Eunji will bring another racket.|Ask about a regular meeting as a way of showing you'd like to return.|f,g
+여기서 자주 모이세요?|Do you meet here often?|Find out whether the games are regular.|자주 모이세요|do you meet often|The group gathers in one place.
+일주일에 한 번은 꼭 쳐요.|We make sure to play at least once a week.|Give the minimum weekly routine.|일주일에 한 번은|at least once a week|The little contrast on once leaves room for more.
+다음 주에도 끼어도 될까요?|Could I join in again next week?|Ask to be included again.|끼어도 될까요|could I join in|A friendly way to ask to be part of a group.
+그럼요, 운동화만 있으면 돼요.|Of course. All you need is trainers.|Tell her the one thing she needs.|운동화만 있으면|if you just have trainers|The limit goes on the item she needs.
+라켓은 하나 장만하려고요.|I'm thinking of getting a racket.|Mention a purchase you're considering.|장만하려고요|I'm planning to get one|This suggests getting something of your own to use.
+일단 제가 하나 더 가져올게요.|For now I'll bring an extra one.|Offer a spare while she decides.|하나 더|one more|An extra one solves the problem for now.
++s05|하실래요?|같이 하실래요?|Would you play / Would you join us
++s15|될까요?|끼어도 될까요?|Would it be okay / Could I join in
+@-11|Explain that although you swim, you're more comfortable playing badminton.|수영도 하긴 하는데 배드민턴이 더 편해요.|-|I do swim too, but I'm more comfortable playing badminton.|Give the first sport a little credit before naming your preference.

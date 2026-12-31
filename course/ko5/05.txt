@@ -1,0 +1,25 @@
+The wrong side of the road|Recover from a missed connection, pass on landmarks and check a local shortcut.|Jisoo and Yuna are apparently at the same bus stop. What can one of them see that the other can't?|Yuna can see Jisoo. They're across the road from each other, waiting in opposite directions.|Guide someone to your side of a busy street. Give them a landmark they can actually see and tell them where to cross.
+# Two identical names|A call on the way to Mangwon Market. Yuna is waving so hard that a stranger joins in.|…는데 왜 · …쪽 말고 · …잖아|Two stops can have the same name. Establish what you both know, then offer a contrast. Finish with something your friend should be able to see.|Who else is waving?|A man next to Yuna has joined in. Jisoo sees them both.|In a noisy street give the landmark before the direction.|g,f
+나 지금 네가 보이는데?|I can see you right now, though.|Tell your friend she's in sight.|네가 보이는데|I can see you, though|The visible person takes the subject marker.
+같은 정류장인데 왜 안 보이지?|Why can't I see you at the same stop?|Wonder why she's invisible at the same stop.|왜 안 보이지|why can't I see it|Ask yourself the question aloud.
+약국 쪽 말고 건너편 봐.|Look across the road, away from the pharmacy.|Redirect her gaze across the street.|약국 쪽 말고|away from the pharmacy side|Eliminate one option before naming the other.
+손 흔드는 분이 두 분인데?|There are two people waving, though?|Report that two people are waving.|손 흔드는 분|person waving|Use the respectful word for someone unfamiliar.
+내 옆에 아저씨가 따라 하시잖아.|The man next to me is copying me!|Explain why a second person is waving.|따라 하시잖아|he's copying me, look|Even in casual speech you can honour a stranger.
+아, 나 반대쪽에 서 있었구나.|Oh, I've been standing on the wrong side.|Realise where you've been standing.|반대쪽에|on the opposite side|The ending marks a discovery about yourself.
+# The stop after that|The friends board a neighbourhood bus. Jisoo checks with another passenger because the announcement is hard to hear.|…려면 · …지 말고 · …지나서|Name your destination as a goal. Listen for instructions about what to pass before getting off. The first stop named may be the one to skip.|Should they get off by the school?|No. They should stay on for one more stop.|Repeat just the number of stops if the bus is loud.|f,h
+시장 가려면 여기서 내려요?|Do I get off here for the market?|Ask if this is the stop for the market.|시장 가려면|to get to the market|In speech the place marker often disappears.
+학교 앞에서는 내리지 말고요.|Don't get off by the school.|Warn her against getting off at the school.|내리지 말고요|don't get off there|A continuation ending promises another instruction.
+학교 지나서요?|Past the school?|Check that it's after the school.|지나서요|after passing it|A polite ending fits on this tiny echo.
+네, 한 정거장 더 가세요.|Yes, go one more stop.|Tell her to stay on for one more stop.|한 정거장 더|one stop more|Put more after the distance.
+거기서 많이 걸어야 하나요?|Is it a long walk from there?|Ask how far you'll have to walk.|걸어야 하나요|do I have to walk|The question ending is gentle with strangers.
+내리면 바로 입구예요.|The entrance is right where you get off.|Reassure her the entrance is right there.|바로 입구|right at the entrance|The entrance follows immediately in space.
+# A shortcut with a catch|Yuna knows a back way home. A cart piled with boxes makes the narrow passage look less promising.|…면 빠르긴 해 · …기엔 · 차라리|Concede the advantage of one route. Put the drawback against what you need to do. Then offer the less troublesome alternative.|Which way do they choose?|The main road. The alley is too narrow for their shopping trolley.|Let your first answer contain a reservation without sounding annoyed.|g,f
+저 골목으로 가면 빠르긴 해.|That alley is quicker, it's true.|Concede that the alley saves time.|빠르긴 해|it certainly is quicker|A concession makes room for a catch.
+근데 저기 들어갈 수 있어?|But can we get in there?|Question whether you'll fit through.|들어갈 수 있어|can we get in|The subject can be both of you.
+수레 끌고 가기엔 좁네.|It's narrow for pulling a trolley through.|Notice the problem with the trolley.|가기엔|for going through|Judge the width against the task.
+차라리 큰길로 돌아가자.|Let's just go round by the main road.|Propose the longer route instead.|차라리|it would be better to|You're choosing between imperfect options.
+그럼 버스 정류장 또 지나겠네.|Then we'll pass the bus stop again.|Realise you'll pass the same stop.|또 지나겠네|we'll pass it again|Infer the next landmark from the new route.
+이번엔 같이 서 있자.|This time let's stand together.|Make a joke about sticking together.|같이 서 있자|let's stand together|The earlier mix-up gives an ordinary line a punchline.
++s06|서 있었구나.|반대쪽에 서 있었구나.|So I was standing there / So I was standing on the opposite side
++s16|돌아가자.|큰길로 돌아가자.|Let's go round / Let's go round by the main road
+@02|Tell Yuna the room you booked is across from the pharmacy.|내가 잡은 방은 약국 건너편이야.|-|The room I booked is opposite the pharmacy.|The past action identifies the room. Keep the ending casual with Yuna.

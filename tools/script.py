@@ -2,7 +2,7 @@
 
 import gzip, json, re
 from functools import lru_cache
-from voices import story, parts as note_parts, say, ROOT, WORK, punct
+from voices import ADVANCED, story, parts as note_parts, say, ROOT, WORK, punct
 
 
 @lru_cache(maxsize=1)
@@ -19,7 +19,23 @@ def study(track, n, legacy=False):
             continue
         if k <= 0 and track == "zh1":
             continue
-        if k <= 0:
+        if track in ADVANCED:
+            origin = track if k > 0 else f"ko{int(track[-1])-1}"
+            number = k if k > 0 else k + 30
+            rows = [r for a in story(origin, number)[1] for r in a["rows"]]
+            # Two durable expressions from contrasting scenes, revisited at
+            # the same intervals on both sides of a level boundary.
+            choices = rows[slot * 9 : slot * 9 + 9]
+
+            def score(row):
+                size = syllables(row["ko"])
+                return (int(9 <= size <= 18), int(row["id"][-1] in "24680"), len(row["word"]))
+
+            r = max(choices, key=score)
+            if origin == "ko2" and number == 30 and slot == 0:
+                r = rows[16]
+            source = f"{origin}-{number:02}"
+        elif k <= 0:
             prior = seoul()[29 + k]
             ids = ["s18", "s17"] if k == 0 else ["s03", "s10"]
             a = next(r for r in prior["references"] if r["id"] == ids[slot])
@@ -48,8 +64,8 @@ def local(track, t):
     return t.replace("Korean", "Mandarin") if track == "zh1" else t
 
 
-def cues():
-    for track in ["zh1", "ko2"]:
+def cues(classic=False):
+    for track in ["zh1", "ko2"] if classic else ["ko3"]:
         for role, pools in [
             ("soft", [INTRO, RESPOND, SWAP, RECAP]),
             ("cue", [CHAIN, REVIEW, CALL, HOME, FREE, MINI, PAIRS, BRIDGE, SPOT, ROLE]),
@@ -57,6 +73,11 @@ def cues():
             for pool in pools:
                 for t in pool:
                     yield say(role, local(track, t))
+    if not classic:
+        for role, phrases in [("cue", QUICK), ("soft", REPLIES + SWITCH_SIDES + RECALL)]:
+            for phrase in phrases:
+                yield say(role, phrase)
+        return
     for k in range(1, 26):
         for r in study("ko2", k, True):
             if r["reviewLesson"].startswith("v3-"):
@@ -135,6 +156,16 @@ SPOT = [
 ROLE = ["Back to the first scene.", "Next scene.", "Last scene."]
 
 
+QUICK = ["Your turn.", "From memory.", "How would you say it?", "Try these.", "Over to you."]
+REPLIES = [
+    "Listen for your cue. Take the replies.",
+    "You have the second line.",
+    "Answer as yourself, then compare.",
+]
+SWITCH_SIDES = ["Swap roles. You start.", "Now you open.", "This time you go first."]
+RECALL = ["One last round, from memory.", "Without the script.", "Find the words yourself."]
+
+
 def syllables(t):
     return len(re.findall("[가-힣一-鿿]", t))
 
@@ -156,6 +187,15 @@ def compose(track, n, extra=0):
         events.append(e)
 
     def pick(pool, k=0):
+        if track in ADVANCED:
+            if pool is CALL:
+                pool = QUICK
+            elif pool is RESPOND:
+                pool = REPLIES
+            elif pool is SWAP:
+                pool = SWITCH_SIDES
+            elif pool is RECAP:
+                pool = RECALL
         return local(track, pool[(n + k) % len(pool)])
 
     def wait(t, mode="recall"):
@@ -227,7 +267,7 @@ def compose(track, n, extra=0):
         put("host", a["scene"], 1.32)
         if j:
             conversation(rows)
-        if j == 0:
+        if j == 0 and (track not in ADVANCED or n == 1):
             put("soft", INTRO[min(n - 1, 4)] if n <= 5 else pick(INTRO[2:]), 1.18)
         for i, r in enumerate(rows):
             if i == 2:
@@ -364,7 +404,9 @@ def compose(track, n, extra=0):
 
 
 if __name__ == "__main__":
-    tasks = {e["key"]: e for e in cues()}
+    import sys
+
+    tasks = {e["key"]: e for e in cues("--classic" in sys.argv)}
     file = WORK / "cues.json"
     file.with_suffix(".tmp").write_text(json.dumps(list(tasks.values()), ensure_ascii=False))
     file.with_suffix(".tmp").replace(file)

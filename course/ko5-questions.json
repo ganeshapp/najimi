@@ -1,0 +1,662 @@
+{
+  "10": [
+    {
+      "id": "s01",
+      "question": "What does Yuna mean by her final question?",
+      "choices": [
+        "She can hardly believe the number.",
+        "She suspects some messages are untrue.",
+        "She wants a factual account of the meeting."
+      ],
+      "why": "실화야 is a playful expression of disbelief here."
+    },
+    {
+      "id": "s12",
+      "question": "What does Yuna imply about using slang at work?",
+      "choices": [
+        "Judge the existing relationship first.",
+        "Use it with every senior colleague.",
+        "It is always an insult."
+      ],
+      "why": "사이면 몰라도 leaves room for an exception while gently discouraging a general rule."
+    }
+  ],
+  "11": [
+    {
+      "id": "s03",
+      "question": "What is Yuna discreetly checking?",
+      "choices": [
+        "Whether Jisoo is dating anyone.",
+        "Whether Jisoo knows a photographer.",
+        "When the exhibition starts."
+      ],
+      "why": "만나는 사람 is understood romantically in this context."
+    },
+    {
+      "id": "s12",
+      "question": "How does Yuna respond to the boundary?",
+      "choices": [
+        "She accepts it and admits she got carried away.",
+        "She agrees to keep quiet only for now.",
+        "She blames Jisoo for getting her hopes up."
+      ],
+      "why": "내가 좀 들떴다 places responsibility on the speaker."
+    }
+  ],
+  "12": [
+    {
+      "id": "s04",
+      "question": "Whose name should be recorded for the wedding gift in this envelope?",
+      "choices": [
+        "Sora's.",
+        "Minsu's.",
+        "Both Sora's and Minsu's."
+      ],
+      "why": "이름으로 identifies whose contribution should be recorded."
+    },
+    {
+      "id": "s17",
+      "question": "Which photograph is the bride asking about?",
+      "choices": [
+        "One taken some time ago.",
+        "The next group shot.",
+        "One she's about to send Jisoo."
+      ],
+      "why": "그때 looks back to an earlier occasion."
+    }
+  ],
+  "13": [
+    {
+      "id": "s05",
+      "question": "What did the owner request?",
+      "choices": [
+        "Contact by text only.",
+        "A call at a later hour.",
+        "No contact of any kind."
+      ],
+      "why": "문자로만 limits the way to contact him."
+    },
+    {
+      "id": "s17",
+      "question": "Jisoo offers to bring the books all the way to his home. How should she take his reply?",
+      "choices": [
+        "He'll handle that last step himself.",
+        "He accepts delivery to his home.",
+        "He wants to handle the entire delivery alone."
+      ],
+      "why": "집까지는 괜찮아요 declines the extra trip and accepts the original favour."
+    }
+  ],
+  "14": [
+    {
+      "id": "s04",
+      "question": "Why does the neighbour doubt the noise came from his flat?",
+      "choices": [
+        "He has been away on business.",
+        "He has only heard it during the day.",
+        "He stopped moving furniture three days ago."
+      ],
+      "why": "사흘 내내 출장 중 means he was away on business throughout the three days."
+    },
+    {
+      "id": "s15",
+      "question": "What relationship does the mat have to replacing the wheels?",
+      "choices": [
+        "It's a suggested alternative.",
+        "It's an additional compulsory purchase.",
+        "It must be removed after the wheels change."
+      ],
+      "why": "대신 introduces an alternative to the action that comes before it."
+    }
+  ],
+  "15": [
+    {
+      "id": "s08",
+      "question": "What does Jisoo suspect about the photo stop?",
+      "choices": [
+        "It's an excuse to catch their breath.",
+        "Someone wants to finish the run early.",
+        "The view is better from the bridge."
+      ],
+      "why": "보는 척 suggests that admiring the view is a pretence."
+    },
+    {
+      "id": "s17",
+      "question": "What would help this newcomer most?",
+      "choices": [
+        "Someone to return with.",
+        "A faster starting group.",
+        "A longer training route."
+      ],
+      "why": "혼자 돌아오긴 singles out returning alone as the awkward part."
+    }
+  ],
+  "16": [
+    {
+      "id": "s02",
+      "question": "How should the stylist use the photo?",
+      "choices": [
+        "Copy just the detail by her face.",
+        "Copy the whole short haircut.",
+        "Ignore everything in the picture."
+      ],
+      "why": "이 느낌만 limits the desired effect to one feature."
+    },
+    {
+      "id": "s11",
+      "question": "How does Jisoo judge her interruption?",
+      "choices": [
+        "She's relieved she spoke up.",
+        "She thinks she wasted his time.",
+        "She wishes she had waited until the end."
+      ],
+      "why": "여쭤보길 잘했네요 looks back on asking as a good decision."
+    }
+  ],
+  "17": [
+    {
+      "id": "s04",
+      "question": "What changed Jisoo's allegiance?",
+      "choices": [
+        "Seeing the team play in Busan.",
+        "Borrowing a shirt in Seoul.",
+        "Learning the stadium chant."
+      ],
+      "why": "한 번 보고 반했어 describes being won over after one look."
+    },
+    {
+      "id": "s18",
+      "question": "Jisoo offers to pack the bags so Yuna can watch. What does being on her side mean now?",
+      "choices": [
+        "Jisoo has been a considerate friend.",
+        "Jisoo has changed teams again.",
+        "Jisoo agrees they should leave immediately."
+      ],
+      "why": "내 편 comes back with a personal meaning after the small act of help."
+    }
+  ],
+  "18": [
+    {
+      "id": "s06",
+      "question": "She's agreed to show the photo in the room. Asked if an online post worries her, what does she mean?",
+      "choices": [
+        "She doesn't want it shared online.",
+        "She doesn't mind online use either.",
+        "She wants time to think about both uses."
+      ],
+      "why": "거기까진 refers back to the proposed online use."
+    },
+    {
+      "id": "s10",
+      "question": "Why does Jisoo hesitate to crop the picture?",
+      "choices": [
+        "It would remove part of the shop's character.",
+        "The customer asked to keep the reflection.",
+        "The photo has already been published."
+      ],
+      "why": "손글씨 간판도 means that the handwritten sign would be lost too."
+    }
+  ],
+  "19": [
+    {
+      "id": "s02",
+      "question": "Why might Jisoo wait before celebrating further?",
+      "choices": [
+        "Sora sounds pleased but has a reservation.",
+        "Sora hasn't heard the news yet.",
+        "Sora wants to celebrate privately."
+      ],
+      "why": "좋긴 좋죠 accepts a positive point while hinting that more is coming."
+    },
+    {
+      "id": "s11",
+      "question": "What does Jisoo mean when she mentions how much Sora has rehearsed?",
+      "choices": [
+        "She recognises all the work Sora put in.",
+        "She wants an estimate of the hours.",
+        "She doubts Sora has practised enough."
+      ],
+      "why": "얼마나 with this ending can be an exclamation of appreciation."
+    }
+  ],
+  "20": [
+    {
+      "id": "s03",
+      "question": "How deliberate was Jisoo's choice of the word home?",
+      "choices": [
+        "It slipped out spontaneously.",
+        "She chose it to reassure Yuna.",
+        "She quoted an earlier conversation."
+      ],
+      "why": "나도 모르게 means the speaker barely noticed herself doing it."
+    },
+    {
+      "id": "s14",
+      "question": "What makes the question about home hard?",
+      "choices": [
+        "She feels attached to more than one place.",
+        "She feels at home in neither place.",
+        "She prefers to keep her address private."
+      ],
+      "why": "한 군데만 specifically resists limiting home to a single place."
+    }
+  ],
+  "21": [
+    {
+      "id": "s03",
+      "question": "Which question did Minsu's mother actually ask?",
+      "choices": [
+        "When the first train arrives.",
+        "Whether he has bought a ticket.",
+        "How much a return ticket costs."
+      ],
+      "why": "도착하냐세요 reports a question about arrival."
+    },
+    {
+      "id": "s07",
+      "question": "Why is his sister annoyed?",
+      "choices": [
+        "Their agreement to alternate visits hasn't held.",
+        "Nobody asked her to visit.",
+        "She wanted to take the first train."
+      ],
+      "why": "번갈아 가기로 해 놓고 contrasts an earlier agreement with what happened."
+    }
+  ],
+  "22": [
+    {
+      "id": "s05",
+      "question": "What does Jisoo doubt?",
+      "choices": [
+        "Her own knack for seasoning food.",
+        "The quality of the gloves.",
+        "The strength of her hands."
+      ],
+      "why": "손맛 is the distinctive touch someone brings to cooking."
+    },
+    {
+      "id": "s17",
+      "question": "What does Mrs Han want Jisoo to bring?",
+      "choices": [
+        "A story to share.",
+        "A full replacement tub.",
+        "Money for the ingredients."
+      ],
+      "why": "빈손으로 와도 돼요 removes any expectation of a return gift."
+    }
+  ],
+  "23": [
+    {
+      "id": "s08",
+      "question": "Which part of the proposed title bothers Jisoo?",
+      "choices": [
+        "Its claim to speak for everyone.",
+        "The intensity of the word miss.",
+        "Its use of the old alley name."
+      ],
+      "why": "다들이란 말 singles out the word everyone. The writer can't speak for every former resident."
+    },
+    {
+      "id": "s17",
+      "question": "Some miss the old alley. Others like the easier access now. Where does Mr Choi stand?",
+      "choices": [
+        "He feels both ways himself.",
+        "He agrees with the first group alone.",
+        "He understands both views but feels neither."
+      ],
+      "why": "둘 다 refers to the two viewpoints they just described."
+    }
+  ],
+  "24": [
+    {
+      "id": "s04",
+      "question": "What distinction is the speaker making?",
+      "choices": [
+        "A habit can irritate you even if you like the person.",
+        "He was never annoyed at all.",
+        "He refused to lend the ladder."
+      ],
+      "why": "다고 해서 followed by a negative challenges an expected conclusion."
+    },
+    {
+      "id": "s11",
+      "question": "Why does Yuna's habit of sending voice notes make such a good example of mixed affection?",
+      "choices": [
+        "Jisoo waits for the very messages that bother her.",
+        "Jisoo listens to some messages and ignores others.",
+        "The friends take turns sending complaints."
+      ],
+      "why": "귀찮은데 contrasts irritation with an unexpected wish for the next message."
+    }
+  ],
+  "25": [
+    {
+      "id": "s02",
+      "question": "What has the cook confirmed so far?",
+      "choices": [
+        "The pieces of meat have been removed.",
+        "No meat was used at all.",
+        "The soup is made only with radish."
+      ],
+      "why": "건더기 means the solid pieces and says nothing about the broth."
+    },
+    {
+      "id": "s11",
+      "question": "How does Jisoo know what was used in the seasoning?",
+      "choices": [
+        "She's relaying someone else's answer.",
+        "She did the seasoning herself.",
+        "She recognised the flavour."
+      ],
+      "why": "다래 compresses a report that the listed ingredients are all there is."
+    }
+  ],
+  "26": [
+    {
+      "id": "s03",
+      "question": "Sora keeps getting calls asking for directions. What is she implying?",
+      "choices": [
+        "Too much of the answering has fallen to her.",
+        "She wants everyone to phone the front desk.",
+        "She wants to give up organising altogether."
+      ],
+      "why": "안내 데스크도 아니고요 uses a comparison to protest an expectation."
+    },
+    {
+      "id": "s07",
+      "question": "Did Jisoo confirm the chair booking?",
+      "choices": [
+        "No, she took it for granted.",
+        "Yes, she checked the receipt.",
+        "She personally cancelled the order."
+      ],
+      "why": "했겠거니 했어요 marks an unverified assumption."
+    }
+  ],
+  "27": [
+    {
+      "id": "s03",
+      "question": "How does Jisoo challenge the conflicting booking?",
+      "choices": [
+        "She describes what her own record says.",
+        "She accuses the choir of changing rooms.",
+        "She demands a refund immediately."
+      ],
+      "why": "되어 있는데요 reports the recorded arrangement and invites comparison."
+    },
+    {
+      "id": "s12",
+      "question": "They can have a smaller space or a hall up some stairs. What matters most to Jisoo?",
+      "choices": [
+        "Making sure everyone can attend.",
+        "Having enough room for every chair.",
+        "Minimising the need to change rooms."
+      ],
+      "why": "못 오시는 분이 생길 바엔 weighs the smaller room against excluding somebody."
+    }
+  ],
+  "28": [
+    {
+      "id": "s03",
+      "question": "How does the host respond to the speaker's hesitation?",
+      "choices": [
+        "He lets her choose where to speak.",
+        "He insists she stand by the bell.",
+        "He asks somebody else to speak instead."
+      ],
+      "why": "편하신 데서 puts her comfort in charge of the location."
+    },
+    {
+      "id": "s18",
+      "question": "What changes for Jisoo in this moment?",
+      "choices": [
+        "She realises this room feels like home too.",
+        "She decides that Seoul is her only home.",
+        "She promises to move back to the neighbourhood."
+      ],
+      "why": "여기도 includes this place without excluding her home in Busan."
+    }
+  ],
+  "29": [
+    {
+      "id": "s04",
+      "question": "Why did Amir linger after helping?",
+      "choices": [
+        "He was waiting for a quieter moment to ask about the walk.",
+        "He wanted to invite Jisoo out once she finished.",
+        "He was hoping the organisers could walk home together."
+      ],
+      "why": "덜 바쁘실 때 points to a time when the organiser has less to do."
+    },
+    {
+      "id": "s11",
+      "question": "Someone says they should eat together sometime. What's Jisoo's reading of that invitation?",
+      "choices": [
+        "It could simply be a warm greeting.",
+        "It's a definite plan to meet again.",
+        "It's a polite refusal to meet again."
+      ],
+      "why": "일 수도 있어요 leaves other interpretations open."
+    }
+  ],
+  "30": [
+    {
+      "id": "s06",
+      "question": "How much help would Amir like?",
+      "choices": [
+        "A small opening cue if he gets stuck.",
+        "A translation of every sentence.",
+        "Someone else to place the order."
+      ],
+      "why": "막히면 makes help conditional. 첫마디만 limits it to the opening words."
+    },
+    {
+      "id": "s16",
+      "question": "It's Amir's first visit to this cafe. What's playful about the way he makes plans?",
+      "choices": [
+        "He already calls it their usual place.",
+        "He asks the barista to join them.",
+        "He picks the time but leaves the place a mystery."
+      ],
+      "why": "늘 가던 데서 normally implies a history of visits. Here he is inviting that history to begin."
+    }
+  ],
+  "01": [
+    {
+      "id": "s06",
+      "question": "Minsu asks if she came all this way for an umbrella. Why call seeing him a bonus?",
+      "choices": [
+        "She's playing along with his joke.",
+        "She's hurt that he forgot to visit.",
+        "She's worried they won't have time to meet."
+      ],
+      "why": "들켰네요 pretends his absurd guess was right."
+    },
+    {
+      "id": "s10",
+      "question": "What did Jisoo actually offer to do?",
+      "choices": [
+        "Help people start telling their stories.",
+        "Present the whole evening.",
+        "Find a room for the audience."
+      ],
+      "why": "말문을 열도록 돕겠다 limits the promise to helping others find their words."
+    }
+  ],
+  "02": [
+    {
+      "id": "s05",
+      "question": "What prompted Jisoo to book a room?",
+      "choices": [
+        "She heard someone was coming to stay.",
+        "She was asked to leave by Friday.",
+        "She'd been offered a cheaper room nearby."
+      ],
+      "why": "온다길래 ties the decision to news of a visitor."
+    },
+    {
+      "id": "s14",
+      "question": "Jisoo offers to make breakfast. What's Yuna's one condition?",
+      "choices": [
+        "Keep the blender off.",
+        "Make the usual smoothie.",
+        "Leave all the cooking to her."
+      ],
+      "why": "믹서기만 아니면 leaves every other option open. She'd like a quiet morning."
+    }
+  ],
+  "03": [
+    {
+      "id": "s01",
+      "question": "What is Jisoo doing with the deadline?",
+      "choices": [
+        "Checking how much work it covers.",
+        "Promising to finish tonight.",
+        "Announcing a change of date."
+      ],
+      "why": "라는 말씀이세요 checks the intended instruction."
+    },
+    {
+      "id": "s16",
+      "question": "How should the caller understand this reply?",
+      "choices": [
+        "Suggest another time to talk.",
+        "Go ahead with the longer explanation.",
+        "Wait for written approval first."
+      ],
+      "why": "지금은 어렵습니다 declines the timing while leaving the conversation open."
+    }
+  ],
+  "04": [
+    {
+      "id": "s08",
+      "question": "Invited to tell his story in person, what is the cobbler doing with this unfinished reply?",
+      "choices": [
+        "Balking at a public appearance.",
+        "Asking to go first on stage.",
+        "Declining to tell the story even in private."
+      ],
+      "why": "까지는 좀 sets a limit without having to say no outright."
+    },
+    {
+      "id": "s15",
+      "question": "Jisoo offers to remove the shop name. What's the cobbler's reply?",
+      "choices": [
+        "Leave it in. It might bring in customers.",
+        "Remove it to protect his customers.",
+        "Use a different name for each reading."
+      ],
+      "why": "남겨야 손님이 오죠 gives a playful business reason."
+    }
+  ],
+  "05": [
+    {
+      "id": "s05",
+      "question": "Why are two people waving?",
+      "choices": [
+        "Someone is imitating Yuna.",
+        "Both friends are on the bus.",
+        "A driver is signalling a diversion."
+      ],
+      "why": "따라 하다 means to follow someone else's example."
+    },
+    {
+      "id": "s14",
+      "question": "Yuna proposes a shortcut. What does Jisoo doubt?",
+      "choices": [
+        "Whether they can get through the alley.",
+        "Whether it's actually quicker.",
+        "Whether they can find the bus stop again."
+      ],
+      "why": "들어갈 수 있어 asks whether getting in is possible."
+    }
+  ],
+  "06": [
+    {
+      "id": "s05",
+      "question": "What should the customer do about the spring onions?",
+      "choices": [
+        "Accept them as a gift.",
+        "Pay when she next visits.",
+        "Swap them for another vegetable."
+      ],
+      "why": "덤 means a free extra, with no balance owed."
+    },
+    {
+      "id": "s14",
+      "question": "Yuna spots extra pancakes in the bag. What had Jisoo tried to do?",
+      "choices": [
+        "Thank the seller and politely decline.",
+        "Accept a taste and pay for the rest.",
+        "Ask for enough to share with her neighbours."
+      ],
+      "why": "마음만 받겠다 thanks someone for the thought while declining the gift."
+    }
+  ],
+  "07": [
+    {
+      "id": "s08",
+      "question": "What does the customer confirm?",
+      "choices": [
+        "She had the waist made smaller.",
+        "Both sleeves were shortened.",
+        "The whole jacket was replaced."
+      ],
+      "why": "허리는 singles out the waist for the confirmed change."
+    },
+    {
+      "id": "s15",
+      "question": "What is Jisoo requesting by Thursday?",
+      "choices": [
+        "News about the situation.",
+        "A complete refund.",
+        "A replacement jacket."
+      ],
+      "why": "소식 is an update. The final result can come later."
+    }
+  ],
+  "08": [
+    {
+      "id": "s04",
+      "question": "What is Jisoo gently teasing him about?",
+      "choices": [
+        "The meal has never got past the talking stage.",
+        "He suggests the same dish every time.",
+        "He keeps cancelling their reservations."
+      ],
+      "why": "먹자고만 means all they've done is suggest it."
+    },
+    {
+      "id": "s16",
+      "question": "He asks if his daughter can join them. How does Jisoo respond?",
+      "choices": [
+        "She actively welcomes it.",
+        "She reluctantly accepts.",
+        "She asks him to check with his daughter first."
+      ],
+      "why": "오히려 좋아요 turns a possible inconvenience into welcome news."
+    }
+  ],
+  "09": [
+    {
+      "id": "s02",
+      "question": "Why has Sora put her bag there?",
+      "choices": [
+        "To keep a seat for a guest.",
+        "To claim the best view for herself.",
+        "To stop anyone using the door."
+      ],
+      "why": "자리 맡아 놨어요 describes reserving a place ahead of time."
+    },
+    {
+      "id": "s10",
+      "question": "What can the guest avoid?",
+      "choices": [
+        "Going up on foot.",
+        "Going up to the event at all.",
+        "Arranging assistance in advance."
+      ],
+      "why": "걸어서 means on foot. 않으셔도 돼요 removes an obligation."
+    }
+  ]
+}

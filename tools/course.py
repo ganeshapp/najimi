@@ -1,8 +1,7 @@
 """Build a signed-in-app index and the public, human-readable lesson list."""
 
-import random
-from voices import ROOT, WORK
-from script import seoul
+import json, random
+from voices import ROOT, WORK, ADVANCED
 from pack import read, write, PACKS, validate_archive
 from catalog import info
 from master import direct
@@ -103,7 +102,7 @@ def publish(lessons):
         "",
         "*A little more at home, every day.*",
         "",
-        "Three courses, 90 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.",
+        "Six courses, 180 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.",
         "",
         "The [catalog](catalog.json) lists file sizes, checksums and earlier lessons to revisit. Korean Level 1 uses the original [Life in Korea V3 recordings](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v3).",
         "",
@@ -112,6 +111,9 @@ def publish(lessons):
         ("zh1", "Shanghai · Mandarin 1"),
         ("ko1", "Seoul · Korean 1"),
         ("ko2", "Busan · Korean 2"),
+        ("ko3", "Busan · Korean 3 · Neighbourhood life"),
+        ("ko4", "Jeonju · Korean 4 · The guesthouse"),
+        ("ko5", "Seoul · Korean 5 · Back among friends"),
     ]:
         lines += ["## " + title, "", "Lesson | What you’ll practise | Size", "---|---|---:"]
         for c in lessons:
@@ -124,14 +126,42 @@ def publish(lessons):
     (public / "README.md").write_text("\n".join(lines))
 
 
+def compact(lesson):
+    """Store only timed cues. Text translations and chapter titles live in the cards."""
+    if "cues" in lesson:
+        return lesson
+    copy = dict(lesson)
+    refs = {r["id"]: r for r in lesson["references"]}
+    cues = []
+    for row in copy.pop("timeline"):
+        ref_id = row["refId"]
+        ref = refs.get(ref_id, {})
+        assert row["english"] == ref.get("en", "")
+        assert row.get("py") == ref.get("py") or (not row.get("py") and not ref.get("py"))
+        cues.append(
+            [
+                row["startMs"],
+                row["speechEndMs"],
+                row["role"],
+                ref_id,
+                row["text"] if row["text"] != ref.get("ko") else "",
+            ]
+        )
+    # Defer decoding each lesson's hundreds of cues until it is opened.
+    copy["cues"] = json.dumps(cues, ensure_ascii=False, separators=(",", ":"))
+    return copy
+
+
 def main():
-    lessons = []
-    for t in ["zh1", "ko1", "ko2"]:
-        if t == "ko1":
-            lessons.extend(seoul())
-            continue
-        for n in range(1, 31):
-            lessons.append(unit(t, n))
+    # Published archives are immutable. Keep their metadata even when the
+    # original studio takes have been removed from this machine.
+    index = ROOT / "assets/course.json"
+    lessons = [l for l in read(index) if l["track"] not in ADVANCED]
+    assert [l["id"] for l in lessons] == [
+        f"{t}-{n:02}" for t in ("zh1", "v3", "ko2") for n in range(1, 31)
+    ]
+    for t in ADVANCED:
+        lessons.extend(unit(t, n) for n in range(1, 31))
     seen = set()
     for c in lessons:
         assert c["id"] not in seen and set(c["previous"]) <= seen, c["id"]
@@ -141,9 +171,9 @@ def main():
         for r in c["references"]:
             assert r["audio"] in c["files"]
             assert c["track"] != "zh1" or r.get("py"), r
-    assert len(seen) == 90
+    assert len(seen) == 180
     publish(lessons)
-    write(ROOT / "assets/course.json", lessons)
+    write(index, [compact(l) for l in lessons])
     print(
         len(lessons),
         "lessons",

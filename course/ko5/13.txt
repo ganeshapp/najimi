@@ -1,0 +1,25 @@
+No need to reply|Offer condolences, take a practical task off someone's hands and respect a quiet refusal.|Sora forwards some sad news. A neighbour's father has died. How does he want people to get in touch?|By text only. Sora is passing on his request to the other neighbours.|Think of someone going through a hard week. Offer one specific useful task. Make it clear that no immediate answer is needed.
+# A message to pass on|The neighbours know Mr Park from the bookshop. Sora is following his wishes about whom to tell.|…셨대요 · …지 말아 달래요 · …로만|Use a respectful verb when speaking of someone who has died. A request can be passed along as carefully as a piece of news. Listen for the channel he chose.|Who asked for this arrangement?|Mr Park himself. Sora is passing his request along.|Keep your voice steady. Give the listener time after the news.|g,f
+책방 사장님 아버님이 돌아가셨대요.|I heard the bookshop owner's father passed away.|Gently pass on news of the bereavement.|돌아가셨대요|I heard he passed away|The respectful verb is a gentle way to say this.
+아이고, 언제요?|Oh dear, when?|Acknowledge the news and ask when.|아이고|oh dear|Here the exclamation carries sympathy.
+어젯밤이래요. 전화는 하지 말아 달래요.|Last night. He's asked us not to call.|Relay the time and the request about calls.|하지 말아 달래요|he asks us not to do it|The action is understood from the phone reference.
+지금은 통화가 어려우시겠네요.|It must be hard for him to take calls right now.|Recognise that calls must be difficult.|어려우시겠네요|it must be difficult for him|The guess expresses consideration.
+네, 문자로만 연락해 달라고 하셨어요.|Yes, he asked us to contact him only by text.|Quote his preference for text alone.|문자로만|by text only|The limit belongs to the channel.
+저도 짧게 남길게요.|I'll leave a short message too.|Say you'll keep your message short.|짧게|briefly|A small promise is enough.
+# The words to send|Jisoo reads a draft to Minsu. She's worried about asking for a reply without meaning to.|삼가 · …다고 느끼다 · …지 않으셔도 됩니다|A conventional condolence can stand alone. A question about how someone is doing can feel like work to answer. Listen for a way to remove that pressure.|Which part will Jisoo take out?|The question about how he's doing. She keeps the expression of condolence.|A formal sentence can sit beside an ordinary act of kindness.|f,m
+첫마디가 잘 안 떠올라요.|I can't think how to begin.|Admit the first words won't come.|첫마디|opening words|One short phrase can be the hardest part.
+삼가 고인의 명복을 빕니다.|My deepest condolences. May he rest in peace.|Offer a conventional formal condolence.|삼가|with deepest respect|This solemn opening belongs to formal sympathy.
+그 뒤에 안부를 물어도 될까요?|Should I ask how he's doing after that?|Check whether to add a personal question.|안부를 물어도|if I ask how he's doing|A kind impulse can still invite an answer.
+답해야 한다고 느끼실 수도 있어요.|He might feel he has to reply.|Point out the possible pressure to respond.|답해야 한다고|that he has to reply|Put the obligation inside what someone may feel.
+그럼 질문은 빼는 게 낫겠네요.|Then I'd better leave the question out.|Decide against a question.|빼는 게 낫겠네요|better to leave it out|A comparison can signal a decision.
+답장하지 않으셔도 됩니다.|There's no need to reply.|Release someone from having to answer formally.|답장하지 않으셔도|even if you don't reply|The full ending removes the obligation.
+# Friday deliveries|A few days later Mr Park calls about a regular delivery of books. He wants a hand with the boxes but doesn't want visitors at home.|…기만 해 주실래요? · …까지는 괜찮아요 · 문자 드리다|An offer can be accepted in part. Hear where the word for only lands. After a refusal, repeat the narrower agreement so the other person can relax.|How far should the boxes go?|Only to the bookshop. Mr Park will sort them himself later.|Respect the first no. There is no need to ask for a reason.|h,f
+금요일에 책이 좀 오는데요.|Some books are due on Friday.|Introduce a Friday delivery.|책이 좀 오는데요|some books are coming|The unfinished sound prepares a request.
+제가 대신 받아 놓을까요?|Shall I take delivery for you?|Offer to receive the books.|받아 놓을까요|shall I receive them and keep them|Make a concrete offer before asking for details.
+책방에 두기만 해 주실래요?|Would you just leave them in the shop?|Ask her simply to leave them at the shop.|두기만|just leaving them|Only limits the task itself.
+댁까지 가져다 드릴 수도 있어요.|I could bring them to your home too.|Offer delivery to his home.|댁까지|as far as your home|Use the respectful word for his home.
+집까지는 괜찮아요. 제가 정리할게요.|No need to bring them home. I'll sort them.|Decline home delivery and offer to sort them.|집까지는 괜찮아요|there's no need to come to my home|Here fine politely declines an offer.
+네, 책방에 두고 문자 드릴게요.|Of course. I'll leave them there and text you.|Confirm the delivery and promise a text.|문자 드릴게요|I'll send you a text|Return to the contact method he requested.
++s05|달라고 하셨어요.|연락해 달라고 하셨어요.|He made a request / He asked us to get in touch
++s16|드릴 수도 있어요.|가져다 드릴 수도 있어요.|I could give it to you / I could bring it to you
+@09|A neighbour asks why Mr Park hasn't come. Say softly that it's a personal matter.|개인적인 사정이 있으세요.|-|He has a personal matter to attend to.|Acknowledge the absence without sharing private news.

@@ -327,6 +327,12 @@ class Today extends StatelessWidget {
                   ],
                 ),
               ),
+              if (!l.chinese &&
+                  level(l.track) < 5 &&
+                  lib.done(l.track) == lib.course.length) ...[
+                gap,
+                nextCourse(c, lib, 'ko${level(l.track) + 1}'),
+              ],
               const SizedBox(height: 14),
               heading(
                 'A few minutes?',
@@ -698,7 +704,7 @@ class You extends StatelessWidget {
                 child: Column(
                   children: [
                     const Brand(),
-                    Text('馴染み   ·   1.0.0', style: style(13, 600, dim)),
+                    Text('馴染み   ·   1.1.0', style: style(13, 600, dim)),
                     TextButton(
                       onPressed: () => visit(c, 'https://www.gapp.in'),
                       child: const Text('Made by gapp  ↗'),
@@ -713,7 +719,7 @@ class You extends StatelessWidget {
                           () => showLicensePage(
                             context: c,
                             applicationName: 'Najimi',
-                            applicationVersion: '1.0.0',
+                            applicationVersion: '1.1.0',
                           ),
                       child: const Text('Open source licences'),
                     ),

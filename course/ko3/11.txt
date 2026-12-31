@@ -1,0 +1,25 @@
+The noise next door|Bring up a recurring disturbance respectfully, test an explanation and agree how to follow up.|A new sound has been waking Jisoo up at dawn. Which detail makes her suspect a machine rather than a person?|The sound repeats at regular intervals. It hums, stops and starts again.|Describe a sound you hear at home. Give its rhythm and the times you hear it, then ask a neighbour if they've noticed it too.
+# A rhythm through the wall|Taewoo is on his way out with Duri. Jisoo would like a second opinion before calling the building office.|…다 말다 · …마다|To describe an intermittent sound, let it start and stop inside the sentence. A time interval followed by every makes the pattern more precise.|What does Taewoo offer to do?|He'll listen out for it too. He also asks when the noise started.|Make the noise with your voice if the exact word escapes you.|f,h
+혹시 새벽에 이상한 소리 안 들리세요?|Do you hear a strange noise at dawn by any chance?|Check whether a neighbour hears the same noise.|새벽에|at dawn|Give the time before the sound.
+어떤 소리 말씀하세요?|What kind of sound do you mean?|Ask for a description.|어떤 소리|what sort of sound|This asks for a quality the listener can imagine.
+웅 하는 소리가 났다 말다 해요.|A humming noise keeps starting and stopping.|Imitate a hum that comes and goes.|났다 말다 해요|it comes and goes|The stopping is built into the description.
+사람이 내는 소리 같아요?|Does it sound like someone making the noise?|Ask whether a person could be responsible.|사람이 내는 소리|a sound made by a person|The source describes the sound.
+아뇨, 십 분마다 나니까 기계 같아요.|No, it's every ten minutes so I suspect a machine.|Explain why the rhythm suggests machinery.|십 분마다|every ten minutes|The interval supports a guess.
+언제부터요? 저도 한번 들어 볼게요.|Since when? I'll listen out for it too.|Ask when it started and offer to listen.|들어 볼게요|I'll listen out for it|A neighbour can help by checking independently.
+# A test downstairs|Jisoo visits the building office. A staff member has a way to test a possible cause.|…고 나서부터 · …는지 보다|Look for a change that happened just before the problem began. Then use a short question inside the idea of checking something.|What does the staff member want Jisoo to check?|Whether she can still hear the sound once the new fan is switched off.|A coincidence gives you a question to test. You can keep your conclusion open.|h,f
+사흘 전부터 들린다고 하셨죠?|You said you've heard it for three days, right?|Confirm when the noise began.|사흘 전부터|since three days ago|Count back from today.
+네, 그때 뭐가 바뀌었나요?|Yes, did anything change then?|Ask about a possible change in the building.|뭐가 바뀌었나요|did anything change|Leave the source open.
+지하에 환풍기를 새로 달았어요.|We installed a new fan in the basement.|Mention some recent work downstairs.|환풍기|ventilation fan|This machine moves air.
+그러고 나서부터인 것 같아요.|I think that's when it started.|Connect the timing tentatively.|그러고 나서부터|starting after that|A whole event marks the starting point.
+잠깐 끌 테니 여전히 들리는지 봐 주세요.|I'll turn it off briefly. Please check if you can still hear it.|Suggest a test with the fan off.|여전히 들리는지|whether you can still hear it|Put the question before the request to check.
+그럼 제가 집에서 전화드릴게요.|Then I'll call you from my flat.|Arrange to report the result from home.|집에서 전화드릴게요|I'll call you from home|The location matters for this test.
+# A quieter morning|The office has adjusted the fan after the test. Jisoo reports back the following day.|…긴 한데 · …을 정도는 아니에요|A little of the problem can remain without troubling you. Listen for a limit on how serious it is. Here the test is whether the noise wakes someone up.|Has the hum gone completely?|There's still a faint sound by the wall. It's quiet enough for Jisoo to sleep through.|An honest update can include both the improvement and the part that remains.|f,h
+어젯밤엔 푹 잤어요.|I slept soundly last night.|Report a much better night.|푹 잤어요|slept deeply|The short word before slept tells us the quality.
+소리가 아예 안 나던가요?|Was the sound completely gone?|Check what she noticed overnight.|아예 안|not at all|This asks about complete silence.
+벽 쪽에선 작게 들리긴 해요.|I can still hear it faintly near the wall.|Admit that a small sound remains.|작게 들리긴 해요|it is faintly audible|A concession makes room for the good news.
+아직도 잠이 깨세요?|Does it still wake you up?|Check if sleep is still affected.|잠이 깨세요|do you wake up|Sleep breaks unexpectedly here.
+아뇨, 잠이 깰 정도는 아니에요.|No, it isn't loud enough to wake me.|Put the remaining noise in perspective.|잠이 깰 정도|enough to wake me|The final negative sets the limit.
+다시 커지면 바로 알려 주세요.|Let us know right away if it gets louder again.|Agree how to follow up.|다시 커지면|if it gets louder again|The change is the signal to call.
++s05|같아요.|기계 같아요.|It seems so / It seems like a machine
++s11|봐 주세요.|들리는지 봐 주세요.|Please check / Please check if you can hear it
+@-16|Tell the building office the ceiling has been damp since the fan was installed.|환풍기를 달고 나서부터 천장이 축축해요.|-|The ceiling has been damp since the fan went in.|Return to the wet ceiling. Give a starting point without claiming to know the cause.

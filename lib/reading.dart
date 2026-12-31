@@ -55,11 +55,17 @@ class _ExploreState extends State<Explore> {
   String query = '';
   int filter = 0;
   late bool saved = widget.savedFirst;
+  bool allLevels = false;
   final searchCache = <RowData, String>{};
   @override
   Widget build(BuildContext c) {
     final lib = app(c), l = widget.lesson;
-    final scope = l == null ? lib.course : [l];
+    final scope =
+        l != null
+            ? [l]
+            : allLevels
+            ? lib.all.where((unit) => !unit.chinese)
+            : lib.course;
     final z = l?.chinese ?? lib.track == 'zh1';
     final grammar = filter == 2;
     final q = normalized(query);
@@ -111,10 +117,29 @@ class _ExploreState extends State<Explore> {
         ),
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 6, 0, 0),
-          child: choices(
-            ['Sentences', 'Words', 'Grammar'],
-            filter,
-            (i) => setState(() => filter = i),
+          child: SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            child: Row(
+              children: [
+                for (final (i, tab)
+                    in ['Sentences', 'Words', 'Grammar'].indexed)
+                  Padding(
+                    padding: const EdgeInsets.only(right: 6),
+                    child: ChoiceChip(
+                      label: Text(tab),
+                      selected: i == filter,
+                      onSelected: (_) => setState(() => filter = i),
+                    ),
+                  ),
+                if (!z && l == null)
+                  FilterChip(
+                    label: const Text('All levels'),
+                    showCheckmark: true,
+                    selected: allLevels,
+                    onSelected: (on) => setState(() => allLevels = on),
+                  ),
+              ],
+            ),
           ),
         ),
         Padding(
@@ -158,7 +183,7 @@ class _ExploreState extends State<Explore> {
                     ],
                   )
                   : ListView.separated(
-                    key: ValueKey('$q$filter$saved'),
+                    key: ValueKey('$q$filter$saved$allLevels'),
                     padding: const EdgeInsets.fromLTRB(20, 0, 20, 26),
                     keyboardDismissBehavior:
                         ScrollViewKeyboardDismissBehavior.onDrag,
@@ -189,7 +214,7 @@ class _ExploreState extends State<Explore> {
                                   children: [
                                     Expanded(
                                       child: label(
-                                        '${two(unit.number)}  ·  ${unit.title}',
+                                        '${allLevels ? "L${level(unit.track)}  ·  " : ""}${two(unit.number)}  ·  ${unit.title}',
                                       ),
                                     ),
                                     const Icon(
@@ -329,9 +354,7 @@ class ReferenceCard extends StatelessWidget {
                   ],
                   if (r['reviewLesson'] != null) ...[
                     gap,
-                    label(
-                      'From lesson ${r["reviewLesson"].toString().split("-").last}',
-                    ),
+                    label(reviewLabel(l, r['reviewLesson'])),
                   ],
                 ],
               ),
@@ -342,6 +365,14 @@ class ReferenceCard extends StatelessWidget {
       ),
     );
   }
+}
+
+String reviewLabel(Lesson lesson, Object source) {
+  final parts = source.toString().split('-');
+  final t = parts.length < 2 || parts.first == 'v3' ? 'ko1' : parts.first;
+  return t == lesson.track
+      ? 'From lesson ${parts.last}'
+      : 'Level ${level(t)}  ·  Lesson ${parts.last}';
 }
 
 void reference(BuildContext c, Lesson l, RowData r) {

@@ -7,13 +7,15 @@ import subprocess
 import time
 from pack import PACKS, TAG, read, validate_archive
 
+from voices import ADVANCED
+
 REPO = "ganeshapp/najimi-assets"
 GH = ["gh", "--repo", REPO]
-NOTES = """Shanghai • Mandarin Level 1 and Busan • Korean Level 2.
+NOTES = """Korean Levels 3, 4 and 5 • Busan, Jeonju and Seoul.
 
-Each of the 60 lessons is a separate ZIP. Download in [Najimi](https://github.com/ganeshapp/najimi/releases/latest) or import a ZIP from a lesson’s menu. You can practise the conversation and take a quick review using the same recording.
+Each of the 90 lessons is a separate ZIP. Download in [Najimi](https://github.com/ganeshapp/najimi/releases/latest) or import a ZIP from a lesson’s menu. You can practise the conversation and take a quick review using the same recording.
 
-[Lesson guide, including Korean Level 1](https://github.com/ganeshapp/najimi-assets)
+[Lesson guide for all six courses](https://github.com/ganeshapp/najimi-assets)
 
 Made by [gapp](https://www.gapp.in)."""
 
@@ -73,7 +75,7 @@ def anonymous(p):
 
 
 def main(action):
-    names = [f"{t}-{n:02}" for n in range(1, 31) for t in ("zh1", "ko2")]
+    names = [f"{t}-{n:02}" for t in ADVANCED for n in range(1, 31)]
     packs = [
         read(PACKS / (key + ".json"))["pack"] for key in names if (PACKS / (key + ".json")).exists()
     ]
@@ -92,7 +94,7 @@ def main(action):
                 "create",
                 TAG,
                 "--title",
-                "Najimi · Shanghai and Busan",
+                "Najimi · Korean Levels 3–5",
                 "--draft",
                 "--notes",
                 NOTES,
@@ -122,7 +124,7 @@ def main(action):
         assert not r["draft"]
         for item in r["assets"]:
             check(expected[item["name"]], item, False)
-        for p in (packs[0], packs[1], packs[-2], packs[-1]):
+        for p in (packs[i] for i in (0, 29, 30, 59, 60, 89)):
             anonymous(p)
         print(r["html_url"])
 

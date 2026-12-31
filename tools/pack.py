@@ -13,7 +13,7 @@ from catalog import info
 from master import direct, assemble, reference, mix, FF, GOAL, RATE, take
 import audioop
 
-TAG = "najimi-v1"
+TAG = "korean-3-5-v1"
 URL = "https://github.com/ganeshapp/najimi-assets/releases/download/" + TAG + "/"
 PACKS = WORK / "packs"
 
@@ -105,7 +105,8 @@ def pack(track, n):
             kind="course",
             title=outline["title"],
             description=outline["outcome"],
-            url=URL + archive.name,
+            url=(URL if track in ("ko3", "ko4", "ko5") else URL.replace(TAG, "najimi-v1"))
+            + archive.name,
             sha256=sha(temp.read_bytes()),
             downloadBytes=temp.stat().st_size,
             installedBytes=sum(files.values()),

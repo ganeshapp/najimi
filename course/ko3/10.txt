@@ -1,0 +1,25 @@
+Just above the wrist|Explain how a piece of clothing fits, agree on a small alteration and check a finished job tactfully.|Sora returns to Busan to find her jacket spotless. Why does she still want to take it to a shop?|The sleeves have always been too long. She'd like a tailor to shorten them while she's here.|Describe an item you own that almost fits. Point to where you'd like it changed and check whether it can be ready by the weekend.
+# A familiar jacket|Sora has unpacked at Jisoo's. She slips on the jacket that had such a close encounter with a bus.|원래부터 · …는 김에|A problem that's always been there can reassure someone who fears they caused it. Then listen for a way of taking advantage of being in town anyway.|Did the cleaning leave a visible mark?|No. Sora can barely tell there was a stain. The length is an older problem.|When someone feels responsible, name the part that was already that way.|g,f
+어디에 묻었는지 티도 안 나요.|You can't even tell where the stain was.|Reassure Jisoo about the stain.|티도 안 나요|you can't even tell|A visible trace is what she can't find.
+다행이다. 근데 소매가 좀 길죠?|What a relief. The sleeves are a bit long, though?|Notice the fit with some concern.|소매가 좀 길죠|the sleeves are a bit long|A small word softens the comment.
+이건 원래부터 길었어요.|They've always been this long.|Explain it's an old problem.|원래부터|from the start|This clears the cleaner of blame.
+늘 이렇게 접어 입으셨어요?|Have you always worn them rolled up like this?|Ask about her usual solution.|접어 입으셨어요|wore it folded up|The folding describes how she wears it.
+네, 여기 온 김에 좀 줄이려고요.|Yes, while I'm here I want to shorten them.|Suggest getting an alteration during the visit.|여기 온 김에|since I'm here anyway|An arrival creates a chance for another errand.
+근처에 수선 잘하는 집이 있어요.|There's a good alterations place nearby.|Recommend a neighbourhood shop.|수선 잘하는 집|a place that does alterations well|A word for house can describe a small business.
+# At the tailor's|The tailor brings out pins and asks Sora to relax her arms. She has a train to catch tomorrow.|…만큼 · …까지 될까요?|Use a gesture to show how much, then give a point on your body to show where. A time with a deadline marker checks whether the shop can finish in time.|When should Sora return?|Tonight after seven. The jacket will be ready in time for tomorrow's train.|Have the tailor show you the final length before agreeing.|h,g
+팔에 힘 좀 빼 보세요.|Let your arms relax a little.|Ask a customer to relax her arms.|힘 좀 빼|take the tension out|The rest of the sentence makes it polite.
+손목 바로 위까지 오면 좋겠어요.|I'd like them to come just above my wrists.|Give an exact place for the cuffs.|손목 바로 위까지|up to just above the wrist|Build the position from the body part.
+이만큼 줄이면 되겠어요?|Would shortening them this much do?|Check a length with a pin in place.|이만큼|this much|The hand shows the amount.
+네, 혹시 오늘 안에 될까요?|Yes, could it be done today by any chance?|Ask about finishing by day's end.|오늘 안에|within today|This gives a deadline without naming an hour.
+급하시면 저녁 일곱 시 넘어서 오세요.|If it's urgent, come after seven this evening.|Offer collection after seven.|일곱 시 넘어서|after seven|The clock has to pass that point.
+감사해요. 내일 기차라서요.|Thank you. My train's tomorrow.|Explain your deadline briefly.|내일 기차라서요|because my train is tomorrow|The reason fits after the thanks.
+# The mirror|Sora tries the jacket on before leaving the shop. Something looks uneven in the mirror.|…것 같기도 해요 · …고 나니|A double layer of hesitation can raise a small concern gently. Then pay attention to what changes after a simple adjustment.|Does the tailor need to shorten one sleeve again?|No. A twisted lining made one sleeve look shorter. It sits evenly once it's straightened.|Describe what you're seeing first. That gives the other person a chance to check.|g,h
+한쪽이 조금 짧은 것 같기도 해요.|I wonder if one side might be a little short.|Mention a possible difference gently.|짧은 것 같기도 해요|it might be a little short|This leaves room for your eyes to be wrong.
+잠깐만요. 안감이 꼬였네요.|Just a moment. The lining's twisted.|Identify the problem inside the sleeve.|안감|lining|The inner fabric has a name of its own.
+팔을 다시 빼 볼까요?|Shall I take my arm out again?|Offer to slip your arm out.|다시 빼 볼까요|shall I take it out again|The same action moved a car earlier.
+네, 제가 안쪽을 펴 드릴게요.|Yes, I'll straighten the inside for you.|Offer to smooth the lining.|펴 드릴게요|I'll straighten it for you|The action undoes the twist.
+펴고 나니 양쪽이 딱 맞네요.|Now it's straight both sides match perfectly.|Say how it looks after the adjustment.|양쪽이 딱 맞네요|both sides match just right|The two sides now line up.
+이제 접어 입지 않으셔도 돼요.|Now there's no need to roll them up.|Point out the benefit of the new fit.|않으셔도 돼요|there's no need for you to|A respectful way to remove a need.
++s05|줄이려고요.|좀 줄이려고요.|I plan to shorten them / I plan to shorten them a little
++s13|같기도 해요.|짧은 것 같기도 해요.|It might be / It might be short
+@02|Tell Jisoo the cleaner said the mark came out completely.|세탁소에서 얼룩이 완전히 빠졌대요.|-|The cleaner says the stain came out completely.|Report the answer to a question the cleaner couldn't settle at first.

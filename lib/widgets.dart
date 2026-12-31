@@ -43,7 +43,8 @@ String speedText(double s) =>
     '${s.toStringAsFixed(2).replaceAll(RegExp(r"\.?0+$"), "")}×';
 String cityName(String t) => switch (t) {
   'zh1' => '上海',
-  'ko1' => '서울',
+  'ko1' || 'ko5' => '서울',
+  'ko4' => '전주',
   _ => '부산',
 };
 String initials(String t) => switch (t) {
@@ -182,9 +183,9 @@ class City extends StatelessWidget {
             width: 1000,
             height: 325,
             child: Image.asset(
-              'assets/cities.png',
+              level(track) >= 3 ? 'assets/korea.png' : 'assets/cities.png',
               fit: BoxFit.cover,
-              alignment: Alignment(0, tracks.indexOf(track) - 1.0),
+              alignment: Alignment(0, tracks.indexOf(track) % 3 - 1.0),
               excludeFromSemantics: true,
             ),
           ),
@@ -303,19 +304,20 @@ Future<void> chooseCourse(BuildContext c) async {
     Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('Choose a course', style: style(25, 800)),
+        Text('Choose a course', style: style(24, 800)),
         gap,
         for (final t in tracks)
           Padding(
-            padding: const EdgeInsets.only(bottom: 10),
+            padding: const EdgeInsets.only(bottom: 8),
             child: panel(
               color: t == lib.track ? mint : cream,
-              padding: const EdgeInsets.all(12),
+              radius: 18,
+              padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 12),
               tap: () => Navigator.pop(c, t),
               child: Row(
                 children: [
                   SizedBox(
-                    width: 72,
+                    width: 60,
                     child: ClipRRect(
                       borderRadius: BorderRadius.circular(13),
                       child: City(t, ratio: 1),
@@ -326,11 +328,24 @@ Future<void> chooseCourse(BuildContext c) async {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(location(t), style: style(19, 800)),
-                        Text(levelName(t), style: style(13, 700, dim)),
                         Text(
-                          '${lib.done(t)} of ${lib.courses[t]!.length} complete',
-                          style: style(12, 600, dim),
+                          levelName(t),
+                          style: style(13, 800, t == lib.track ? teal : clay),
+                        ),
+                        Text(storyName(t), style: style(16, 800)),
+                        Row(
+                          children: [
+                            Flexible(
+                              child: Text(
+                                location(t),
+                                style: style(12, 600, dim),
+                              ),
+                            ),
+                            Text(
+                              '  ·  ${lib.done(t)} / ${lib.courses[t]!.length}',
+                              style: style(12, 600, dim),
+                            ),
+                          ],
                         ),
                       ],
                     ),

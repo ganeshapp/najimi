@@ -1,0 +1,25 @@
+The person still stacking chairs|Bring a quiet newcomer into a conversation, explain an unspoken invitation and turn polite words into an actual plan.|Amir has moved the same chairs twice. What's he waiting to ask about?|The next walk. He waited for the organisers to be less busy.|Invite someone on the edge of your group to join a real plan. Let them choose how to take part.
+# Another pair of hands|Amir is new to Seoul. Jisoo reaches for the last chair.|…셔도 되는데 · …려고요 · …아야만|Telling someone they can stop helping can sound like asking them to leave. Jisoo follows up with a question.|What does Amir wonder about bringing?|A camera. He wants to know if it's required.|Ask a question instead of ending the conversation with thanks.|f,h
+의자는 이제 그만 옮기셔도 되는데요.|You really can stop moving chairs now.|Gently release the guest from chair duty.|그만 옮기셔도|even if you stop carrying them|This gives permission to stop without issuing an order.
+제가 두 번이나 옮겼네요.|I've moved them twice, haven't I?|Laugh at yourself for moving them twice.|두 번이나|twice already|Twice sounds like a lot for one chair.
+혹시 뭐 물어보실 게 있으세요?|Is there something you'd like to ask?|Give the newcomer an opening.|물어보실 게|something you want to ask|A small maybe leaves room to say no.
+덜 바쁘실 때 산책 얘기 좀 여쭤보려고요.|I wanted to ask about the walk when you were less busy.|Explain why you waited to ask about the walk.|덜 바쁘실 때|when you're less busy|Less goes before the description.
+다음 주에 같이 걸으실래요?|Would you join us for a walk next week?|Invite him along next week.|같이 걸으실래요|would you walk with us|Invitation first, details second.
+사진기를 꼭 가져와야만 해요?|Do I absolutely have to bring a camera?|Check whether a camera is compulsory.|가져와야만|absolutely have to bring|Only after must makes the requirement sound strict.
+# What does sometime mean?|Amir has a notebook full of expressions that feel different outside the classroom.|말 그대로 · …다는 뜻일 수도 · …아도 돼요?|An invitation can be sincere without a firm date. Try offering one. A response can tell you more than a dictionary.|Can an invitation mean something else?|Sometimes it's just a warm greeting.|Notice how Jisoo allows for other interpretations.|f,h
+빈손으로 오셔도 돼요. 얘기하면서 걸어요.|Come empty-handed. We'll chat as we walk.|Reassure him no equipment is needed.|빈손으로|empty-handed|Remove a practical barrier first.
+말 그대로 같이 가도 되는 거죠?|So I really can come along, right?|Check if the invitation is literal.|말 그대로|literally, as said|This is a way to ask what someone really intends.
+물론이죠. 왜 그렇게 물어보세요?|Of course. What makes you ask?|Invite him to explain his hesitation.|왜 그렇게|what makes you say that|A curious tone keeps this from sounding defensive.
+언제 밥 먹자고들 해도 날짜는 안 잡아요.|People say let's eat sometime but never set a date.|Describe the meal invitations without dates.|날짜는 안 잡아요|they don't set a date|Contrast a warm idea with a missing detail.
+그냥 반갑다는 뜻일 수도 있어요.|Sometimes it just means they're glad to see you.|Offer one possible social meaning.|뜻일 수도 있어요|it could mean|Make it a possibility, never a universal rule.
+그럼 제가 먼저 날짜를 잡아도 돼요?|Can I suggest a date first when that happens?|Ask if you may suggest a date.|제가 먼저|I'll go first|The focus is on who takes the initiative.
+# A real date|Amir tries suggesting a day. Jisoo knows a cafe near the station.|…어떠세요 · …면 괜찮으세요? · …인 거죠?|A counteroffer is a strong sign of interest. Read back the details and wait for confirmation.|When will they meet for coffee?|Tomorrow at eleven, before Jisoo's train. The group walk is still next week.|Give a refusal and a counteroffer together.|f,h
+네, 편한 날을 한번 말씀해 보세요.|Of course. Try suggesting a day that suits you.|Invite him to practise on you.|편한 날을|a day that suits you|The listener chooses what works.
+그럼 내일 오후에 커피 어떠세요?|Then how about coffee tomorrow afternoon?|Turn the suggestion into a real coffee invitation.|커피 어떠세요|how about coffee|Skip the drinking verb in a friendly offer.
+오후엔 기차를 타서 오전은 어때요?|I catch a train in the afternoon. How about morning?|Explain the train and offer the morning instead.|오전은 어때요|what about the morning|Change only the part that clashes.
+열한 시면 괜찮으세요?|Would eleven work for you?|Suggest eleven as a possibility.|열한 시면|if it's eleven|A time can be the whole condition.
+네, 역 앞에 제가 아는 카페가 있어요.|Yes, I know a cafe by the station.|Suggest the cafe you know near the station.|제가 아는 카페|a cafe I know|A little description makes the recommendation personal.
+이건 진짜 약속인 거죠?|Now that's a real plan, right?|Check with a laugh that it's a real plan.|진짜 약속|a real arrangement|A joke can show that a difficult idea has clicked.
++s04|여쭤보려고요.|산책 얘기 좀 여쭤보려고요.|I wanted to ask / I wanted to ask about the walk
++s17|카페가 있어요.|제가 아는 카페가 있어요.|There's a cafe / There's a cafe I know
+@08|Make a real lunch invitation instead of saying sometime. Suggest this Friday at noon.|이번 금요일 열두 시에 같이 점심 드실래요?|-|Would you like to have lunch together at noon this Friday?|A day and an hour turn a warm expression into an actual plan.

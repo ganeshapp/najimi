@@ -1,0 +1,25 @@
+Can you fit me in?|Describe when a problem bothers you, ask for a cancellation and protect your place while you check your schedule.|Jisoo is on the phone to a dental clinic. Her tooth feels fine most of the day. What brings on the sharp feeling?|Cold drinks. She feels a brief twinge on the lower left when she drinks something cold.|Describe when a small problem first appeared and what seems to trigger it. Ask for a suitable appointment and repeat the time back.
+# At the reception desk|The receptionist asks Jisoo to describe what she's feeling so she can leave a note for the dentist.|…때만 · …다가 말아요|A condition with only tells someone when to expect a sensation. A second expression tells them it stops soon after it starts. Keep the two pieces separate.|Where does she feel the twinge?|In a lower molar on the left. She specifies the side and then the tooth.|Give the location, the trigger and how long it lasts. You don't need the name of the problem.|g,f
+어디가 어떻게 불편하세요?|Where are you feeling discomfort, and what does it feel like?|Invite someone to describe a problem.|어디가 어떻게|where and in what way|Two questions fit inside one polite opening.
+왼쪽 아래 어금니가 좀 시려요.|My lower left molar feels sensitive.|Locate a sensitive back tooth.|왼쪽 아래 어금니|lower left molar|Side and level come before the tooth.
+가만히 있어도 아프세요?|Does it hurt even at rest?|Check whether it hurts without a trigger.|가만히 있어도|even when you're doing nothing|Even asks if the problem persists.
+찬 걸 마실 때만 찌릿해요.|I only get a twinge when I drink something cold.|Give the trigger for the sharp feeling.|찌릿해요|I feel a sharp twinge|A sound word gives the quality of the feeling.
+한번 시작되면 오래가요?|Does it last long once it starts?|Ask about duration.|오래가요|lasts a long time|A short verb covers persistence.
+아뇨, 잠깐 그러다가 말아요.|No, it lasts a moment and then stops.|Explain that the sensation is brief.|그러다가 말아요|it happens and then stops|The action trails off of its own accord.
+# A full calendar|The receptionist checks the schedule. Jisoo has a busy week and can come over at short notice if needed.|…는 자리 · …는 대로|A space that opens can be described by the event that frees it. Listen for a promise to call as soon as someone cancels.|Which appointment does Jisoo already have while she waits?|Friday at four. She'd like an earlier opening if someone cancels.|Keep the confirmed booking clear while you ask about alternatives.|f,g
+가장 빠른 예약이 언제예요?|What's the earliest appointment?|Ask for the first available slot.|가장 빠른 예약|earliest appointment|Time is compared across the whole schedule.
+금요일 네 시에 한 자리 있어요.|There's one opening at four on Friday.|Offer one available time.|한 자리|one opening|A seat can also be a place in a schedule.
+일단 그 시간으로 잡아 주세요.|Please put me down for that time for now.|Take the slot provisionally.|일단 그 시간으로|that time for now|The choice leaves room for change.
+네, 더 일찍 오실 수도 있어요?|Done. Could you come earlier too?|Check the patient's flexibility.|더 일찍|earlier|One word moves the time forward.
+네, 혹시 취소되는 자리 있으면요.|Yes, if an opening comes up through a cancellation.|Ask about a cancellation.|취소되는 자리|a slot that becomes free|The event describes the available place.
+자리 나는 대로 전화드릴게요.|I'll phone as soon as there's a slot.|Promise to call at the first opportunity.|자리 나는 대로|as soon as a slot opens|The first available moment triggers the call.
+# One minute to check|The clinic rings again during work. A meeting has just finished and Jisoo needs a moment to open her diary.|…는 동안 · …로 옮겨 주세요|Ask someone to hold a time while you check. Then use the same sound that chooses an appointment to move an existing one. Listen for which day gets released.|Which booking should disappear from the calendar?|Friday's. She's moved the appointment to three today.|Repeat the old and new times once when a booking changes.|g,f
+오늘 세 시에 자리가 났어요.|A slot opened up at three today.|Call with news of today's opening.|자리가 났어요|a slot has opened up|The possible opening is now real.
+일정 보는 동안 잠시 잡아 주실래요?|Could you hold it while I check my calendar?|Ask for a moment to check your diary.|잠시 잡아 주실래요|could you hold it briefly|The thing being held is a time.
+네, 천천히 확인하세요.|Of course, take your time checking.|Agree to wait.|천천히 확인하세요|take your time checking|A small courtesy over the phone.
+가능하네요. 오늘 세 시로 옮겨 주세요.|I can make it. Please move me to three today.|Confirm and ask to switch times.|세 시로 옮겨 주세요|please move it to three|The new time is the destination.
+그럼 금요일 예약은 취소할게요.|Then I'll cancel Friday's appointment.|Release the old booking.|금요일 예약은|as for Friday's booking|The contrast marks the old slot.
+네, 오늘 세 시에 뵐게요.|Right, I'll see you at three today.|Read the final time back.|오늘 세 시에|at three today|Day and hour close the loop.
++s04|찌릿해요.|마실 때만 찌릿해요.|I feel a twinge / I only feel a twinge when I drink
++s14|잡아 주실래요?|잠시 잡아 주실래요?|Could you hold it / Could you hold it briefly
+@-25|Tell a friend you'll let them know as soon as your appointment changes.|예약이 바뀌는 대로 알려 드릴게요.|-|I'll let you know as soon as my appointment changes.|Replace the train booking with a clinic appointment and keep the promise of a prompt update.

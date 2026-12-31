@@ -1,0 +1,662 @@
+{
+  "01": [
+    {
+      "id": "s03",
+      "question": "What sent Jisoo hurrying to the guesthouse?",
+      "choices": [
+        "She'd heard they were short of help.",
+        "She was asked to find another worker.",
+        "She was afraid she would lose her job."
+      ],
+      "why": "부족하다길래 ties a report of a shortage to her decision to hurry."
+    },
+    {
+      "id": "s08",
+      "question": "You asked to call someone Auntie. How far does this answer extend?",
+      "choices": [
+        "It's welcome when it's just the two of you.",
+        "It's the preferred title in front of guests.",
+        "Only members of her family may say it."
+      ],
+      "why": "우리끼리는 limits the answer to a private setting. It leaves public use open."
+    }
+  ],
+  "02": [
+    {
+      "id": "s06",
+      "question": "Which sound is the agreed signal to come and help?",
+      "choices": [
+        "Two rings in quick succession",
+        "One long ring",
+        "Any two rings during the morning"
+      ],
+      "why": "연달아 puts the two rings right next to each other."
+    },
+    {
+      "id": "s13",
+      "question": "Why might a guest ask this with his shoes in his hands?",
+      "choices": [
+        "He thinks he may need to check out early.",
+        "He wants a larger room for his belongings.",
+        "He is asking which room is vacant."
+      ],
+      "why": "벌써 conveys surprise at how soon. 방을 비우라는 뜻 asks if the signal means vacate the room."
+    }
+  ],
+  "03": [
+    {
+      "id": "s02",
+      "question": "You offered an extra blanket. What should you do after this reply?",
+      "choices": [
+        "Keep the extra blanket for now.",
+        "Bring another blanket straight away.",
+        "Turn the heating off."
+      ],
+      "why": "이불은 limits the reply to bedding. 충분히 따뜻해요 explains why another blanket isn't needed."
+    },
+    {
+      "id": "s10",
+      "question": "A guest tries the larger slippers and says this. What has changed?",
+      "choices": [
+        "The fit is now acceptable.",
+        "He's asking for a smaller pair.",
+        "He'd prefer to go without slippers."
+      ],
+      "why": "이 정도면 sets a threshold. With a question about fit, 괜찮아요 accepts this size."
+    }
+  ],
+  "04": [
+    {
+      "id": "s03",
+      "question": "What comparison makes these pears seem inexpensive?",
+      "choices": [
+        "What pears of this size usually cost",
+        "What the other stall charged yesterday",
+        "What it costs to buy just one pear"
+      ],
+      "why": "크기치고는 names size as the basis for judging the price."
+    },
+    {
+      "id": "s14",
+      "question": "A basket holds ten pears. How many people can be served this way?",
+      "choices": [
+        "Twenty",
+        "Ten",
+        "Five"
+      ],
+      "why": "반 개씩 distributes half a pear per person. Each whole pear serves two."
+    }
+  ],
+  "05": [
+    {
+      "id": "s06",
+      "question": "Where will the taxi stop?",
+      "choices": [
+        "On this side of the bridge",
+        "In the middle of the bridge",
+        "Just after crossing the bridge"
+      ],
+      "why": "건너기 직전 means immediately before crossing. The bridge is still ahead of you."
+    },
+    {
+      "id": "s14",
+      "question": "How does the speaker present the restriction on cars?",
+      "choices": [
+        "As information she received",
+        "As something she saw happen",
+        "As a rule she set herself"
+      ],
+      "why": "들었어요 tells you she heard it. The quoted part gives the information she received."
+    }
+  ],
+  "06": [
+    {
+      "id": "s03",
+      "question": "You're holding up a spatula. What should you try next?",
+      "choices": [
+        "The tool immediately beside it",
+        "The same spatula turned over",
+        "A tool on the other side of the room"
+      ],
+      "why": "그거 말고 rules out the current object. 바로 옆 points to its immediate neighbour."
+    },
+    {
+      "id": "s10",
+      "question": "Nobody has touched the last pancake. What's causing the hesitation?",
+      "choices": [
+        "Taking it feels socially awkward.",
+        "It's too hot to eat.",
+        "The pancake looks undercooked."
+      ],
+      "why": "거시기하네 leaves the feeling unnamed. Around a shared last piece, it hints at discomfort about going first."
+    }
+  ],
+  "07": [
+    {
+      "id": "s04",
+      "question": "Today is Thursday. Which Friday is the speaker settling on?",
+      "choices": [
+        "The Friday in the week after next",
+        "Tomorrow",
+        "The Friday of next week"
+      ],
+      "why": "다다음 adds another week beyond 다음 주. Count two weeks ahead before choosing Friday."
+    },
+    {
+      "id": "s12",
+      "question": "What can the caller rely on after hearing this?",
+      "choices": [
+        "The room is on hold until noon today.",
+        "The booking is confirmed for twelve nights.",
+        "The room will be held until midnight."
+      ],
+      "why": "낮 열두 시 is noon. 잡아 둘게요 promises a hold with a clear limit."
+    }
+  ],
+  "08": [
+    {
+      "id": "s05",
+      "question": "You're taking a photograph at a workshop. What needs to stay out of view?",
+      "choices": [
+        "The pattern on the cloth",
+        "The weaver's hands",
+        "The camera you brought along"
+      ],
+      "why": "무늬는 비밀이거든요 identifies the pattern as a secret. The piece is a wedding gift."
+    },
+    {
+      "id": "s10",
+      "question": "Someone says this about your plan to publish a photo. Which change is essential?",
+      "choices": [
+        "Drop the idea of posting it online.",
+        "Publish it only on your website.",
+        "Send the booklet to a larger audience."
+      ],
+      "why": "인터넷은 곤란해요 is a polite refusal of online use. The booklet is still open for discussion."
+    }
+  ],
+  "09": [
+    {
+      "id": "s02",
+      "question": "Your friend heard you fell into the stream. How are you correcting the story?",
+      "choices": [
+        "It was a near miss.",
+        "You fell in twice.",
+        "You jumped in on purpose."
+      ],
+      "why": "뻔했다 marks something that almost happened. The final 니까 gives the correction extra force."
+    },
+    {
+      "id": "s14",
+      "question": "What exactly does Sora claim to have told Yuna?",
+      "choices": [
+        "That a shoe got wet",
+        "That only one shoe got wet",
+        "That the whole person got wet"
+      ],
+      "why": "만 follows the quoted statement, so it limits what Sora said. It doesn't count shoes."
+    }
+  ],
+  "10": [
+    {
+      "id": "s03",
+      "question": "What can you tell for sure about the scratch?",
+      "choices": [
+        "It was noticed while locking the bike.",
+        "The lock caused it.",
+        "It was there before the ride."
+      ],
+      "why": "채우다가 tells us when she saw the mark. The cause remains open."
+    },
+    {
+      "id": "s18",
+      "question": "When should the two neighbours revisit the repair bill?",
+      "choices": [
+        "When they have an estimate",
+        "After both bills have been paid",
+        "Only if the shop refuses the repair"
+      ],
+      "why": "견적이 나오면 makes the estimate the trigger for another conversation."
+    }
+  ],
+  "11": [
+    {
+      "id": "s06",
+      "question": "The baker offered a snack for the train. What's the joke?",
+      "choices": [
+        "The parcel is going to Busan without its buyer.",
+        "The buyer has eaten everything in the box.",
+        "The buyer forgot which train to take."
+      ],
+      "why": "상자만 makes the box the only traveller. It's a playful way to correct the assumption."
+    },
+    {
+      "id": "s09",
+      "question": "What happened to the offer after the baker explained it?",
+      "choices": [
+        "The speaker now accepts gratefully.",
+        "The speaker offers to pay the full price.",
+        "The speaker firmly declines a second time."
+      ],
+      "why": "감사히 받을게요 is an explicit decision to accept the gift with thanks."
+    }
+  ],
+  "12": [
+    {
+      "id": "s04",
+      "question": "Someone called out during a performance. How does this listener interpret it?",
+      "choices": [
+        "As encouragement for the singer",
+        "As a demand to stop",
+        "As a complaint about the volume"
+      ],
+      "why": "힘내시라고 gives the purpose of the response. 추임새 names a supportive call during the performance."
+    },
+    {
+      "id": "s16",
+      "question": "Was the speaker carefully planning the moment to praise the singer?",
+      "choices": [
+        "No, the words came out spontaneously.",
+        "Yes, she rehearsed the phrase first.",
+        "She kept the compliment to herself."
+      ],
+      "why": "저도 모르게 means before I even realised it. 얼쑤 is the cheer that slipped out."
+    }
+  ],
+  "13": [
+    {
+      "id": "s03",
+      "question": "The printer offers more sharpness. What is the customer actually asking him to check?",
+      "choices": [
+        "Colour accuracy",
+        "The focus of the picture",
+        "The size of the page"
+      ],
+      "why": "흐리다는 게 아니라 rules out blur. The correction comes after that phrase."
+    },
+    {
+      "id": "s08",
+      "question": "A printer mentions an extra charge. What is this customer doing?",
+      "choices": [
+        "Stating her understanding of the agreement",
+        "Confirming she already paid a second fee",
+        "Asking to remove the proof from the order"
+      ],
+      "why": "걸로 알고 있어요 states what she understands to be true while leaving room to compare records."
+    }
+  ],
+  "14": [
+    {
+      "id": "s03",
+      "question": "You suggested Saturday lunch. How should you read this response?",
+      "choices": [
+        "This weekend looks difficult.",
+        "Saturday is confirmed.",
+        "Your friend prefers Saturday dinner."
+      ],
+      "why": "좀 그렇고요 is a soft hesitation about 이번 주말. No replacement time has been given."
+    },
+    {
+      "id": "s14",
+      "question": "Which counteroffer fits this friend's reply?",
+      "choices": [
+        "A late lunch around two",
+        "A quick lunch at noon",
+        "An earlier lunch at eleven"
+      ],
+      "why": "늦은 점심이면 모를까 leaves a late lunch possible. Noon is explicitly difficult."
+    }
+  ],
+  "15": [
+    {
+      "id": "s01",
+      "question": "Someone says this while expecting a delivery. What's a useful response?",
+      "choices": [
+        "Ask whether they need you home around one.",
+        "Confirm you'll stay home all afternoon.",
+        "Ask whether they'd like you to order a parcel."
+      ],
+      "why": "누가 집에 있으면 좋겠는데 expresses a wish for somebody to be there. Check the favour before committing."
+    },
+    {
+      "id": "s09",
+      "question": "It's one twenty. What does the courier's estimate suggest?",
+      "choices": [
+        "Expect him around two at the earliest.",
+        "He promises to arrive well before two.",
+        "He's already arrived and will leave at two."
+      ],
+      "why": "돼야 sets an earliest likely time. 쯤 and 것 같아요 keep the estimate approximate."
+    }
+  ],
+  "16": [
+    {
+      "id": "s05",
+      "question": "The server has offered to remove the sesame topping. What still needs checking?",
+      "choices": [
+        "Whether there's sesame in the broth too",
+        "Whether there's a vegetarian menu",
+        "Whether the broth is spicy"
+      ],
+      "why": "국물에도 adds the broth to the places where the ingredient might be present."
+    },
+    {
+      "id": "s11",
+      "question": "After asking in the kitchen, what can the server say confidently?",
+      "choices": [
+        "He can't guarantee the foods never mix.",
+        "He can guarantee the ingredients stay separate.",
+        "He knows the ingredients were mixed in this order."
+      ],
+      "why": "장담하긴 어렵습니다 limits what he can promise. It gives no certainty about contact either way."
+    }
+  ],
+  "17": [
+    {
+      "id": "s05",
+      "question": "You're accompanying someone with a form. Which help has she requested?",
+      "choices": [
+        "Read out the small print.",
+        "Fill in the answers on her behalf.",
+        "Join the consultation to translate."
+      ],
+      "why": "작은 글씨만 narrows your role to reading the small type aloud."
+    },
+    {
+      "id": "s14",
+      "question": "There are two Fridays on an appointment slip. What's due this Friday?",
+      "choices": [
+        "A call from the clinic",
+        "A visit to the clinic",
+        "A call you must make to the clinic"
+      ],
+      "why": "전화 오는 날 is the day a call comes in. The clinic will call you."
+    }
+  ],
+  "18": [
+    {
+      "id": "s04",
+      "question": "You've asked to unload a dryer. Why doesn't this person grant permission?",
+      "choices": [
+        "The contents belong to somebody else.",
+        "They want the machine to run longer.",
+        "They've lost their laundry basket."
+      ],
+      "why": "안에 든 건 singles out what's inside. 제 게 아니에요 says those things belong to someone else."
+    },
+    {
+      "id": "s11",
+      "question": "Two customers need one dryer. What arrangement does this speaker propose?",
+      "choices": [
+        "The towels go in first while the speaker folds.",
+        "The speaker gets another load before the towels.",
+        "They put both loads in together."
+      ],
+      "why": "수건부터 sets the order. 전 이걸 갤게요 gives the waiting person another task."
+    }
+  ],
+  "19": [
+    {
+      "id": "s02",
+      "question": "What needs clarifying about an invitation to speak more comfortably?",
+      "choices": [
+        "Whether both people will use casual speech",
+        "Whether the conversation should move outside",
+        "Whether the other person can speak more slowly"
+      ],
+      "why": "서로 makes the proposal mutual. 말을 놓다 means dropping polite speech with someone."
+    },
+    {
+      "id": "s13",
+      "question": "What is the speaker correcting mid-sentence?",
+      "choices": [
+        "Her level of politeness",
+        "The length of time she needs",
+        "The person she's waiting for"
+      ],
+      "why": "잠깐만 is casual. 잠시만요 restores a polite ending while keeping the same request."
+    }
+  ],
+  "20": [
+    {
+      "id": "s07",
+      "question": "Why might a cook hear faint criticism inside this enthusiastic praise?",
+      "choices": [
+        "The diner may have expected very little.",
+        "The diner says the seasoning is weak.",
+        "The diner thinks the food is overpriced."
+      ],
+      "why": "생각보다 compares the dish with an expectation. It invites the cook to wonder what the diner expected."
+    },
+    {
+      "id": "s16",
+      "question": "Someone asks what you miss about a favourite meal. What's the strongest feeling here?",
+      "choices": [
+        "Missing the person you shared it with",
+        "Missing the exact recipe",
+        "Missing the restaurant's address"
+      ],
+      "why": "맛이라기보다 sets flavour aside. 같이 먹던 사람 brings a familiar companion into the memory."
+    }
+  ],
+  "21": [
+    {
+      "id": "s02",
+      "question": "Your friend says this when you offer to see her off. What is she explicitly concerned about?",
+      "choices": [
+        "You making a special trip for her",
+        "Getting lost on the way to the station",
+        "Missing her train if you walk together"
+      ],
+      "why": "일부러 highlights the extra effort. Her preference about company is still worth checking."
+    },
+    {
+      "id": "s07",
+      "question": "A friend says this during your walk. What's a considerate reply?",
+      "choices": [
+        "“Of course. Where should I wait?”",
+        "“I'll stay close so I can hear.”",
+        "“Put it on speaker and I'll help.”"
+      ],
+      "why": "혼자 gives a clear preference for privacy. Asking where to meet later respects that wish."
+    }
+  ],
+  "22": [
+    {
+      "id": "s03",
+      "question": "Is the guest still waiting at the bus station?",
+      "choices": [
+        "No. He's on board and delayed in traffic.",
+        "Yes. He hasn't been able to board yet.",
+        "No. He has already reached the guesthouse."
+      ],
+      "why": "탔는데 establishes he's on board. 차가 밀려서 explains why arrival will be after midnight."
+    },
+    {
+      "id": "s17",
+      "question": "How far will you need to carry your suitcase?",
+      "choices": [
+        "Just across the courtyard",
+        "All the way to the room",
+        "Only as far as the main gate"
+      ],
+      "why": "마당만 지나면 marks the endpoint of the request. After that, the wheels are fine."
+    }
+  ],
+  "23": [
+    {
+      "id": "s03",
+      "question": "Auntie says this on seeing a rearranged cupboard. What's she likely doing?",
+      "choices": [
+        "Objecting to an extra chore every morning",
+        "Asking you to find her glasses right now",
+        "Suggesting a new drawer for glasses"
+      ],
+      "why": "찾으라고요 questions an inconvenient implication. 아침마다 shows how often she'd face it."
+    },
+    {
+      "id": "s16",
+      "question": "You offer to undo every change in the kitchen. What should you leave as it is?",
+      "choices": [
+        "The tea on the lower shelf",
+        "The new order of the seasoning jars",
+        "The entire cupboard"
+      ],
+      "why": "양념통만요 limits the reversal to the seasoning jars. She likes the tea lower down."
+    }
+  ],
+  "24": [
+    {
+      "id": "s04",
+      "question": "A friend sent a photograph of a bench with one side empty. What does the gap mean?",
+      "choices": [
+        "She saved a place for you deliberately.",
+        "She was saving space for a bag.",
+        "She didn't notice the empty space."
+      ],
+      "why": "일부러 tells you it was intentional. 너 앉으라고 explains whom she had in mind."
+    },
+    {
+      "id": "s11",
+      "question": "You offered just to listen to a friend. What does she actually want?",
+      "choices": [
+        "To hear about your day",
+        "To tell you about a crisis",
+        "To hear your advice about a decision"
+      ],
+      "why": "네 얘기 turns the focus back to you. 해 줬으면 좋겠어 makes her wish a gentle request."
+    }
+  ],
+  "25": [
+    {
+      "id": "s08",
+      "question": "Which group meets the stated condition for free use of the room?",
+      "choices": [
+        "An open gathering for neighbours",
+        "A private dinner for close friends",
+        "An invitation-only reunion of colleagues"
+      ],
+      "why": "공개 means open to the public. 한해 restricts free use to that kind of neighbourhood gathering."
+    },
+    {
+      "id": "s18",
+      "question": "Do I have to tell a story to join this gathering?",
+      "choices": [
+        "No, just listening is welcome.",
+        "Yes, everyone must speak once.",
+        "Only if nobody else volunteers."
+      ],
+      "why": "듣기만 하셔도 돼요 explicitly allows listening as the whole contribution."
+    }
+  ],
+  "26": [
+    {
+      "id": "s03",
+      "question": "What is the speaker relying on to identify the child?",
+      "choices": [
+        "Her fringe",
+        "A handwritten name",
+        "The shape of the shop door"
+      ],
+      "why": "앞머리로 봐서는 names the fringe as evidence. 틀림없어요 expresses the speaker's confidence."
+    },
+    {
+      "id": "s12",
+      "question": "What is the older sister most certain she remembers?",
+      "choices": [
+        "The smell of sesame oil",
+        "The child's identity",
+        "The year the picture was taken"
+      ],
+      "why": "장담은 못 해도 leaves a claim uncertain. 생생해요 singles out the vivid smell."
+    }
+  ],
+  "27": [
+    {
+      "id": "s02",
+      "question": "A notice leaves out the speaker's name. What worry remains?",
+      "choices": [
+        "People can still identify her.",
+        "Her name has been spelled incorrectly.",
+        "Her introduction is missing altogether."
+      ],
+      "why": "빼긴 했지만 acknowledges the deletion. 바로 알겠는데요 says the clues still make her recognisable."
+    },
+    {
+      "id": "s14",
+      "question": "Does this permission cover a summary on a public website?",
+      "choices": [
+        "No, only listening at the event is covered.",
+        "Yes, as long as the account is short.",
+        "Yes, if the host writes it personally."
+      ],
+      "why": "현장에서 듣는 것까지만 draws a boundary around hearing the story in the room."
+    }
+  ],
+  "28": [
+    {
+      "id": "s04",
+      "question": "Who controls the two-ring signal at the gathering?",
+      "choices": [
+        "The storyteller when they've finished",
+        "The host when the timer expires",
+        "The audience whenever there's a pause"
+      ],
+      "why": "얘기하신 분 identifies the storyteller. 끝에 ties the signal to the end of their story."
+    },
+    {
+      "id": "s09",
+      "question": "A speaker pauses and says this when offered a break. What would help?",
+      "choices": [
+        "Wait quietly for the exact words to come back.",
+        "Announce the next speaker now.",
+        "Supply a likely ending for her."
+      ],
+      "why": "생각날 듯해요 suggests the words are nearly within reach. The speaker is still working on the memory."
+    }
+  ],
+  "29": [
+    {
+      "id": "s04",
+      "question": "You offered an extra week at the house. What response have you received?",
+      "choices": [
+        "A warm refusal for this occasion",
+        "A firm promise to stay for a week",
+        "A request for more time to decide"
+      ],
+      "why": "마음 같아선 introduces a wish. 이번엔 어려워요 gives the practical answer for this time."
+    },
+    {
+      "id": "s14",
+      "question": "Why is the line under the photograph still blank?",
+      "choices": [
+        "She considered adding a name and chose to leave it.",
+        "She accidentally erased the name.",
+        "She's just about to write two names."
+      ],
+      "why": "쓸까 하다가 marks a possibility she set aside. 그냥 뒀어요 confirms she left it as it was."
+    }
+  ],
+  "30": [
+    {
+      "id": "s05",
+      "question": "What would a good host do in response to this request?",
+      "choices": [
+        "Help nervous neighbours find their first words.",
+        "Tell all the stories on everyone's behalf.",
+        "Ask confident speakers to go home early."
+      ],
+      "why": "말문을 열도록 is about getting speech started. The role is to help hesitant speakers begin."
+    },
+    {
+      "id": "s16",
+      "question": "What does the owner ask for in exchange for lending the bell?",
+      "choices": [
+        "One story",
+        "One more week of help",
+        "A new bell for the kitchen"
+      ],
+      "why": "빌려주는 대신 sets up a trade. 이야기 하나 is the one thing she wants in return."
+    }
+  ]
+}

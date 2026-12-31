@@ -1,0 +1,25 @@
+The song everyone knows|Follow a friend into a baseball crowd, pick out a local invitation and join in without knowing every word.|It's Jisoo's first baseball game in Busan. She's surprised to see Yuna stand up before anyone has scored. What's about to happen?|Yuna's favourite player is coming up to bat. The fans are getting ready to cheer for him.|Describe a local event you know well to someone who's never been. Give them one small way to join in even if they don't know the routine.
+# Out of her seat|Yuna has two paper fans and a clear view of the field. Jisoo keeps looking at the scoreboard.|…지도 않았는데 · …차례야|An action hasn't even happened yet, but something else is already under way. Listen for the sound of even inside the negative. Then find out whose turn it is.|Does Jisoo have to stand up too?|Yuna invites her to stand if she feels like cheering. It's her choice.|A question about what other people do is a low pressure way to learn a custom.|f,g
+아직 점수도 안 났는데 왜 일어나?|Why stand up when we haven't even scored?|Ask why she's already on her feet.|점수도 안 났는데|we haven't even scored|Even goes on the thing she's waiting for.
+이제 내가 제일 좋아하는 선수 차례야.|It's my favourite player's turn now.|Tell her who's about to bat.|선수 차례|player's turn|The person comes before the turn.
+다들 그 선수 응원하려고 서는 거야?|Is everyone standing to cheer for him?|Check the purpose of standing.|응원하려고|in order to cheer|The purpose comes before the action.
+응, 아직 나오지도 않았는데 난리야.|Yes, he's not even out yet and it's wild.|Describe the excitement before he appears.|나오지도 않았는데|he hasn't even come out|This time even focuses on the action.
+나도 꼭 일어나야 돼?|Do I have to stand up too?|Check if standing is expected.|꼭 일어나야 돼|do I have to stand|The word of necessity strengthens the question.
+아니, 응원하고 싶으면 같이 서자.|No, if you want to cheer, stand with me.|Invite her to join if she wants.|같이 서자|let's stand together|A friendly suggestion replaces any pressure.
+# Read the room|Someone in the next row has called out a phrase Jisoo hasn't heard before. She asks Yuna quietly.|같이 하입시다 · …자는 거야|This regional ending makes a suggestion to a group sound polite. Listen to Yuna restate it as an invitation. Tone and the people involved matter here.|Is the spectator complaining that Jisoo is too loud?|No, he's encouraging the whole row to cheer together. She can start by clapping.|With a stranger you can answer politely in your usual voice, even when a local ending is new to you.|f,g
+방금 같이 하입시다, 그랬어?|Did he just use that local phrase about doing it together?|Repeat the invitation you think you heard.|같이 하입시다|let's do it together|Listen for how the final syllables make a group invitation.
+응, 다 같이 응원하자는 거야.|Yes, he's saying let's all cheer together.|Explain what he wants the row to do.|응원하자는 거야|he's suggesting we cheer|An invitation can be reported in one phrase.
+혹시 내가 너무 시끄러웠어?|Was I too loud by any chance?|Check whether you drew a complaint.|너무 시끄러웠어|was I too loud|Use a gentle rising tone with a friend.
+아니, 우리 줄 사람들 다 부른 거야.|No, he was calling to everyone in our row.|Clarify who he was addressing.|우리 줄|our row|This is a row of seats in the stands.
+난 응원가를 하나도 모르는데.|I don't know a single cheer song, though.|Say what's holding you back.|하나도 모르는데|I don't know a single one|One with a negative means none.
+일단 박수만 맞춰 봐.|Just try clapping along at first.|Suggest an easy first step.|박수만 맞춰 봐|just try clapping in time|Start with the rhythm alone.
+# A family tradition|On the crowded train home Yuna tells Jisoo who first brought her to the ballpark.|…때부터 · …곤 했지|Start a memory at a stage of life. Use the old habit ending to take someone back to something you did again and again. A final short observation can bring the story back to today.|Who used to fall asleep before the game ended?|Yuna. Her dad used to carry her home on his back.|Ask about the person behind a tradition. A story often follows.|f,g
+너 언제부터 야구 좋아했어?|How long have you liked baseball?|Ask when her interest began.|언제부터|since when|The question invites a story.
+초등학교 때부터 아빠랑 다녔지.|I've been going with my dad since primary school.|Give a starting point in childhood.|초등학교 때부터|since primary school|A stage of life stands in for a year.
+그때도 끝까지 보고 갔어?|Did you stay to the end back then too?|Ask whether she watched the full game.|끝까지|to the end|The endpoint matters this time.
+아니, 끝나기도 전에 잠들곤 했어.|No, I used to fall asleep before it even ended.|Describe a sleepy old habit.|끝나기도 전에|before it even ended|The little even makes it funnier.
+그럼 집엔 어떻게 갔어?|Then how did you get home?|Ask about the journey afterwards.|집엔 어떻게|how did you get home|A tiny question keeps a story going.
+아빠 등에 업혀서 갔지.|Dad carried me home on his back.|Recall riding home on her father's back.|등에 업혀서|carried on someone's back|The action is described from the child's side.
++s02|차례야.|선수 차례야.|It's the turn / It's the player's turn
++s16|잠들곤 했어.|끝나기도 전에 잠들곤 했어.|I used to fall asleep / I used to fall asleep before it even ended
+@09|Tell a friend you were so startled by the cheering your legs went weak.|응원 소리에 다리가 풀릴 정도로 놀랐어.|-|The cheering startled me so much my legs went weak.|Apply the measure of a fright to a surprise in the stands.

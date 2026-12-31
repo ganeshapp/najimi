@@ -1,0 +1,662 @@
+{
+  "01": [
+    {
+      "id": "s09",
+      "question": "Why does Sora think there's another guest?",
+      "choices": [
+        "A bag is on the seat.",
+        "Someone has just called her.",
+        "She sees a person coming down the road."
+      ],
+      "why": "있길래 identifies the clue she noticed. The rest is her interpretation."
+    },
+    {
+      "id": "s15",
+      "question": "When did the view strike Sora?",
+      "choices": [
+        "Once she'd sat down",
+        "While she was drawing the map",
+        "Before she reached the bench"
+      ],
+      "why": "앉고 보니 puts the discovery after taking a seat."
+    }
+  ],
+  "02": [
+    {
+      "id": "s10",
+      "question": "What can the cleaner guarantee about the stain?",
+      "choices": [
+        "The result is still uncertain.",
+        "Every trace will disappear.",
+        "It will definitely stay there."
+      ],
+      "why": "해 봐야 알아요 holds off on an answer until the cleaner has tried."
+    },
+    {
+      "id": "s18",
+      "question": "What arrangement does Sora propose?",
+      "choices": [
+        "She'll collect the jacket next time.",
+        "Jisoo should mail it now.",
+        "A friend will take it to Seoul."
+      ],
+      "why": "제가 puts Sora herself in charge of taking it home."
+    }
+  ],
+  "03": [
+    {
+      "id": "s04",
+      "question": "Why can't the van owner come down just yet?",
+      "choices": [
+        "He's carrying furniture.",
+        "He's looking for the van.",
+        "He's waiting for a wardrobe to arrive."
+      ],
+      "why": "옮기는 중 means the moving is already under way."
+    },
+    {
+      "id": "s17",
+      "question": "When should the other driver pull out?",
+      "choices": [
+        "After the van moves forward",
+        "Before the van moves",
+        "While the van is reversing"
+      ],
+      "why": "뺀 다음에 puts one completed move before the other."
+    }
+  ],
+  "04": [
+    {
+      "id": "s05",
+      "question": "Why is the shopper hesitant?",
+      "choices": [
+        "The peaches may soften too soon.",
+        "The fruit isn't ripe enough.",
+        "She's worried the basket will break."
+      ],
+      "why": "다 먹기 전에 sets the deadline. 무를까 봐요 tells you what might happen first."
+    },
+    {
+      "id": "s15",
+      "question": "A friend asks if you like peaches. What does this playful reply convey?",
+      "choices": [
+        "I love them.",
+        "I'm unable to eat fruit.",
+        "I'd rather get something else."
+      ],
+      "why": "없어서 못 먹어 jokes that the only thing stopping you is running out."
+    }
+  ],
+  "05": [
+    {
+      "id": "s01",
+      "question": "When would this be a useful opening?",
+      "choices": [
+        "You need to interrupt someone politely.",
+        "You're handing out copies before a talk.",
+        "You want to congratulate the speaker afterwards."
+      ],
+      "why": "말씀 중에 recognises that the other person still has the floor."
+    },
+    {
+      "id": "s17",
+      "question": "What is the speaker proposing to do?",
+      "choices": [
+        "Start again with the reason",
+        "Skip the reason altogether",
+        "Ask everyone to start talking at once"
+      ],
+      "why": "그 이유부터 makes the reason the starting point. 짚어 보다 means to go over it."
+    }
+  ],
+  "06": [
+    {
+      "id": "s02",
+      "question": "How would you describe this player's claim?",
+      "choices": [
+        "She has played but lacks confidence.",
+        "She's never picked up a racket.",
+        "She plays at an advanced level."
+      ],
+      "why": "치긴 하는데 grants the first part. 잘하진 못해요 plays down her skill."
+    },
+    {
+      "id": "s08",
+      "question": "Which position is the listener being asked to take?",
+      "choices": [
+        "At the front",
+        "At the back",
+        "Off the court"
+      ],
+      "why": "The speaker takes the back. 앞에 계세요 asks the partner to stay in front."
+    }
+  ],
+  "07": [
+    {
+      "id": "s06",
+      "question": "What is the speaker now convinced of?",
+      "choices": [
+        "It's someone else's order.",
+        "She typed her number correctly.",
+        "The food belongs to her."
+      ],
+      "why": "내 거일 리가 없어 rules out the possibility that the order is hers."
+    },
+    {
+      "id": "s17",
+      "question": "Did the neighbour actually eat the porridge?",
+      "choices": [
+        "No, he came close.",
+        "Yes, the whole bowl.",
+        "Yes, but only a spoonful."
+      ],
+      "why": "먹을 뻔했네요 means he nearly ate it. He can still hand it over."
+    }
+  ],
+  "08": [
+    {
+      "id": "s04",
+      "question": "Has the search finished?",
+      "choices": [
+        "No, it's been going on for twenty minutes.",
+        "Yes, it ended twenty minutes ago.",
+        "It starts in twenty minutes."
+      ],
+      "why": "째 marks elapsed time and 찾고 있어요 keeps the search in progress."
+    },
+    {
+      "id": "s10",
+      "question": "How reliable is this sighting?",
+      "choices": [
+        "She saw a little red very briefly.",
+        "She read a name on the collar.",
+        "She saw the collar in detail for minutes."
+      ],
+      "why": "얼핏 marks a quick glimpse. The red thing isn't even named."
+    }
+  ],
+  "09": [
+    {
+      "id": "s06",
+      "question": "How should the owner take this suggestion?",
+      "choices": [
+        "As a joke about what got the dog to respond",
+        "As an order to stop offering treats",
+        "As a request to name the neighbour's child"
+      ],
+      "why": "간식 is being offered as a name. The exaggerated recommendation is playful."
+    },
+    {
+      "id": "s11",
+      "question": "A friend says you looked calm. What are you admitting?",
+      "choices": [
+        "I only seemed calm.",
+        "I felt perfectly calm.",
+        "I never saw what happened."
+      ],
+      "why": "겉으로만 limits that calm to outward appearances."
+    }
+  ],
+  "10": [
+    {
+      "id": "s03",
+      "question": "Is the speaker blaming the cleaner for the long sleeves?",
+      "choices": [
+        "No, they were long to begin with.",
+        "Yes, the sleeves stretched today.",
+        "Yes, the jacket was mixed up."
+      ],
+      "why": "원래부터 places the problem right at the beginning."
+    },
+    {
+      "id": "s15",
+      "question": "At a fitting, what is the customer offering to do?",
+      "choices": [
+        "Slip her arm out again",
+        "Pay again",
+        "Have the whole jacket shortened"
+      ],
+      "why": "팔 means arm here. 빼 볼까요 offers to take it out so the tailor can check."
+    }
+  ],
+  "11": [
+    {
+      "id": "s03",
+      "question": "What pattern should the neighbour listen for?",
+      "choices": [
+        "An intermittent hum",
+        "One sudden bang",
+        "Constant footsteps"
+      ],
+      "why": "났다 말다 해요 describes a sound that repeatedly starts and stops."
+    },
+    {
+      "id": "s17",
+      "question": "How serious is the problem now?",
+      "choices": [
+        "It no longer wakes her up.",
+        "It stops her sleeping every night.",
+        "She cannot hear even loud sounds."
+      ],
+      "why": "잠이 깰 정도 sets the threshold at waking up. 아니에요 puts the noise below it."
+    }
+  ],
+  "12": [
+    {
+      "id": "s05",
+      "question": "What should the reader type?",
+      "choices": [
+        "The final four digits of her phone number",
+        "Her entire phone number",
+        "The last four digits of her date of birth"
+      ],
+      "why": "뒤 points to the end. 네 자리만 limits the entry to four digits."
+    },
+    {
+      "id": "s14",
+      "question": "Can a loan be extended while someone else has a reservation?",
+      "choices": [
+        "No, the book must have no other reservation.",
+        "Yes, but only for that reader.",
+        "Yes, any existing reservation is ignored."
+      ],
+      "why": "없을 경우에만 makes the absence of another reservation a condition."
+    }
+  ],
+  "13": [
+    {
+      "id": "s03",
+      "question": "What is the technician asking for?",
+      "choices": [
+        "A demonstration by the owner",
+        "A written estimate from the owner",
+        "A second visit next month"
+      ],
+      "why": "직접 해 보이시겠어요 asks the other person to show what they do."
+    },
+    {
+      "id": "s15",
+      "question": "What would the speaker do instead of paying for the repair?",
+      "choices": [
+        "Buy a second hand one",
+        "Order new parts",
+        "Pay the full estimate"
+      ],
+      "why": "내느니 introduces the option she'd avoid. 중고로 하나 사겠다 gives her alternative."
+    }
+  ],
+  "14": [
+    {
+      "id": "s04",
+      "question": "Who is being credited with proposing the change?",
+      "choices": [
+        "Jisoo",
+        "The person who drew the chart",
+        "The whole other team"
+      ],
+      "why": "제안한 건 sets up the contributor's name. 그렸을 뿐 limits the speaker's role to drawing."
+    },
+    {
+      "id": "s14",
+      "question": "A colleague worries she caused offence. How does this response land?",
+      "choices": [
+        "She actually did him a favour.",
+        "He wants her to apologise.",
+        "He was upset but won't say why."
+      ],
+      "why": "오히려 reverses the expectation. 고마웠어요 makes his gratitude explicit."
+    }
+  ],
+  "15": [
+    {
+      "id": "s06",
+      "question": "What is expected of Jisoo here?",
+      "choices": [
+        "She can stand if she wants to cheer.",
+        "She has to stand for every player.",
+        "She's been asked to stay seated."
+      ],
+      "why": "싶으면 attaches a condition to the invitation. She gets to decide."
+    },
+    {
+      "id": "s18",
+      "question": "How did Yuna travel as a sleepy child?",
+      "choices": [
+        "On her dad's back",
+        "In her dad's arms facing him",
+        "On a seat beside her dad"
+      ],
+      "why": "등에 업혀서 places the child on someone's back."
+    }
+  ],
+  "16": [
+    {
+      "id": "s06",
+      "question": "What does the aunt want the listener to help with?",
+      "choices": [
+        "Choosing a photo of her old home",
+        "Buying a new house",
+        "Finding a new guesthouse"
+      ],
+      "why": "살던 집 describes the home she once lived in. 골라 달래요 reports a request to choose."
+    },
+    {
+      "id": "s16",
+      "question": "What is the caller being asked to check?",
+      "choices": [
+        "Permission to put the picture up",
+        "The price of a frame",
+        "Who took the original picture"
+      ],
+      "why": "걸어도 되는지 turns the permission question into something to ask someone else."
+    }
+  ],
+  "17": [
+    {
+      "id": "s02",
+      "question": "What has changed for regular passengers?",
+      "choices": [
+        "Where to board",
+        "The entire route",
+        "Whether the bus still runs"
+      ],
+      "why": "노선은 그대로 keeps the route intact. 정류장만 limits the move to the stop."
+    },
+    {
+      "id": "s16",
+      "question": "Where should the passenger leave the bus?",
+      "choices": [
+        "Immediately before crossing the bridge",
+        "At the first stop after the bridge",
+        "Halfway across the bridge"
+      ],
+      "why": "직전 is the moment just before an event. Here that event is crossing."
+    }
+  ],
+  "18": [
+    {
+      "id": "s06",
+      "question": "What kind of permission is the speaker giving?",
+      "choices": [
+        "Permission limited to the agreed framing",
+        "Permission to shoot anything at the stall",
+        "A refusal to allow any photo"
+      ],
+      "why": "그렇게만 makes the agreement conditional on doing it just that way."
+    },
+    {
+      "id": "s16",
+      "question": "Who would act as guides on this walk?",
+      "choices": [
+        "The residents themselves",
+        "Only visiting photographers",
+        "A professional tour company"
+      ],
+      "why": "주민들이 직접 puts the local people in charge of showing the way."
+    }
+  ],
+  "19": [
+    {
+      "id": "s06",
+      "question": "What happens after the feeling starts?",
+      "choices": [
+        "It fades quickly.",
+        "It lasts all day.",
+        "It never stops."
+      ],
+      "why": "잠깐 means briefly. 그러다가 말아요 brings the sensation to an end."
+    },
+    {
+      "id": "s14",
+      "question": "What is the caller asking the desk to do?",
+      "choices": [
+        "Keep a slot open briefly",
+        "Cancel the booking immediately",
+        "Read out the entire schedule"
+      ],
+      "why": "일정 보는 동안 sets a short window. 잡아 주실래요 asks someone to hold the place during it."
+    }
+  ],
+  "20": [
+    {
+      "id": "s04",
+      "question": "What would the colour option do to the original price?",
+      "choices": [
+        "Double it",
+        "Halve it",
+        "Leave it unchanged"
+      ],
+      "why": "두 배 gives twice the original amount."
+    },
+    {
+      "id": "s16",
+      "question": "How much should the group repay after excluding the photos?",
+      "choices": [
+        "Two thousand won",
+        "Five thousand won",
+        "The entire cost of the photographs"
+      ],
+      "why": "사진값 빼고 removes the private purchase. 이천 원만 leaves only two thousand won."
+    }
+  ],
+  "21": [
+    {
+      "id": "s03",
+      "question": "What held the neighbour back?",
+      "choices": [
+        "The picture of a large lens",
+        "The length of the walk",
+        "The cost of a replacement lens"
+      ],
+      "why": "그림이 있어서 names the image that led to her hesitation."
+    },
+    {
+      "id": "s12",
+      "question": "How long will the two places be kept free?",
+      "choices": [
+        "Until this evening",
+        "Through tomorrow afternoon",
+        "Until the walk starts next week"
+      ],
+      "why": "오늘 저녁까진 gives the limit and 비워 둘게요 promises to save the places."
+    }
+  ],
+  "22": [
+    {
+      "id": "s05",
+      "question": "Which route best meets the caller's priority?",
+      "choices": [
+        "A longer route with no steps",
+        "The shortest staircase",
+        "An equally long route with more stairs"
+      ],
+      "why": "거리는 괜찮아요 accepts the distance. 계단 없는 길 names the important feature."
+    },
+    {
+      "id": "s18",
+      "question": "Who will start in the courtyard?",
+      "choices": [
+        "Everybody together",
+        "Only Sunho",
+        "Only the people arriving late"
+      ],
+      "why": "다 같이 puts everyone at the same start. 마당에서부터 gives the starting place."
+    }
+  ],
+  "23": [
+    {
+      "id": "s06",
+      "question": "What does Jisoo imply about the current arrangement?",
+      "choices": [
+        "Something needs to change.",
+        "It's getting easier every day.",
+        "She's ready for more tasks."
+      ],
+      "why": "이대로는 focuses on the arrangement as it stands. 힘들 것 같아요 signals a limit."
+    },
+    {
+      "id": "s17",
+      "question": "When can a routine message wait until?",
+      "choices": [
+        "The morning",
+        "Midnight",
+        "The following weekend"
+      ],
+      "why": "급한 일 아니면 sets urgent cases aside. 아침에 답하자 gives the plan for the rest."
+    }
+  ],
+  "24": [
+    {
+      "id": "s03",
+      "question": "What does the speaker now know about next week?",
+      "choices": [
+        "It was her mistaken assumption.",
+        "It was the date she chose just now.",
+        "It has been confirmed twice."
+      ],
+      "why": "인 줄 알았어 looks back at what she had believed before the correction."
+    },
+    {
+      "id": "s10",
+      "question": "Is Taewoo definitely doing this task?",
+      "choices": [
+        "No, someone will ask him.",
+        "Yes, he already agreed.",
+        "No, he refused yesterday."
+      ],
+      "why": "부탁해 볼게 promises an attempt to ask him. His reply hasn't come yet."
+    }
+  ],
+  "25": [
+    {
+      "id": "s09",
+      "question": "What's the scale of the change being proposed?",
+      "choices": [
+        "A move to the following day",
+        "A delay of just an hour",
+        "Cancellation with no new date"
+      ],
+      "why": "다음 날로 moves the activity across a date. The speaker is making a suggestion."
+    },
+    {
+      "id": "s15",
+      "question": "When does Nari hope to come?",
+      "choices": [
+        "For a short time before work",
+        "For the whole day after work",
+        "Only after her work finishes"
+      ],
+      "why": "출근 전에 sets it before work. 잠깐이라도 says even a short visit would do."
+    }
+  ],
+  "26": [
+    {
+      "id": "s03",
+      "question": "What response is being invited?",
+      "choices": [
+        "A preferred form of address",
+        "A phone number",
+        "A choice of meeting place"
+      ],
+      "why": "뭐라고 부르면 asks what to call someone when speaking to them."
+    },
+    {
+      "id": "s15",
+      "question": "Who should you look for as a partner?",
+      "choices": [
+        "Someone you first met today",
+        "Your oldest friend in the group",
+        "Only the person who came with you"
+      ],
+      "why": "오늘 처음 만난 defines the new acquaintances the organiser wants to bring together."
+    }
+  ],
+  "27": [
+    {
+      "id": "s04",
+      "question": "What should happen to the detail in the picture?",
+      "choices": [
+        "It should stay as it is.",
+        "It should be erased.",
+        "It should be made bigger."
+      ],
+      "why": "지우지 말고 rules out erasing it. 그대로 asks that nothing change."
+    },
+    {
+      "id": "s11",
+      "question": "What has the speaker managed to see now?",
+      "choices": [
+        "Someone inside",
+        "Only the street outside",
+        "Only his own reflection"
+      ],
+      "why": "안에 계신 분 is the person inside. 이렇게 하니까 credits the change of angle."
+    }
+  ],
+  "28": [
+    {
+      "id": "s05",
+      "question": "Where did the coin end up?",
+      "choices": [
+        "The customer caught it.",
+        "It fell and rolled away.",
+        "The owner put it in a drawer."
+      ],
+      "why": "떨어질 뻔한 marks a near fall. 손님이 잡았어요 identifies the person who caught it."
+    },
+    {
+      "id": "s09",
+      "question": "What mistaken idea is the speaker correcting?",
+      "choices": [
+        "That he's offering payment",
+        "That he forgot the envelope",
+        "That the picture was taken indoors"
+      ],
+      "why": "사용료라니요 echoes the idea of a fee with surprise. The next words explain the real contents."
+    }
+  ],
+  "29": [
+    {
+      "id": "s03",
+      "question": "What was Doyun afraid had happened?",
+      "choices": [
+        "Jisoo was quitting.",
+        "His own leave was cancelled.",
+        "Jisoo had missed a train."
+      ],
+      "why": "그만두시는 줄 알았어요 describes an earlier belief that she was leaving the job."
+    },
+    {
+      "id": "s16",
+      "question": "How firm is the idea of staying in one place?",
+      "choices": [
+        "She's considering it.",
+        "She's already paid for a room.",
+        "She's decided against it."
+      ],
+      "why": "볼까 해 sounds out a possible plan. 아직 leaves the destination undecided."
+    }
+  ],
+  "30": [
+    {
+      "id": "s04",
+      "question": "What is Jisoo checking about the invitation?",
+      "choices": [
+        "Whether she's the one being asked to stay",
+        "Whether she should offer someone else a room",
+        "Whether the guesthouse is closed"
+      ],
+      "why": "저더러 points to Jisoo as the person receiving the invitation."
+    },
+    {
+      "id": "s11",
+      "question": "When does Jisoo plan to come in relation to the group's arrival?",
+      "choices": [
+        "One day before",
+        "On the same day",
+        "One day afterwards"
+      ],
+      "why": "하루 앞서 puts her arrival one day ahead of the group."
+    }
+  ]
+}

@@ -3,15 +3,26 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 typedef RowData = Map<String, dynamic>;
-const tracks = ['zh1', 'ko1', 'ko2'];
+const tracks = ['zh1', 'ko1', 'ko2', 'ko3', 'ko4', 'ko5'];
+int level(String t) => int.parse(t.substring(2));
+String storyName(String t) => switch (t) {
+  'zh1' => 'The usual place',
+  'ko1' => 'First encounters',
+  'ko2' => 'A new home',
+  'ko3' => 'Neighbourhood life',
+  'ko4' => 'The guesthouse',
+  'ko5' => 'Back among friends',
+  _ => throw ArgumentError.value(t),
+};
 String language(String track) => track == 'zh1' ? 'Mandarin' : 'Korean';
 String location(String track) => switch (track) {
   'zh1' => 'Shanghai',
-  'ko1' => 'Seoul',
-  _ => 'Busan',
+  'ko1' || 'ko5' => 'Seoul',
+  'ko2' || 'ko3' => 'Busan',
+  'ko4' => 'Jeonju',
+  _ => throw ArgumentError.value(track),
 };
-String levelName(String track) =>
-    '${language(track)} · Level ${track.endsWith("2") ? 2 : 1}';
+String levelName(String track) => '${language(track)} · Level ${level(track)}';
 String lessonId(String track, int number) =>
     '${track == 'ko1' ? 'v3' : track}-${number.toString().padLeft(2, '0')}';
 List<RowData> maps(dynamic values) => (values as List? ?? []).cast<RowData>();
@@ -34,7 +45,48 @@ class Lesson {
   int get revision => json['revision'];
   late final Map<String, int> files = Map<String, int>.from(json['files']);
   late final List<RowData> chapters = maps(json['chapters']);
-  late final List<RowData> timeline = maps(json['timeline']);
+  late final List<RowData> timeline = _expandCues();
+  List<RowData> _expandCues() {
+    // Only materialise the current lesson's transcript when first opened.
+    final cues = jsonDecode(json['cues'] as String) as List;
+    var chapter = 0;
+    return List<RowData>.generate(cues.length, (i) {
+      final cue = cues[i] as List;
+      final start = cue[0] as int;
+      while (chapter + 1 < chapters.length &&
+          chapters[chapter + 1]['startMs'] <= start) {
+        chapter++;
+      }
+      final ch = chapters[chapter];
+      final role = cue[2] as String;
+      final isReply = role == 'repeat' || role == 'respond';
+      final ref = byId[cue[3]];
+      final text = cue[4] == '' ? ref!['ko'] : cue[4];
+      return {
+        'startMs': start,
+        'speechEndMs': cue[1],
+        'endMs': i + 1 < cues.length ? cues[i + 1][0] : durationMs,
+        'label': ch['title'],
+        'chapterId': ch['id'],
+        'lessonKey': id,
+        'role': role,
+        'refId': cue[3],
+        'text': text,
+        'repeat': isReply,
+        'recall': isReply || role == 'prompt',
+        'language':
+            ref == null
+                ? 'en'
+                : chinese
+                ? 'zh'
+                : 'ko',
+        'korean': ref == null ? '' : text,
+        'english': ref?['en'] ?? '',
+        if (track != 'ko1') 'py': ref?['py'] ?? '',
+      };
+    }, growable: false);
+  }
+
   late final List<RowData> references = maps(json['references']);
   late final List<RowData> grammar = maps(json['grammar']);
   late final List<RowData> practice = maps(json['practice']);

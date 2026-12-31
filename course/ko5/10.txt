@@ -1,0 +1,25 @@
+Ninety unread messages|Recognise playful exaggeration online, ask for a plain-language explanation and repair a joke.|Yuna is laughing at the number of messages Jisoo missed. How many of them actually need an answer?|Just the last one. The rest are mostly pictures of somebody's dog.|Recall a playful expression someone used online. Explain what it meant to a friend and name a situation where you'd leave it out.
+# Ninety notifications|A phone lights up during dinner. Yuna has been following the neighbourhood chat all afternoon.|실화야? · …느라 · …만 보면 돼|A question about a true story can mean are you serious. Among friends it often signals comic disbelief. Listen for what occupied Jisoo while her phone was muted.|What made Jisoo lose track of the chat?|She was editing a recording with the sound turned off on her phone.|Use the exaggerated question about a surprising number, never someone's bad news.|g,f
+안 읽은 게 아흔 개야. 실화야?|Ninety unread messages. Is this for real?|React to ninety unread messages in disbelief.|실화야|is this for real|A true story becomes a playful challenge.
+녹음 편집하느라 무음으로 해 뒀어.|I put it on silent while editing audio.|Explain the phone was silent during editing.|편집하느라|busy editing|The task explains what you missed.
+강아지 사진만 여든 장이야.|Eighty are just dog pictures.|Point out how many are dog photos.|여든 장|eighty pictures|Count photographs like sheets of paper.
+내가 답할 건 몇 개야?|How many do I need to answer?|Ask how many replies you owe.|답할 건|the ones to answer|Put your own task in front of the count.
+맨 마지막 것만 보면 돼.|Just look at the very last one.|Direct her to the last message only.|맨 마지막|the very last|An extra word sharpens the position.
+다행이다. 또 투표네.|What a relief. Another poll.|Sound relieved to find a poll.|또 투표네|another poll, I see|Let relief turn into recognition.
+# A new expression|Someone has called Yuna's early morning routine a godly life. Jisoo asks what a stranger would hear in that phrase.|갓생 · …란 뜻이야? · …사이면 몰라도|Some playful compounds make little sense word for word. Ask what you would call the same thing in plain speech. Then check the audience.|Would Yuna use this with her manager?|Only if they already joked together. Otherwise she'd choose ordinary praise.|Repeat the unfamiliar word with rising pitch before asking about it.|f,g
+갓생이 무슨 뜻이야?|What does that word for a godly life mean?|Ask about the slang for a godly life.|갓생|an impressively productive life|This mixes a borrowed sound with a word for life.
+하루를 참 알차게 산다는 거지.|It means making really good use of your day.|Explain it in ordinary language.|알차게|in a worthwhile way|Picture a day packed with good things.
+그럼 칭찬이란 뜻이야?|So it's a compliment?|Check whether that counts as praise.|칭찬이란|meaning a compliment|Turn a noun into the interpretation you're testing.
+응, 부럽다는 말도 섞여 있어.|Yes, there's a little envy in it too.|Say there's a hint of envy too.|부럽다는|that I envy you|You can admire the routine and envy it.
+팀장님한테도 써도 돼?|Can I use it with my team leader too?|Check whether it suits a manager.|팀장님한테도|even to the team leader|The extra syllable tests a new audience.
+평소에 농담하는 사이면 몰라도.|Maybe if you normally joke together.|Make that depend on an existing joking relationship.|사이면 몰라도|maybe if you're that close|The unfinished ending implies caution otherwise.
+# A joke lands badly|Minsu read Jisoo's playful question about the poll as criticism. She calls before another message makes things worse.|…라는 줄 · 그렇게 들렸어요? · …서 그랬어요|Say how the words landed. Explain the intended joke briefly, then own the effect. A smile that's obvious in person is invisible on a screen.|Is Jisoo objecting to the poll?|No. She was surprised by the number of messages.|Give your apology its own sentence before the explanation.|m,f
+투표 그만하라는 줄 알았어요.|I thought you wanted us to stop voting.|Explain how you interpreted her message.|그만하라는 줄|I thought you were telling us to stop|The implied command is what he heard.
+아, 그렇게 들렸어요? 미안해요.|Oh, did it come across that way? I'm sorry.|Apologise for how it came across.|그렇게 들렸어요|it sounded that way|Ask about the listener's experience.
+제가 너무 진지하게 받았나요?|Did I take it too seriously?|Wonder if you took it too seriously.|진지하게|seriously|Shift the focus to your own reaction.
+메시지 수에 놀라서 그랬어요.|I was just startled by the number of messages.|Explain what surprised you.|놀라서|because I was surprised|Name the actual trigger.
+그럼 토요일에 한 표 맞죠?|So that's one vote for Saturday, right?|Check her vote for Saturday.|한 표|one vote|A little humour reopens the conversation.
+네, 이번엔 진심이에요.|Yes, this time I mean it.|Confirm your vote sincerely with a smile.|이번엔|this time|The contrast turns the joke back on yourself.
++s02|해 뒀어.|무음으로 해 뒀어.|I set it up / I set it to silent
++s15|받았나요?|진지하게 받았나요?|Did I take it / Did I take it seriously
+@03|Clarify that your short message was a joke about the deadline.|마감 얘기는 농담으로 한 거예요.|-|I was joking about the deadline.|Give the topic first and your intention last.

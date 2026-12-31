@@ -1,0 +1,25 @@
+Whose idea was it?|Give a teammate credit, soften a disagreement before sending a report and check privately how it landed.|Doyun gets praised for a new way of explaining the monthly figures. What does he say Jisoo contributed?|The original idea was Jisoo's. Doyun turned it into a chart.|Think of something you made with another person. Explain who came up with it, who did what and what you'd change together next time.
+# In front of the team|The branch manager has stayed on after a meeting with Doyun. She wants to know who thought of changing the report.|…은 건 · …을 뿐이에요|Let the first part of the sentence ask a silent question about who did something. A name supplies the answer. Listen for a second ending that plays down the speaker's own role.|What has the manager asked Doyun to do next?|Share the chart with the other team. He'll put both names on it.|Credit can be a practical detail on a document as well as something you say aloud.|g,h
+이번엔 수치가 한눈에 들어오네요.|This time I can take in the figures at a glance.|Compliment a clear report.|한눈에 들어오네요|it's clear at a glance|The figures are easy to take in together.
+그래프로 바꾼 보람이 있네요.|Then changing it to a chart was worth it.|Acknowledge the effort paid off.|바꾼 보람|reward for changing it|The result makes the work worthwhile.
+도윤 씨가 생각해 낸 거예요?|Did you come up with that, Doyun?|Ask who thought of it.|생각해 낸|came up with|The idea came out of thinking.
+제안한 건 지수 씨고 전 그렸을 뿐이에요.|Jisoo suggested it. I only drew it.|Credit Jisoo and limit your own role.|그렸을 뿐이에요|I only drew it|Only can express modesty.
+다른 팀에도 공유해 주세요.|Please share it with the other team too.|Ask him to pass the chart on.|다른 팀에도|with another team too|The audience grows by one team.
+네, 둘 다 이름을 넣어서 보낼게요.|Sure, I'll put both our names on it and send it.|Promise to credit both people on the file.|이름을 넣어서|putting in the names|The first action prepares for the second.
+# Before it goes out|Jisoo spots a visual problem at the last minute. Doyun has ten minutes before his next call.|…기는 한데 · …면 어떨까요?|Start with something you genuinely like about the work. A specific question about changing one thing gives the other person a way forward.|Which two colours are hard to tell apart?|The blue and green. Doyun suggests adding a dotted line to distinguish them.|A small change in the way you ask can make criticism easier to hear.|f,h
+전체적으로 보기는 좋은데요.|Overall it looks good, though…|Start with a positive observation.|전체적으로|overall|The opening points to the work as a whole.
+혹시 걸리는 부분이 있어요?|Is there a part that bothers you?|Invite a specific concern.|걸리는 부분|part that bothers you|Something seems to catch in the mind.
+파란색이랑 초록색이 구분이 잘 안 돼요.|The blue and green are hard to tell apart.|Identify two similar colour lines.|구분이 잘 안 돼요|it's hard to tell them apart|The two items come before the difficulty.
+색을 하나 바꿀까요?|Shall I change one colour?|Offer to change a colour.|색을 하나|one of the colours|A single change might do it.
+선 모양을 바꾸면 어떨까요?|How about changing the style of line?|Propose a different way to distinguish them.|선 모양|shape of the line|Offer a visible alternative.
+좋아요. 하나는 점선으로 할게요.|Good idea. I'll make one a dotted line.|Choose a dotted line for one series.|점선으로|as a dotted line|The ending marks the choice.
+# By the lift|Jisoo caught her colleague looking at the clock. She wonders if she picked the wrong moment to speak up.|…했을까 봐 · 오히려|A worry about the other person's feelings can explain why you came back to ask. Listen for a word meaning quite the opposite. It can turn concern into reassurance.|Why had Doyun glanced at the clock?|His next meeting was about to start. He was glad she flagged the problem.|A private follow up can be brief. Give your colleague room for an honest answer.|f,h
+아까 제 말에 혹시 기분 상하셨어요?|Did what I said earlier upset you by any chance?|Check privately how your comment came across.|기분 상하셨어요|were your feelings hurt|Keep the question gentle.
+아뇨, 오히려 고마웠어요.|No, quite the opposite. I was grateful.|Reassure your colleague you appreciated it.|오히려|quite the opposite|This turns the expectation around.
+계속 시계를 보시길래요.|It's just that you kept looking at the clock.|Explain what made you wonder.|시계를 보시길래요|because I saw you checking the clock|An observed action explains the concern.
+다음 회의가 곧 시작이라 그랬어요.|My next meeting was about to start, that's why.|Explain what the time check meant.|곧 시작이라|because it was starting soon|The meeting gives an innocent explanation.
+제가 괜히 방해했을까 봐 걱정했어요.|I worried I'd got in your way.|Name the worry you had.|방해했을까 봐|worried I might have interfered|The action you're worried about happened earlier.
+다음에도 바로 말씀해 주세요.|Please speak up right away next time too.|Encourage her to raise issues again.|바로 말씀해 주세요|please tell me right away|The request shows she really was welcome to speak.
++s04|뿐이에요.|그렸을 뿐이에요.|That's all / I only drew it
++s17|걱정했어요.|방해했을까 봐 걱정했어요.|I worried / I worried I might have interfered
+@05|Tell Doyun the screen froze while you were explaining the chart.|그래프를 설명하는 중에 화면이 멈췄어요.|-|The screen froze while I was explaining the chart.|The chart he covered for you is now the setting for your interrupted action.

@@ -87,14 +87,14 @@ void _checkCaptions(Lesson lesson) {
   }
 }
 
-int _ordinal(Lesson lesson) => lesson.number + (lesson.track == 'ko2' ? 30 : 0);
+int _ordinal(Lesson lesson) => lesson.number + (level(lesson.track) - 1) * 30;
 
 void main() {
   final lessons = decodeLessons(File('assets/course.json').readAsStringSync());
   final byId = {for (final lesson in lessons) lesson.id: lesson};
 
   test('each city has a consecutive series of half-hour lessons', () {
-    expect(lessons, hasLength(90));
+    expect(lessons, hasLength(180));
     expect(byId, hasLength(lessons.length));
     for (final track in tracks) {
       const count = 30;
@@ -321,6 +321,43 @@ void main() {
         ].where((lag) => lag < _ordinal(lesson));
         expect(intervals, containsAll(expected), reason: id);
         seen.add(id);
+      }
+    },
+  );
+
+  test(
+    'advanced units preserve the voices, chapter structure and reusable phrases',
+    () {
+      for (final l in lessons.where((l) => level(l.track) >= 3)) {
+        final where = l.id;
+        expect(
+          l.url,
+          'https://github.com/ganeshapp/najimi-assets/releases/download/korean-3-5-v1/$where-r1.zip',
+        );
+        expect(l.grammar, hasLength(3));
+        expect(
+          l.references.where((r) => (r['id'] as String).contains('-part-')),
+          hasLength(4),
+        );
+        for (final scene in l.grammar) {
+          final lines =
+              (scene['examples'] as List).map((id) => l.byId[id]!).toList();
+          expect(lines, hasLength(6));
+          final speakers = lines.map((r) => r['speaker']).toSet();
+          expect(speakers, hasLength(2), reason: where);
+          for (final (i, line) in lines.indexed) {
+            expect(line['speaker'], lines[i % 2]['speaker']);
+            final word = l.byId[(line['parts'] as List).first]!;
+            expect(
+              line['ko'],
+              contains(word['ko']),
+              reason: '$where ${line["id"]}',
+            );
+          }
+        }
+        if (l.number == 1) {
+          expect(l.previous, contains(lessonId('ko${level(l.track) - 1}', 30)));
+        }
       }
     },
   );

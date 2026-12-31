@@ -238,6 +238,10 @@ class _LessonState extends State<LessonPage> {
                   ],
                 ),
               ),
+              if (l.number == 30 && !l.chinese && level(l.track) < 5) ...[
+                space,
+                nextCourse(c, lib, 'ko${level(l.track) + 1}'),
+              ],
               if (l.previous.isNotEmpty) ...[
                 space,
                 Text('You’ll hear these again', style: style(18, 800)),
@@ -564,4 +568,42 @@ class _LessonState extends State<LessonPage> {
       ),
     );
   }
+}
+
+Widget nextCourse(BuildContext context, Library lib, String t) {
+  final upcoming = lib.courses[t]!.first;
+  return panel(
+    tap: () {
+      lib.choose(t);
+      openLesson(context, upcoming);
+    },
+    color: mint,
+    border: false,
+    child: Row(
+      children: [
+        SizedBox(
+          width: 64,
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(12),
+            child: City(t, ratio: 1),
+          ),
+        ),
+        spacer,
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              label('Next  ·  ${levelName(t)}', teal),
+              Text(storyName(t), style: style(17, 800)),
+              Text(
+                '${location(t)}  ·  ${upcoming.title}',
+                style: style(13, 600, dim),
+              ),
+            ],
+          ),
+        ),
+        const Icon(Icons.arrow_forward_rounded, color: teal),
+      ],
+    ),
+  );
 }

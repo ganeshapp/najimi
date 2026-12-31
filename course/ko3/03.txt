@@ -1,0 +1,25 @@
+A number under the windscreen|Make a polite call to a stranger, explain a blocked parking space and talk through an unexpected delay.|A van is blocking the way out of Jisoo's apartment car park. Its owner answers on the third ring. Why can't he move it immediately?|He's carrying a wardrobe upstairs. He needs a few more minutes to finish the delivery.|You're delayed by someone else's errand. Tell a friend what happened and suggest a meeting point that still works.
+# The number on the dashboard|Jisoo calls the number on a card inside the parked van. She wants to check she has the right person first.|…시죠? · …는 중이라서요|Check one detail with a rising voice. A stranger may explain a delay by saying what they're right in the middle of doing.|How long does the driver ask her to wait?|Five minutes. He says he'll be down as soon as he's done.|A polite description of the problem can go before the request.|f,h
+혹시 흰색 승합차 차주분이시죠?|Are you the owner of the white van by any chance?|Check you've reached the white van's owner.|차주분|vehicle owner|A respectful way to address a driver you don't know.
+네, 차 빼 드릴까요?|Yes, shall I move it for you?|Offer to move the van.|차 빼 드릴까요|shall I move the car for you|The verb suggests taking the vehicle out of the way.
+네, 제 차가 못 나가서요.|Please, my car can't get out.|Explain why you're calling.|못 나가서요|because I can't get out|This short reason is enough.
+지금 위층에 장롱 옮기는 중이라서요.|I'm in the middle of moving a wardrobe upstairs.|Explain what's keeping you.|옮기는 중|in the middle of moving|The task is in progress right now.
+얼마나 기다리면 될까요?|How long should I wait?|Ask for a rough wait time.|얼마나 기다리면|if I wait how long|The condition softens a direct question.
+오 분만요. 끝나는 대로 내려갈게요.|Just five minutes. I'll come down as soon as I'm done.|Promise to come down right after finishing.|끝나는 대로|as soon as I finish|The jacket pickup used this same promise.
+# An impatient passenger|Yuna is waiting for a lift to the pool. She's noticed a gap beside the van.|…기엔 · …겠는데|To judge if there's enough room, name what you're trying to do. The ending that follows it means for doing that. A guess can leave room for another opinion.|What makes Jisoo unwilling to use the gap?|It's too narrow for her car. She'd rather wait than risk a scrape.|Say what could go wrong before you suggest a safer alternative.|g,f
+저 옆으로 빠져나갈 수 있겠는데?|Looks like you could squeeze past there?|Suggest a possible way out.|빠져나갈 수 있겠는데|looks like you could get through|The ending leaves Jisoo room to disagree.
+내 차가 지나가기엔 너무 좁아.|It's too narrow for my car to get through.|Explain why the gap won't work.|지나가기엔|for getting through|The length of the gap is judged against a task.
+내가 밖에서 봐 줄까?|Shall I get out and guide you?|Offer to watch from outside.|봐 줄까|shall I keep an eye out for you|A simple look can be a practical favour.
+괜히 긁히면 어쩌려고.|What if it gets scratched for no good reason?|Point out the risk of a scrape.|괜히|for no good reason|A close friend can hear the objection in the question.
+그럼 그냥 기다리자.|Then let's just wait.|Settle on waiting.|기다리자|let's wait|A short agreement ends the debate.
+응, 조금 늦어도 되잖아.|Yes, it's okay to be a little late.|Remind her there's no rush.|조금 늦어도|even if we're a bit late|This concedes a small delay.
+# A wave from the stairs|The driver arrives carrying a blanket. He misjudged how long the job would take.|…느라 · …다음에|An action that took up your time can explain an unfortunate result. Listen for the driver's reason, then the order in which the two cars will move.|Which vehicle needs to move first?|The van. The driver will pull it forward and Jisoo asks him to signal.|At close quarters a clear sequence is more useful than a vague promise to hurry.|h,f
+기다리게 해서 죄송합니다.|Sorry to have kept you waiting.|Apologise to the waiting driver.|기다리게 해서|for making you wait|Name the effect on the other person.
+짐이 많으셨나 봐요.|Looks like you had a lot to move.|Acknowledge the size of the job.|많으셨나 봐요|it seems you had a lot|An observation shows understanding.
+계단으로 나르느라 좀 늦었어요.|Carrying it up the stairs took longer than expected.|Explain why the delivery ran late.|나르느라|busy carrying it|The carrying took up the time.
+제가 먼저 후진할까요?|Should I back up first?|Offer to reverse first.|후진할까요|shall I reverse|A useful driving term in a short question.
+아뇨, 제가 앞으로 뺀 다음에 나오세요.|No, pull out after I move forward.|Give the correct order for the two cars.|뺀 다음에|after I move it|Finish the first move before starting the second.
+그럼 손으로 신호 좀 주세요.|Please give me a hand signal then.|Request a signal you can see.|손으로 신호|a hand signal|The means of signalling comes first.
++s04|중이라서요.|옮기는 중이라서요.|I'm in the middle of it / I'm in the middle of moving it
++s08|너무 좁아.|지나가기엔 너무 좁아.|It's too narrow / It's too narrow to get through
+@02|Tell Yuna you'll call as soon as you get out of the car park.|주차장에서 나가는 대로 전화할게.|-|I'll call as soon as I get out of the car park.|Take the cleaner's pickup promise into a casual call to a close friend.

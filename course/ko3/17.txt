@@ -1,0 +1,25 @@
+The stop that moved|Read a temporary change aloud, ask a passerby which way to go and give a driver a useful landmark.|The usual bus stop has a bright orange notice. Has the bus route disappeared, or has something else changed?|The route still runs. Roadwork moved the stop to the other side of the junction for a week.|Help someone who usually knows their way around. Explain a temporary change, say how long it lasts and point out the new place to wait.
+# A sign on a pole|Sora recognises the stop near Jisoo's flat. A local shopkeeper comes outside with a broom and sees her studying the notice.|…는 동안만 · 그대로|A time expression with only can make a change temporary. A separate word tells you which part stays the same. Listen for the distinction between a route and a stop.|Which landmark do they settle on for the new stop?|A pharmacy beyond the junction. The temporary stop is right in front of it.|If a sign is confusing, ask one concrete question about what changed.|g,h
+여기 버스 노선이 없어졌어요?|Has the bus route here been discontinued?|Check whether the route has gone.|버스 노선|bus route|This means the whole route rather than one stop.
+노선은 그대로고 정류장만 옮겼어요.|The route's the same. Only the stop has moved.|Separate the unchanged route from the new stop.|정류장만|just the stop|The contrast puts the change in one place.
+공사하는 동안만 그런 거예요?|Is that just while the roadwork is going on?|Check whether the move is temporary.|공사하는 동안만|only during construction|Only goes on the duration.
+네, 일주일만 저쪽에서 타세요.|Yes, for one week board over there.|Give the duration and point out the direction.|일주일만|just for a week|The limitation is reassuring.
+사거리 지나서 약국 있는 쪽이요?|Past the junction on the side with the pharmacy?|Check a landmark beyond the intersection.|사거리 지나서|past the crossroads|First go beyond the junction.
+맞아요. 약국 바로 앞에 세워요.|That's right. It stops just outside the pharmacy.|Confirm exactly where the bus stops.|약국 바로 앞에|right in front of the pharmacy|A precise point narrows the search.
+# The other direction|At the pharmacy Sora meets an older passenger looking at the same bus number. She wants to get to the market.|…방면 · …려면|One bus number can serve two directions. A destination next to the word for direction tells you which one you've found. Ask what to do if you want the other one.|Can Sora ride from this side to reach the market?|No, this side goes to the station. She needs the opposite side by the bank.|Give your destination when you check a bus. A number alone may get a misleading yes.|g,f
+이쪽에서 타면 시장 가죠?|If I get on here it goes to the market, right?|Check whether this side goes to the market.|이쪽에서 타면|if I board on this side|The point of boarding is in question.
+여기는 역 방면인데요.|This side goes towards the station.|Explain the direction of travel.|역 방면|towards the station|A useful expression on notices.
+같은 번호라서 헷갈렸어요.|The number's the same, so I got confused.|Explain how you mixed them up.|헷갈렸어요|I got mixed up|A simple admission invites a correction.
+시장 가시려면 길 건너셔야 해요.|To get to the market you'll need to cross the road.|Explain how to reach the other direction.|가시려면|if you want to go|The respectful sound refers to the traveller.
+건너편 은행 앞에 서는 거 맞죠?|It stops in front of the bank opposite, right?|Check the landmark on the far side.|건너편 은행|bank across the road|A location describes which bank.
+네, 저기 줄 선 사람들 보이죠?|Yes, see the people queuing over there?|Point to the queue as confirmation.|줄 선 사람들|people standing in line|The people provide a moving landmark.
+# One request on the way|Sora is finally on the right bus. She asks the driver about the entrance with the long awning.|…쯤에서 · …기 직전|A soft ending after a place means roughly around there. To make it precise, put a landmark just before the moment someone should act.|Should Sora get off at the main gate?|The side gate is closer. It's the stop just before the bridge.|A landmark you can see through a window gives you a second way to recognise your stop.|g,h
+기사님, 시장 천막 쪽은 어디서 내려요?|Driver, where do I get off for the market awnings?|Ask about a specific part of the market.|기사님|driver|This is a respectful way to get the driver's attention.
+정문보다 옆문이 더 가까워요.|The side gate is closer than the main gate.|Compare the two entrances.|옆문|side gate|The comparison gives a better choice.
+다리 근처쯤에서 내리면 돼요?|Should I get off somewhere near the bridge?|Check the rough area.|근처쯤에서|somewhere in the vicinity|The estimate leaves room for correction.
+다리 건너기 직전에 내리세요.|Get off just before we cross the bridge.|Give a precise point before crossing.|건너기 직전|just before crossing|The action sets the last possible moment.
+지금부터 몇 정거장 남았어요?|How many stops are left from here?|Ask for the remaining number of stops.|몇 정거장|how many stops|Use stops to measure the distance.
+두 정거장 더 가시면 돼요.|Go two more stops.|Tell the passenger how much farther.|두 정거장 더|two more stops|The extra distance ends at the side gate.
++s10|해요.|길 건너셔야 해요.|You need to / You need to cross the road
++s14|가까워요.|더 가까워요.|It's close / It's closer
+@-26|Ask if you need to change buses to get to the market.|시장에 가려면 버스를 갈아타야 하나요?|-|Do I need to change buses to get to the market?|The transfer from the train journey works on a city bus as well.

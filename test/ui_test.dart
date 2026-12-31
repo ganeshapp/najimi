@@ -92,4 +92,73 @@ void main() {
     await tap(tester, 'Downloads');
     expect(find.text('No downloads'), findsOneWidget);
   });
+
+  testWidgets('all five Korean levels are reachable on a narrow screen', (
+    tester,
+  ) async {
+    final lib = await launch(tester, width: 340);
+    for (final t in tracks.where((t) => t.startsWith('ko'))) {
+      await tester.tap(find.byType(CourseButton).hitTestable().first);
+      await tester.pumpAndSettle();
+      final choice = find.text(storyName(t)).last;
+      await tester.ensureVisible(choice);
+      await tester.pumpAndSettle();
+      await tester.tap(choice);
+      await tester.pumpAndSettle();
+      expect(lib.track, t);
+      expect(lib.next.id, lessonId(t, 1));
+      expect(find.text(lib.course.first.title), findsOneWidget);
+    }
+  });
+  testWidgets(
+    'a learner in Seoul can look up a Busan phrase from another level',
+    (tester) async {
+      final lib = await launch(tester);
+      lib.choose('ko5');
+      await tester.pumpAndSettle();
+      await tap(tester, 'Explore');
+      final filter = find.text('All levels');
+      await tester.ensureVisible(filter);
+      await tester.pumpAndSettle();
+      await tester.tap(filter);
+      await tester.pumpAndSettle();
+      final line = lib.byId['ko2-01']!.byId['s01']!['ko'] as String;
+      await tester.enterText(find.byType(TextField), line);
+      await tester.pumpAndSettle();
+      expect(find.text(line), findsWidgets);
+      expect(lib.track, 'ko5');
+      expect(find.textContaining('L2  ·  01'), findsOneWidget);
+    },
+  );
+  testWidgets(
+    'crossing into the next course keeps the previous course intact',
+    (tester) async {
+      final lib = await launch(tester);
+      lib.choose('ko3');
+      await tester.pumpAndSettle();
+      final old = lib.course.last;
+      lib.mark(refKey(old, old.references.first));
+      openLesson(tester.element(find.byType(Home)), old);
+      await tester.pumpAndSettle();
+      final next = find.text(storyName('ko4'));
+      await tester.scrollUntilVisible(
+        next,
+        240,
+        scrollable:
+            find
+                .descendant(
+                  of: find.byType(LessonPage),
+                  matching: find.byType(Scrollable),
+                )
+                .first,
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(next);
+      await tester.pumpAndSettle();
+      expect(lib.track, 'ko4');
+      expect(lib.saved, contains(refKey(old, old.references.first)));
+      expect(lib.prefs.getString('track'), 'ko4');
+      expect(find.text(lib.course.first.title), findsOneWidget);
+    },
+  );
 }

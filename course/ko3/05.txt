@@ -1,0 +1,25 @@
+You're still on page one|Flag a technical problem without interrupting for long, cover for a colleague and recap what people missed.|Jisoo is giving an online presentation. Her colleague interrupts just as she gets to the results. What's different on their screens?|Jisoo is on page three. Everyone else is still looking at the title page.|Practise stepping into a meeting when something goes wrong. Point out the problem, offer an alternative and check that everyone can follow.
+# Frozen in time|A colleague named Doyun is calling in from the branch office. He doesn't want Jisoo to get too far ahead.|…는데요 · 여전히|Describe the difference from your point of view. Leave the sentence open to let the other person react. Listen for a word that says something still hasn't changed.|Can Doyun hear the presentation?|Yes, the sound is clear. It's the picture that hasn't moved.|Say what's working too. It can narrow the problem down quickly.|h,f
+지수 씨, 말씀 중에 잠시만요.|Jisoo, sorry to interrupt for a moment.|Break in politely while a colleague is speaking.|말씀 중에|while you're speaking|A respectful word for someone else's speech.
+혹시 소리가 끊겨요?|Is the sound breaking up?|Check if the audio is cutting out.|소리가 끊겨요|the sound cuts out|Use this for interruptions in sound.
+소리는 잘 들리는데 화면이 그대로예요.|The sound's fine but the screen hasn't changed.|Distinguish the sound from the picture.|화면이 그대로예요|the screen is unchanged|A word meaning as it was describes the problem.
+저는 지금 세 번째 장인데요.|I'm on the third page now.|Say what your own screen shows.|세 번째 장|third page|An order word comes before the page.
+저희는 여전히 첫 장이 보여요.|We can still see the first page.|Report the page your team sees.|여전히|still, just as before|The word emphasises how little has changed.
+제목만 보이시는 거죠?|You're only seeing the title, right?|Check exactly how much they can see.|제목만|just the title|Only narrows the problem to one thing.
+# Buy some time|Jisoo has to reconnect. Doyun has a copy of the presentation on his own computer.|…는 사이에 · …대신|Something useful can happen in the gap while another person is busy. Keep track of who will speak and who will get the slides ready.|What does Doyun agree to cover?|Just the explanation of the graph. Jisoo will take the questions when she's back.|Put a clear limit on the favour so your colleague knows when to hand back.|f,h
+제가 다시 접속하는 사이에 부탁 좀 드릴게요.|Could you do me a favour while I reconnect?|Ask for help while you sign back in.|접속하는 사이에|while I connect|The time taken by one task opens a space.
+제가 대신 발표할까요?|Shall I present in your place?|Offer to take over speaking.|대신 발표할까요|shall I present instead|It's an offer, so she can adjust the scope.
+그래프만 설명해 주시면 돼요.|Just explain the graph, please.|Limit his task to one graph.|그래프만|just the graph|This small sound sets a boundary.
+질문이 나오면 어떻게 할까요?|What should I do if there are questions?|Check how to handle questions.|질문이 나오면|if a question comes up|A question can come out during discussion.
+돌아오면 제가 답할게요.|I'll answer them when I'm back.|Promise to handle the answers yourself.|제가 답할게요|I'll answer|Stress who will take responsibility.
+알겠습니다. 천천히 하세요.|Understood. Take your time.|Accept and relieve the time pressure.|천천히 하세요|take your time|A gentle close lets her concentrate.
+# Back in the room|Jisoo can see everyone again. Doyun helps her find the right place to restart.|어디까지 · …부터 다시|A small ending about the limit of a journey works for a discussion too. Use the answer to choose the point you'll start from again.|Will Jisoo go through everything again?|No. The graph is covered. She'll start with why the figures fell.|Ask where people got to before you retrace your steps.|f,h
+어디까지 얘기하셨어요?|How far did you get?|Ask where the discussion reached.|어디까지|up to where|This can measure progress through a talk.
+지난달 수치까지 설명했어요.|I've explained up through last month's figures.|Give the last detail you covered.|지난달 수치|last month's figures|A time description picks out one set of numbers.
+그래프는 건너뛰어도 되겠네요.|Then I suppose I can skip the graph.|Work out which part you can leave out.|건너뛰어도 되겠네요|looks like I can skip it|You draw a conclusion from his update.
+네, 왜 줄었는지 물어보셨어요.|Yes. They asked why the figures fell.|Pass on the question people asked.|왜 줄었는지|why it decreased|The question sits inside a report.
+그 이유부터 다시 짚어 볼게요.|I'll pick up again with the reason for that.|Resume at the reason for the drop.|짚어 볼게요|I'll go over it|This can suggest picking out a key point.
+이젠 화면도 잘 넘어가네요.|Now the slides are changing properly too.|Confirm the picture is working again.|잘 넘어가네요|it's moving on properly|The change from page to page is visible.
++s03|그대로예요.|화면이 그대로예요.|It's unchanged / The screen is unchanged
++s15|되겠네요.|건너뛰어도 되겠네요.|That should work / I suppose I can skip it
+@-20|Ask a colleague to post the new file in the group chat while you reconnect.|다시 접속하는 동안 단체방에 새 파일 좀 올려 주세요.|-|Please post the new file in the group chat while I reconnect.|Give a time window to the request you made about the poster.

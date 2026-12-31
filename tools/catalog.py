@@ -84,7 +84,8 @@ def info(track, n, events):
     reviews = [r for r in study(track, n) if "reviewLesson" in r]
     k = bridge["src"]
     if k:
-        bridge["reviewLesson"] = f"v3-{-k:02}" if k < 0 else f"{track}-{k:02}"
+        prev = "v3" if track == "ko2" else f"ko{int(track[-1])-1}"
+        bridge["reviewLesson"] = f"{prev}-{-k:02}" if k < 0 else f"{track}-{k:02}"
     subpy = iter(
         json.loads((ROOT / "course/parts.json").read_text())[f"{n:02}"] if track == "zh1" else []
     )

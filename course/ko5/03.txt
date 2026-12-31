@@ -1,0 +1,25 @@
+Tomorrow, meaning when?|Clarify an ambiguous work deadline and push back without sounding defensive.|Working remotely from Seoul, Jisoo receives a message about tomorrow morning. Is a finished report due then?|Only the figures. The explanation can wait until the afternoon.|Imagine two deadlines collide. Ask which piece matters first, give a realistic time and confirm the arrangement.
+# Before the meeting|Jisoo nearly stayed up all night over a message. A call to her team leader clears things up.|…라는 말씀이세요? · …만 있으면 돼요|Echo a request as a polite question. Listen for the answer to narrow the job to one thing. Hear what comes just before only.|Why are the numbers urgent?|The team leader needs them for a morning meeting.|Put the uncertain part of a request in your own words.|f,h
+내일 아침까지 다 끝내라는 말씀이세요?|Do you mean finish everything by tomorrow morning?|Check whether everything is due tomorrow morning.|다 끝내라는|asking me to finish everything|A quoted instruction fits inside a respectful question.
+아뇨, 숫자만 있으면 돼요.|No, I just need the figures.|Clarify you need only the figures.|숫자만|only the figures|A tiny limit saves a lot of work.
+설명은 오후에 덧붙여도 될까요?|Could I add the explanation in the afternoon?|Ask to add the explanation after lunch.|덧붙여도|even if I add it|An explanation can be added to a set of figures.
+그럼요. 아침 회의에 쓸 거라서요.|Of course. It's for the morning meeting.|Explain what the numbers are for.|회의에 쓸|to use in the meeting|End with the reason and leave the request understood.
+밤샐 뻔했네요.|I almost pulled an all-nighter.|Admit you nearly worked all night.|밤샐 뻔했네요|I nearly stayed up all night|That close call didn't happen.
+제가 말을 너무 줄였네요.|I was too brief, wasn't I?|Take responsibility for being too brief.|말을 너무 줄였네요|I cut my message too short|Acknowledge the confusion without blaming the reader.
+# The hidden dependency|A colleague is waiting for confirmation from a supplier. She can't promise the final total yet.|…는 대로 · 확인 전엔 · 일단|The moment a condition is met, something else can happen. If there's a delay, offer a temporary step that can happen first.|Will the first file contain confirmed figures?|No. They'll label the estimates and replace them once confirmed.|Say what you can send before explaining the delay.|g,f
+업체에서 답이 아직 안 왔어요.|The supplier hasn't replied yet.|Report the missing reply.|업체에서|from the supplier|A company can be the source of a message.
+답 오는 대로 알려 주세요.|Let me know as soon as they reply.|Ask to hear the moment they answer.|오는 대로|as soon as it comes|No particular clock time is required.
+확인 전엔 합계가 달라질 수 있어요.|The total could change before confirmation.|Warn the total may change.|합계가 달라질 수 있어요|the total could change|A possibility sounds different from a prediction.
+일단 예상치라고 써 둘게요.|I'll mark it as an estimate for now.|Offer to label the estimate.|예상치라고|as an estimate|The reporting sound can introduce a written label.
+확정되면 제가 바꿔 놓을게요.|I'll update it once it's final.|Volunteer to replace the figures once confirmed.|확정되면|once it's confirmed|Give the trigger for your promise.
+그럼 중복해서 안 해도 되겠네요.|Then we won't have to do it twice.|Recognise you've avoided duplicate work.|중복해서|in duplicate|Your conclusion sounds like a small relief.
+# A real stopping time|At six the team leader asks for a quick call. Jisoo has promised to meet the cobbler.|잠깐 통화 · …긴 한데 · 지금은 어렵습니다|Acknowledge the request before you give a limit. The formal expression for difficult can be a complete refusal when someone asks for your time.|Does Jisoo agree to a long call?|She can give five minutes. They postpone the rest.|An exact alternative makes a polite refusal easier to act on.|h,f
+지금 잠깐 통화 괜찮아요?|Do you have a moment for a call?|Ask for a quick call now.|잠깐 통화|a quick call|Short is still quite vague.
+오 분 정도는 괜찮습니다.|I have about five minutes.|Set a polite five minute limit.|오 분 정도는|about five minutes at least|The contrast hints at a boundary.
+설명까지 하자면 좀 길어지겠네요.|It might take longer if I explain it all.|Warn that the explanation could take longer.|하자면|if we're going to do it|Imagine what the full job would involve.
+듣고 싶긴 한데 지금은 어렵습니다.|I'd like to hear it, but now's difficult.|Decline for now while showing interest.|싶긴 한데|I do want to, but|Concede the first point before drawing your line.
+그럼 내일 점심 지나서 할까요?|Then shall we talk after lunch tomorrow?|Suggest tomorrow after lunch.|점심 지나서|after lunchtime|A time can pass like a place on a route.
+네, 두 시에 제가 전화드릴게요.|Yes, I'll call you at two.|Offer to call at two respectfully.|전화드릴게요|I'll call you|Use the giving form to show respect.
++s03|덧붙여도 될까요?|오후에 덧붙여도 될까요?|Could I add it / Could I add it this afternoon
++s18|전화드릴게요.|제가 전화드릴게요.|I'll call you / I'll be the one to call you
+@02|A colleague offers to work late. Say that sending just the figures will be enough.|숫자만 보내 주시면 돼요.|-|You only need to send the figures.|Use the same limit you put on your stay.

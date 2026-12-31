@@ -4,6 +4,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import hashlib, json, os, re, sys, subprocess, time, traceback
 
+ADVANCED = ("ko3", "ko4", "ko5")
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 WORK = ROOT / "artifacts"
@@ -194,7 +195,9 @@ def render(items, name):
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:] or [f"{track}-{n:02}" for n in range(1, 31) for track in ["ko2", "zh1"]]
+    args = sys.argv[1:] or [f"{track}-{n:02}" for track in ADVANCED for n in range(1, 31)]
+    from script import compose
+
     errors = []
     for key in args:
         t, n = key.split("-")
@@ -203,7 +206,11 @@ if __name__ == "__main__":
                 if path(t, int(n)).exists():
                     break
                 time.sleep(5)
-            render(inventory(t, int(n)), key)
+            items = list(inventory(t, int(n)))
+            # Bring back earlier takes even after local recording caches were cleared.
+            if t in ADVANCED:
+                items.extend(compose(t, int(n), 15))
+            render(items, key)
             cues = WORK / "cues.json"
             if cues.exists():
                 render(json.loads(cues.read_text()), "hints")

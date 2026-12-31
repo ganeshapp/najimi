@@ -1,7 +1,7 @@
 """Assemble only complete units while the next lesson is being recorded."""
 
-import json, sys, time, traceback
-from voices import path, CLIPS, WORK, ROOT, inventory
+import sys, time, traceback
+from voices import ADVANCED, path, CLIPS, WORK, inventory
 from pack import PACKS, pack
 from script import compose
 
@@ -9,7 +9,7 @@ from script import compose
 def ready(t, n):
     if not path(t, n).exists() or not (WORK / "cues.json").exists():
         return False
-    if t == "zh1" and f"{n:02}" not in json.loads((ROOT / "course/parts.json").read_text()):
+    if t in ADVANCED and not path(f"ko{int(t[-1])-1}", 30).exists():
         return False
     return all(
         (CLIPS / (e["key"] + ".wav")).exists()
@@ -23,7 +23,7 @@ def main():
     while True:
         pending = []
         for n in range(1, 31):
-            for t in ["ko2", "zh1"]:
+            for t in ADVANCED:
                 key = f"{t}-{n:02}"
                 if key in failed or (PACKS / (key + ".json")).exists():
                     continue

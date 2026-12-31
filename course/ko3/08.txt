@@ -1,0 +1,25 @@
+A flash of red|Describe a missing pet, distinguish a sighting from a guess and pass on a precise location.|Taewoo is walking around the courtyard with an empty lead. What unusual detail could help Jisoo recognise his dog from behind?|One ear folds over. The dog also has a red collar and white fur.|Describe a pet or familiar object so someone could recognise it across a street. Give one detail that distinguishes it from similar ones.
+# An empty lead|Jisoo recognises the neighbour from the delivery mix up. He keeps looking under the cars.|…다고요? · 한쪽만|Echo something surprising with a question. Then listen for a little word limiting a description to one side. That small difference could matter.|How did the dog get out?|It slipped out while the front gate was open. Taewoo has been looking for it for twenty minutes.|Use the colour, then one feature that's harder to mistake.|f,h
+태우 씨, 뭘 그렇게 찾으세요?|Taewoo, what are you looking so hard for?|Ask your neighbour what he's searching for.|뭘 그렇게|what are you so intent on|This points to the effort you can see.
+대문이 열린 사이에 강아지가 나갔어요.|My dog got out while the gate was open.|Explain when the dog slipped out.|열린 사이에|while it was open|A short window of opportunity was enough.
+강아지가 나갔다고요? 언제요?|Your dog got out? When?|Echo the news in surprise.|나갔다고요|you said it got out|The reported statement becomes a question.
+이십 분째 찾고 있어요.|I've been searching for twenty minutes now.|Say how long the search has lasted.|이십 분째|twenty minutes and counting|The effort is still going on.
+멀리서도 알아볼 만한 특징이 있어요?|Any feature I could recognise from a distance?|Ask for a distinguishing feature.|알아볼 만한|recognisable|The description suggests something good enough to recognise.
+흰 털에 빨간 목줄이고 귀가 한쪽만 접혀요.|White fur, red collar and only one ear folds over.|Describe the fur, collar and unusual ear.|한쪽만 접혀요|only one side folds over|This last detail sets the dog apart.
+# A possible sighting|Yuna was at the bus stop earlier. Jisoo asks exactly what she saw.|…긴 했어 · …까지는 못 봤어|You can confirm a small part of a story without committing to the rest. Listen for where the witness draws the line.|Can Yuna confirm the shape of the ears?|No. She saw a little dog and remembers some red but didn't see the ears clearly.|Be precise about the part you missed. It keeps a guess from turning into a fact.|f,g
+정류장에서 흰 강아지 못 봤어?|Did you happen to see a white dog at the stop?|Ask a friend about a possible sighting.|못 봤어|didn't you see|A negative question invites even a partial memory.
+작은 애가 뛰어가긴 했어.|A little one did run by.|Confirm one piece of the description.|뛰어가긴 했어|one did run past|A reservation may follow this qualified yes.
+목에 뭐 하고 있었어?|Was it wearing anything around its neck?|Ask what was around the dog's neck.|목에|around the neck|The thing being worn can stay open.
+빨간 게 얼핏 보였어.|I caught a glimpse of something red.|Describe a fleeting impression.|얼핏|briefly, at a glance|This tells us how limited the view was.
+귀 한쪽이 접혀 있었어?|Was one ear folded over?|Check the detail about its ear.|접혀 있었어|was folded over|You're asking about a visible state.
+귀까지는 자세히 못 봤어.|I didn't get a good look at its ears.|Say which detail you can't confirm.|귀까지는|as far as the ears go|Draw the boundary around what you saw.
+# Behind the kiosk|Yuna calls again. She's gone back to the stop and is keeping her distance.|…쪽 말고 · …는 거 보여?|When there are two sides, set one aside before naming the other. A question about seeing an action can confirm you're both in the right place.|Where should Jisoo look from the bus stop?|Behind the kiosk on the park side. Yuna is there waving an umbrella.|Use a moving landmark to help the other person find you in a crowd.|g,f
+지수야, 매점 뒤에 숨어 있어.|Jisoo, it's hiding behind the kiosk.|Tell your friend where the dog is hiding.|매점 뒤에|behind the kiosk|The location comes before the action.
+큰길 쪽 매점 말하는 거야?|Do you mean the kiosk by the main road?|Check which kiosk she means.|큰길 쪽|on the main road side|The side identifies one possibility.
+큰길 말고 공원 쪽이야.|It's on the park side, away from the main road.|Correct the direction.|큰길 말고|instead of the main road|Follow the rejected option straight away with the right one.
+나 지금 정류장에 도착했어.|I've just reached the bus stop.|Give your current position.|지금 정류장에|at the stop now|A quick location update keeps the call moving.
+내가 우산 흔드는 거 보여?|Can you see me waving my umbrella?|Check she can see your signal.|우산 흔드는 거|someone waving an umbrella|The whole action is something she can see.
+응, 태우 씨한테 위치 보낼게.|Yes, I'll send Taewoo the location.|Pass the position on to the owner.|위치 보낼게|I'll send the location|The exact place is enough for a quick message.
++s05|있어요?|알아볼 만한 특징이 있어요?|Is there one / Is there a recognisable feature
++s17|보여?|우산 흔드는 거 보여?|Can you see / Can you see the umbrella waving
+@-28|Tell Taewoo to stand with his back to the kiosk and look towards the park.|매점을 등지고 공원 쪽을 보세요.|-|With your back to the kiosk, look towards the park.|Use the bakery directions from the station with a new landmark.
