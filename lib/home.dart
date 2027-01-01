@@ -712,7 +712,7 @@ class You extends StatelessWidget {
                 child: Column(
                   children: [
                     const Brand(),
-                    Text('馴染み   ·   1.4.0', style: style(13, 600, dim)),
+                    Text('馴染み   ·   1.5.0', style: style(13, 600, dim)),
                     TextButton(
                       onPressed: () => visit(c, 'https://www.gapp.in'),
                       child: const Text('Made by gapp  ↗'),
@@ -727,7 +727,7 @@ class You extends StatelessWidget {
                           () => showLicensePage(
                             context: c,
                             applicationName: 'Najimi',
-                            applicationVersion: '1.4.0',
+                            applicationVersion: '1.5.0',
                           ),
                       child: const Text('Open source licences'),
                     ),

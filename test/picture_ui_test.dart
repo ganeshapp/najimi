@@ -17,7 +17,11 @@ class _OfflineLibrary extends Library {
     () => Future.value(
       PictureBook.parse(
         code,
-        File('course/pictures/subjects.txt').readAsStringSync(),
+        PictureBook.indices(code)
+            .map(
+              (s) => File('course/pictures/$s.txt').readAsStringSync().trim(),
+            )
+            .join('\n'),
         File('course/pictures/$code.txt').readAsStringSync(),
       )..addPatterns(
         File('course/pictures/frames-$code.txt').readAsStringSync(),
@@ -75,8 +79,10 @@ void main() {
         'saved': ['ko2-01/s01'],
       },
     );
-    expect(find.textContaining('296 words'), findsOneWidget);
-    await tap(tester, find.text('At the café'));
+    expect(find.textContaining('1,000 words'), findsOneWidget);
+    await tap(tester, find.text('Food & drink'));
+    await tap(tester, find.text('Browse'));
+    await tap(tester, find.text('At the café').last);
     await tap(tester, find.bySemanticsLabel('Americano'));
     expect(find.text('아메리카노'), findsWidgets);
     await tap(tester, find.text('아메리카노'));
@@ -146,6 +152,8 @@ void main() {
     'swap the word changes the Korean particle and keeps the picture saved',
     (tester) async {
       final lib = await launch(tester, 'ko1', width: 340);
+      await tap(tester, find.text('Browse'));
+      await tap(tester, find.text('Health').last);
       await tap(tester, find.text('Your body').last);
       await tap(tester, find.text('Swap the word'));
       expect(find.text('My right shoulder hurts.'), findsOneWidget);
@@ -167,6 +175,52 @@ void main() {
     },
   );
 
+  testWidgets(
+    'Korean directory, search shortcut and new scenes work across levels',
+    (tester) async {
+      final lib = await launch(tester, 'ko5', width: 340);
+      expect(find.textContaining('63 topics'), findsOneWidget);
+      await tap(tester, find.text('On the subway'));
+      await tap(tester, find.bySemanticsLabel('transit card'));
+      expect(find.text('교통카드'), findsWidgets);
+      await tap(tester, find.text('교통카드'));
+      await tap(tester, find.byTooltip('Save picture'));
+      await back(tester);
+      await back(tester);
+      lib.choose('ko3');
+      await tester.pumpAndSettle();
+      expect(find.text('Saved pictures · 1'), findsOneWidget);
+      await tester.enterText(find.byType(TextField), 'ㄱㅌㅋㄷ');
+      await tester.pumpAndSettle();
+      expect(find.text('교통카드'), findsOneWidget);
+      await tester.enterText(find.byType(TextField), 'subway');
+      await tester.pumpAndSettle();
+      await tap(tester, find.byType(ActionChip));
+      expect(find.text('지하철에서'), findsOneWidget);
+      await back(tester);
+      await tap(tester, find.byTooltip('Clear'));
+      for (final (group, title) in [
+        ('At home', 'Moving in'),
+        ('Food & drink', 'Eating out'),
+        ('Food & drink', 'Street food & treats'),
+        ('Leisure', 'By the sea'),
+        ('Leisure', 'A mountain weekend'),
+      ]) {
+        await tap(tester, find.text('Browse'));
+        await tap(tester, find.text(group).last);
+        await tap(tester, find.text(title).last);
+        expect(find.text('Tap a dot to learn the word'), findsOneWidget);
+        await back(tester);
+      }
+      await tap(tester, find.text('Browse'));
+      await tap(tester, find.text('Daily actions').last);
+      expect(find.text('Describing things').hitTestable(), findsOneWidget);
+      await tap(tester, find.text('Everyday actions').last);
+      await tap(tester, find.text('Swap the word'));
+      expect(find.byTooltip('Close'), findsWidgets);
+    },
+  );
+
   testWidgets('all eight scenes connect to real words on a compact device', (
     tester,
   ) async {
@@ -181,6 +235,17 @@ void main() {
       'At my desk',
       'In the park',
     ]) {
+      await tester.scrollUntilVisible(
+        find.text(title).last,
+        250,
+        scrollable:
+            find
+                .byWidgetPredicate(
+                  (w) =>
+                      w is Scrollable && w.axisDirection == AxisDirection.down,
+                )
+                .last,
+      );
       await tap(tester, find.text(title).last);
       expect(find.text('Tap a dot to learn the word'), findsOneWidget);
       await back(tester);

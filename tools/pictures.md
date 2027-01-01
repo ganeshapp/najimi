@@ -6,6 +6,8 @@ Explore opens the book for the active language. All five Korean levels share one
 
 [The index](../course/pictures/subjects.txt) defines a stable topic ID, a title, an English grouping and the English concepts in illustration order. Keep the topic ID and concept spelling stable since picture bookmarks and practice use both, along with the language code. When renaming a concept, migrate its saved key first.
 
+The [Korean index](../course/pictures/subjects-ko.txt) adds 44 collections of 16 entries to the shared book. Its topic IDs start with `k-`. A Korean book has 1,000 distinct illustrated meanings, including the separate meanings of 배, 눈 and 다리. Each of the 63 topics includes a usage note and five sentence swaps. The other three languages load only the shared index and their own language files.
+
 Each language file has one block per topic. A header starting with `#` contains the ID, local title and a short note on using the words. Each line below it supplies one headword and one example. Fields are separated by a vertical bar.
 
 | Language | Fields in order |
@@ -21,7 +23,9 @@ Each language also has a `frames-xx.txt` file. Each topic has a short action tit
 
 ## Artwork and testing
 
-The built-in image generation tool produced the original [illustrations](../assets/pictures/). [The complete prompt set](picture-prompts.txt) records the briefs. The 20 square sheets each contain 16 illustrations in reading order. The first two rows of local1 are the Korean menu and the last two are the Shanghai menu. The same arrangement in local2 holds Tokyo and Madrid. Four portrait diptychs contain the eight interactive scenes. Encode the original sheets with `cwebp -q 85 -m 6 -sharp_yuv`.
+The built-in image generation tool produced the original [illustrations](../assets/pictures/). [The complete prompt set](picture-prompts.txt) records the briefs. Each of the 64 square sheets contains 16 illustrations in reading order. The first two rows of local1 are the Korean menu and the last two are the Shanghai menu. The same arrangement in local2 holds Tokyo and Madrid. Four portrait diptychs contain the eight shared scenes. Three more add six scenes for Korean.
+
+The additional Korean illustrations use `cwebp -q 79 -m 6 -sharp_yuv` with `-resize 1032 1032` for sheets or `-resize 960 1440` for scenes. The first 20 sheets and four shared diptychs use quality 85 at their original resolution.
 
 After changing artwork, inspect each image on its own. Adjust the cuts in [picture_scenes.dart](../lib/picture_scenes.dart) if the art drifts. Position scene markers on a 360 by 270 coordinate grid per panel. Each marker links to a unique English concept in the book, including details that live in a different topic.
 

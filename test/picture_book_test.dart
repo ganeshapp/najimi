@@ -9,10 +9,12 @@ String _read(String name) =>
     File('course/pictures/$name.txt').readAsStringSync();
 
 void main() {
-  final index = _read('subjects');
+  String indexFor(String code) =>
+      PictureBook.indices(code).map((f) => _read(f).trim()).join('\n');
+  final index = indexFor('ja');
   final books = {
     for (final code in tracks.map(languageCode).toSet())
-      code: PictureBook.parse(code, index, _read(code))
+      code: PictureBook.parse(code, indexFor(code), _read(code))
         ..addPatterns(_read('frames-$code')),
   };
   final ko = books['ko']!;
@@ -23,7 +25,7 @@ void main() {
   test('each course has its language book and only its own local menu', () {
     expect(books.keys, unorderedEquals(['ko', 'ja', 'es', 'zh']));
     final subjects = <String, List<String>>{};
-    for (final line in index.trim().split('\n')) {
+    for (final line in indexFor('ko').split('\n')) {
       final row = line.trim().split('|');
       expect(row, hasLength(4), reason: line);
       expect(subjects.containsKey(row.first), isFalse, reason: row.first);
@@ -34,11 +36,18 @@ void main() {
       final code = book.code;
       final local = 'local-$code';
       final expected = subjects.keys.where(
-        (id) => !id.startsWith('local-') || id == local,
+        (id) =>
+            (!id.startsWith('local-') || id == local) &&
+            (code == 'ko' || !id.startsWith('k-')),
       );
       expect(book.topics.map((t) => t.id), unorderedEquals(expected));
       expect(book.topics[1].id, local);
-      expect(book.all, hasLength(296), reason: code);
+      expect(book.all, hasLength(code == 'ko' ? 1000 : 296), reason: code);
+      expect(book.topics, hasLength(code == 'ko' ? 63 : 19));
+      expect(
+        book.all.map((w) => w.english).toSet(),
+        hasLength(book.all.length),
+      );
       for (final t in book.topics) {
         expect(t.code, code);
         expect([
@@ -113,6 +122,32 @@ void main() {
     }
   });
 
+  test(
+    'Korean extensions add 704 illustrated meanings without duplicating earlier entries',
+    () {
+      final older = ko.all.where((w) => !w.topic.id.startsWith('k-')).toList();
+      expect(older, hasLength(296));
+      final forms = older.map((w) => w.word).toSet();
+      final sentences = <String>{};
+      for (final t in ko.topics.where((t) => t.id.startsWith('k-'))) {
+        for (final w in t.words) {
+          expect(forms.add(w.word), isTrue, reason: w.key);
+          expect(w.example, contains(w.word), reason: w.key);
+          expect(sentences.add(w.example), isTrue, reason: w.key);
+        }
+        for (final entry in t.pattern!.options.entries) {
+          expect(
+            entry.value.text,
+            contains(entry.key.word),
+            reason: entry.key.key,
+          );
+        }
+      }
+      expect(sentences, hasLength(704));
+      expect(ko.topics.map((t) => t.section).toSet(), hasLength(10));
+    },
+  );
+
   test('invalid headers, missing topics and missing readings are rejected', () {
     final text = _read('ja');
     final duplicate = '${index.trim()}\n${index.split('\n').first}';
@@ -160,6 +195,24 @@ void main() {
       'strawberry shake',
     ]);
     first(ko, 'gimbap', ['김밥', 'kimbap']);
+    first(ko, 'subway station', [
+      '지하철역',
+      'ㅈㅎㅊㅇ',
+      'jihacheollyeok',
+      'metro station',
+    ]);
+    first(ko, 'transit card', ['교통 카드', 'T-money', 'ㄱㅌㅋㄷ']);
+    first(ko, 'digital door lock', ['도어락', '도어록']);
+    first(ko, 'nosebleed', ['코피', 'nosebleed']);
+    first(ko, 'power bank', ['보조배터리', 'ㅂㅈㅂㅌㄹ']);
+    expect(
+      ko.search('분리수거', null),
+      containsAll(ko.topics.singleWhere((t) => t.id == 'k-recycle').words),
+    );
+    expect(ko.search('ㅈㅎㅊㅇ', {'picture/ko/cafe/Americano'}), isEmpty);
+    for (final book in [es, ja, zh]) {
+      expect(book.search('T-money', null), isEmpty);
+    }
     first(es, 'sandwich', ['el sándwich', 'SANDWICH']);
     first(es, 'tissues', ['panuelos', 'los pañuelos']);
     first(es, 'potato omelette', ['omelet']);

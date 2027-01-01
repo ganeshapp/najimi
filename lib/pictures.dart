@@ -172,7 +172,9 @@ class PictureShelf extends StatelessWidget {
         if (book == null || book.code != code) {
           return const Center(child: CircularProgressIndicator());
         }
-        if (!saved && query.trim().isEmpty) return _PictureIndex(book);
+        if (!saved && query.trim().isEmpty) {
+          return _PictureIndex(book, key: ValueKey(code));
+        }
         final words = book.search(query, saved ? lib.saved : null);
         if (words.isEmpty) {
           return ListView(
@@ -197,6 +199,7 @@ class PictureShelf extends StatelessWidget {
           words,
           book,
           results: true,
+          searchTerm: saved ? '' : normalized(query),
         );
       },
     );
@@ -205,13 +208,21 @@ class PictureShelf extends StatelessWidget {
 
 class _PictureIndex extends StatefulWidget {
   final PictureBook book;
-  const _PictureIndex(this.book);
+  const _PictureIndex(this.book, {super.key});
   @override
   State<_PictureIndex> createState() => _PictureIndexState();
 }
 
 class _PictureIndexState extends State<_PictureIndex> {
   String section = 'All topics';
+  final controller = ScrollController();
+
+  @override
+  void dispose() {
+    controller.dispose();
+    super.dispose();
+  }
+
   @override
   Widget build(BuildContext c) {
     final book = widget.book;
@@ -225,103 +236,250 @@ class _PictureIndexState extends State<_PictureIndex> {
         book.topics
             .where((t) => section == sections.first || t.section == section)
             .toList();
-    final scenes = topics.where((t) => _scenes.containsKey(t.id)).toList();
+    final scenes = [
+      for (final t in topics)
+        if (_scenes.containsKey(t.id) && t.id.startsWith('k-')) t,
+      for (final t in topics)
+        if (_scenes.containsKey(t.id) && !t.id.startsWith('k-')) t,
+    ];
     final other = topics.where((t) => !_scenes.containsKey(t.id)).toList();
-    final saved = book.all.where((w) => lib.saved.contains(w.key)).toList();
+    final bookmarks = lib.saved;
+    final savedCount = book.all.where((w) => bookmarks.contains(w.key)).length;
     final collection = topics.expand((t) => t.words).toList();
     final seenCount = collection.where((w) => seen.contains(w.key)).length;
     void open(PictureTopic topic) => go(c, _PictureTopicPage(topic, book));
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(0, 0, 0, 24),
-      children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 6, 8, 0),
-          child: Row(
-            children: [
-              Expanded(
-                child: Text(
-                  '${topics.length} topics  ·  ${collection.length} words',
-                  style: style(13, 700, dim),
+    final count = MaterialLocalizations.of(c).formatDecimal(collection.length);
+    final rows = _rows([...other, ...scenes], 2).toList();
+    final summary = Padding(
+      padding: const EdgeInsets.fromLTRB(20, 6, 8, 0),
+      child: Row(
+        children: [
+          Expanded(
+            child: Text(
+              '${topics.length} topics  ·  $count words',
+              style: style(13, 700, dim),
+            ),
+          ),
+          TextButton.icon(
+            icon: const Icon(Icons.shuffle_rounded, size: 18),
+            label: const Text('Play a mix'),
+            onPressed: () => _startRound(c, collection, book),
+          ),
+          IconButton(
+            tooltip: 'Picture settings',
+            icon: const Icon(Icons.tune_rounded),
+            onPressed: () => _pictureSettings(c),
+          ),
+        ],
+      ),
+    );
+    final filters = ColoredBox(
+      color: paper,
+      child: Padding(
+        padding: const EdgeInsets.only(left: 20, bottom: 8),
+        child: Row(
+          children: [
+            if (book.code == 'ko') ...[
+              Tooltip(
+                message: 'Browse topics',
+                child: FilledButton.icon(
+                  onPressed: () async {
+                    final topic = await sheet<PictureTopic>(
+                      c,
+                      _TopicDirectory(book, seen, section),
+                    );
+                    if (topic != null && c.mounted) open(topic);
+                  },
+                  style: FilledButton.styleFrom(
+                    backgroundColor: teal,
+                    foregroundColor: Colors.white,
+                    padding: const EdgeInsets.symmetric(horizontal: 12),
+                  ),
+                  icon: const Icon(Icons.list_alt_rounded, size: 18),
+                  label: const Text('Browse'),
                 ),
               ),
-              TextButton.icon(
-                icon: const Icon(Icons.shuffle_rounded, size: 18),
-                label: const Text('Play a mix'),
-                onPressed: () => _startRound(c, collection, book),
-              ),
-              IconButton(
-                tooltip: 'Picture settings',
-                icon: const Icon(Icons.tune_rounded),
-                onPressed: () => _pictureSettings(c),
-              ),
+              const SizedBox(width: 8),
             ],
-          ),
+            Expanded(
+              child: choices(sections, sections.indexOf(section), (i) {
+                controller.jumpTo(0);
+                setState(() => section = sections[i]);
+              }),
+            ),
+          ],
         ),
-        Padding(
-          padding: const EdgeInsets.only(left: 20, bottom: 8),
-          child: choices(
-            sections,
-            sections.indexOf(section),
-            (i) => setState(() => section = sections[i]),
-          ),
-        ),
-        if (scenes.isNotEmpty) ...[
-          _Postcards(scenes, key: ValueKey(section), open: open),
-          const SizedBox(height: 16),
-        ],
-        Padding(
-          padding: side,
+      ),
+    );
+    return CustomScrollView(
+      controller: controller,
+      slivers: [
+        SliverToBoxAdapter(child: summary),
+        if (book.code == 'ko')
+          PinnedHeaderSliver(child: filters)
+        else
+          SliverToBoxAdapter(child: filters),
+        SliverToBoxAdapter(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              if (section == sections.first && saved.isNotEmpty) ...[
-                panel(
-                  tap: () => go(c, const SavedPictures()),
-                  padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-                  color: mint,
-                  border: false,
-                  child: Row(
-                    children: [
-                      const Icon(Icons.bookmark_rounded, color: teal),
-                      spacer,
-                      Expanded(
-                        child: Text(
-                          'Saved pictures · ${saved.length}',
-                          style: style(15, 800, teal),
+              if (scenes.isNotEmpty) ...[
+                _Postcards(scenes, key: ValueKey(section), open: open),
+                const SizedBox(height: 16),
+              ],
+              Padding(
+                padding: side,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    if (section == sections.first && savedCount > 0) ...[
+                      panel(
+                        tap: () => go(c, const SavedPictures()),
+                        padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+                        color: mint,
+                        border: false,
+                        child: Row(
+                          children: [
+                            const Icon(Icons.bookmark_rounded, color: teal),
+                            spacer,
+                            Expanded(
+                              child: Text(
+                                'Saved pictures · $savedCount',
+                                style: style(15, 800, teal),
+                              ),
+                            ),
+                            const Icon(
+                              Icons.arrow_forward_rounded,
+                              size: 20,
+                              color: teal,
+                            ),
+                          ],
                         ),
                       ),
-                      const Icon(
-                        Icons.arrow_forward_rounded,
-                        size: 20,
-                        color: teal,
-                      ),
+                      gap,
                     ],
-                  ),
-                ),
-                gap,
-              ],
-              Row(
-                children: [
-                  Expanded(child: Text('Collections', style: style(20, 800))),
-                  if (seenCount > 0)
-                    Text('$seenCount seen', style: style(13, 700, dim)),
-                ],
-              ),
-              gap,
-              for (final pair in _rows([...other, ...scenes], 2)) ...[
-                _tiles([
-                  for (final t in pair)
-                    _CollectionCover(
-                      t,
-                      seen: t.words.where((w) => seen.contains(w.key)).length,
-                      onTap: () => open(t),
+                    Row(
+                      children: [
+                        Expanded(
+                          child: Text('Collections', style: style(20, 800)),
+                        ),
+                        if (seenCount > 0)
+                          Text('$seenCount seen', style: style(13, 700, dim)),
+                      ],
                     ),
-                ], 2),
-                gap,
-              ],
+                    gap,
+                  ],
+                ),
+              ),
             ],
           ),
         ),
+        SliverList.builder(
+          itemCount: rows.length,
+          itemBuilder: (context, index) {
+            return Padding(
+              padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
+              child: _tiles([
+                for (final t in rows[index])
+                  _CollectionCover(
+                    t,
+                    seen: t.words.where((w) => seen.contains(w.key)).length,
+                    onTap: () => open(t),
+                  ),
+              ], 2),
+            );
+          },
+        ),
+        const SliverToBoxAdapter(child: SizedBox(height: 24)),
+      ],
+    );
+  }
+}
+
+class _TopicDirectory extends StatelessWidget {
+  final PictureBook book;
+  final Set<String> seen;
+  final String section;
+  const _TopicDirectory(this.book, this.seen, this.section);
+
+  static const _icons = {
+    'Food & drink': Icons.restaurant_rounded,
+    'Health': Icons.favorite_border_rounded,
+    'At home': Icons.home_outlined,
+    'Out & about': Icons.storefront_outlined,
+    'Leisure': Icons.park_outlined,
+    'Getting around': Icons.directions_subway_outlined,
+    'Errands': Icons.shopping_bag_outlined,
+    'People': Icons.people_outline_rounded,
+    'Work & study': Icons.work_outline_rounded,
+    'Daily actions': Icons.wb_sunny_outlined,
+  };
+
+  @override
+  Widget build(BuildContext c) {
+    // Put the active filter first so its open topics are already in view.
+    final groups = <String, List<PictureTopic>>{
+      if (section != 'All topics') section: [],
+    };
+    for (final t in book.topics) {
+      (groups[t.section] ??= []).add(t);
+    }
+    return Column(
+      children: [
+        heading('Browse topics', action: 'Close', tap: () => Navigator.pop(c)),
+        gap,
+        for (final group in groups.entries)
+          Builder(
+            key: ValueKey(group.key),
+            builder:
+                (row) => ExpansionTile(
+                  initiallyExpanded: group.key == section,
+                  expansionAnimationStyle: AnimationStyle.noAnimation,
+                  onExpansionChanged: (open) async {
+                    if (!open) return;
+                    // Scroll once the newly revealed children contribute to the
+                    // sheet's scroll extent, including at the end of the list.
+                    await WidgetsBinding.instance.endOfFrame;
+                    if (!row.mounted) return;
+                    await Scrollable.ensureVisible(
+                      row,
+                      duration: const Duration(milliseconds: 230),
+                      curve: Curves.easeOutCubic,
+                    );
+                  },
+                  tilePadding: const EdgeInsets.symmetric(horizontal: 4),
+                  leading: circle(
+                    _icons[group.key] ?? Icons.book_outlined,
+                    size: 38,
+                    bg: mint,
+                  ),
+                  title: Row(
+                    children: [
+                      Expanded(child: Text(group.key, style: style(16, 800))),
+                      Text('${group.value.length}', style: style(14, 700, dim)),
+                    ],
+                  ),
+                  children: [
+                    for (final t in group.value)
+                      ListTile(
+                        contentPadding: const EdgeInsets.only(
+                          left: 16,
+                          right: 8,
+                        ),
+                        title: Text(t.title, style: style(15, 800)),
+                        subtitle: Text(
+                          t.localTitle,
+                          style: native(app(c).course.first, 14, teal),
+                        ),
+                        trailing: Text(
+                          '${t.words.where((w) => seen.contains(w.key)).length} / ${t.words.length}',
+                          style: style(12, 700, dim),
+                        ),
+                        onTap: () => Navigator.pop(c, t),
+                      ),
+                  ],
+                ),
+          ),
       ],
     );
   }
@@ -431,18 +589,24 @@ class _PictureGrid extends StatelessWidget {
   final PictureBook book;
   final PictureTopic? topic;
   final bool results;
+  final String searchTerm;
   const _PictureGrid(
     this.words,
     this.book, {
     super.key,
     this.topic,
     this.results = false,
+    this.searchTerm = '',
   });
   @override
   Widget build(BuildContext c) {
     final lib = app(c), labels = lib.pictureLabels;
     final scene = _scenes[topic?.id];
     final input = lib.course.first;
+    final matches =
+        searchTerm.length < 2 || book.code != 'ko'
+            ? <PictureTopic>[]
+            : book.topics.where((t) => t.titled(searchTerm)).toList();
     return LayoutBuilder(
       builder: (c, size) {
         final scale = MediaQuery.textScalerOf(c).scale(16) / 16;
@@ -460,6 +624,29 @@ class _PictureGrid extends StatelessWidget {
               return Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+                  if (matches.isNotEmpty)
+                    SingleChildScrollView(
+                      scrollDirection: Axis.horizontal,
+                      child: Row(
+                        children: [
+                          for (final match in matches)
+                            Padding(
+                              padding: const EdgeInsets.only(right: 8),
+                              child: ActionChip(
+                                avatar: const Icon(
+                                  Icons.collections_outlined,
+                                  size: 18,
+                                ),
+                                label: Text(match.title),
+                                onPressed: () {
+                                  FocusScope.of(c).unfocus();
+                                  go(c, _PictureTopicPage(match, book));
+                                },
+                              ),
+                            ),
+                        ],
+                      ),
+                    ),
                   if (scene != null) ...[
                     _InteractiveScene(scene, topic!, book),
                     gap,

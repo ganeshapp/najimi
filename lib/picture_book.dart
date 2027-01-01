@@ -9,12 +9,18 @@ class PictureBook {
   final List<PictureTopic> topics;
   PictureBook(this.code, this.topics);
 
+  static List<String> indices(String code) => [
+    'subjects',
+    if (code == 'ko') 'subjects-ko',
+  ];
+
   static Future<PictureBook> load(String code) async {
     final texts = await Future.wait([
-      for (final file in ['subjects', code, 'frames-$code'])
+      for (final file in [code, 'frames-$code', ...indices(code)])
         rootBundle.loadString('course/pictures/$file.txt', cache: false),
     ]);
-    return PictureBook.parse(code, texts[0], texts[1])..addPatterns(texts[2]);
+    final index = texts.skip(2).map((s) => s.trim()).join('\n');
+    return PictureBook.parse(code, index, texts[0])..addPatterns(texts[1]);
   }
 
   factory PictureBook.parse(String code, String index, String text) {
@@ -133,7 +139,10 @@ class PictureBook {
       } else if (w.labels.any((s) => s.startsWith(q))) {
         starts.add(w);
       } else if (w.labels.any(
-        (s) => containsQuery(s, q, japanese: code == 'ja'),
+        (s) =>
+            code == 'ko'
+                ? s.contains(q)
+                : containsQuery(s, q, japanese: code == 'ja'),
       )) {
         partial.add(w);
       } else if (w.topic.matches(q)) {
@@ -172,6 +181,7 @@ class PictureTopic {
         _otherNames[id] ?? '',
       ].map(normalized).toList();
   bool matches(String q) => _tags.any((s) => s.contains(q));
+  bool titled(String q) => _tags.take(2).any((s) => s.contains(q));
   String get artwork => switch (id) {
     'local-ko' || 'local-zh' => 'local1',
     'local-es' || 'local-ja' => 'local2',
@@ -200,7 +210,7 @@ class PictureWord {
     this.translation,
     this.kana,
   );
-  String get key => 'picture/${topic.code}/${topic.id}/$english';
+  late final String key = 'picture/${topic.code}/${topic.id}/$english';
   int get cell => index + (['local-zh', 'local-es'].contains(topic.id) ? 8 : 0);
   late final labels =
       [
@@ -208,11 +218,22 @@ class PictureWord {
         english,
         reading,
         kana,
+        if (topic.code == 'ko') _initials(word),
         if (topic.code == 'es')
           word.replaceFirst(RegExp(r'^(?:el|la|los|las) '), ''),
         ...?_aliases[english]?.split('|'),
         ...?_regional[topic.code]?[english]?.split('|'),
       ].where((v) => v.isNotEmpty).map(normalized).toSet();
+}
+
+// Korean keyboards use compatibility jamo when typing just the first
+// consonant of each syllable, for example ㅈㅎㅊㅇ for 지하철역.
+String _initials(String word) {
+  const leading = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+  return [
+    for (final ch in word.runes)
+      if (ch >= 0xac00 && ch <= 0xd7a3) leading[(ch - 0xac00) ~/ 588],
+  ].join();
 }
 
 const _otherNames = <String, String>{
@@ -233,6 +254,50 @@ const _otherNames = <String, String>{
   'hobby': 'hobbies sports music activities exercise',
   'pets': 'pets farm wildlife',
   'park': 'nature outdoors garden playground',
+  'k-metro': 'subway station train Seoul public transport underground metro 전철',
+  'k-road': 'driving roads traffic transport',
+  'k-car': 'car driving garage vehicle repairs 자동차 운전',
+  'k-airport': 'flight flying luggage departures travel baggage',
+  'k-places': 'shops stores neighbourhood neighborhood places town community',
+  'k-pay': 'shopping payment supermarket convenience store money',
+  'k-post': 'package courier mail delivery shipping post office',
+  'k-hotel': 'hotel accommodation trip travel holiday',
+  'k-apartment': 'apartment flat housing real estate renting home 부동산',
+  'k-utilities': 'electricity heating cooling plumbing repairs appliances',
+  'k-tools': 'tools repair hardware maintenance',
+  'k-laundry': 'washing clothes cleaning housework chores',
+  'k-recycle': 'recycling trash waste disposal garbage 분리수거 쓰레기',
+  'k-rooms': 'apartment flat house furniture bedroom',
+  'k-cooking': 'cooking kitchen utensils appliances',
+  'k-dining': 'restaurant barbecue ordering delivery takeaway',
+  'k-soups': 'soup traditional Korean food lunch dinner',
+  'k-snacks': 'Korean street snacks food market dessert',
+  'k-sauces': 'ingredients seasoning spices sauces condiments groceries',
+  'k-produce': 'vegetables fruit market groceries',
+  'k-sea': 'fish shellfish seafood',
+  'k-drinks': 'alcohol drinks beverages 음료 술',
+  'k-bakery': 'bread dessert sweets pastries',
+  'k-family': 'relatives relationships family friends',
+  'k-jobs': 'career professions occupations jobs',
+  'k-office': 'work business meeting workplace 회사',
+  'k-tech': 'electronics technology phone computer gadgets internet',
+  'k-school': 'school study education stationery',
+  'k-gym': 'fitness exercise workout training 운동',
+  'k-sports': 'sports exercise match game 운동',
+  'k-music': 'instruments music singing karaoke concert',
+  'k-beach': 'beach ocean seaside coast swimming holiday',
+  'k-trail': 'camping hiking mountain outdoors nature 등산',
+  'k-festivals': 'wedding holidays festivals traditions birthday celebration',
+  'k-feel': 'feelings emotions mood 감정',
+  'k-routine': 'daily routine verbs meals 일과',
+  'k-actions': 'verbs movement actions 동사',
+  'k-direction': 'directions position location 길찾기 방향 위치',
+  'k-contrast': 'opposites adjectives size comparison 형용사',
+  'k-colours': 'colors patterns colour design 색상',
+  'k-clinic': 'doctor hospital treatment healthcare 병원',
+  'k-pain': 'health injuries pain hurt body parts anatomy symptoms',
+  'k-salon': 'haircut hairdresser beauty skin care cosmetics toiletries 미용실',
+  'k-fashion': 'clothing clothes shopping shoes accessories 옷',
 };
 const _regional = <String, Map<String, String>>{
   'ko': {
@@ -244,6 +309,53 @@ const _regional = <String, Map<String, String>>{
     'high-speed train': 'KTX',
     'cough syrup': '기침 시럽',
     'iced coffee': '아아|아이스 아메리카노',
+    'green tea': 'tea',
+    'subway station': 'metro station|전철역',
+    'subway map': '지하철 노선도|metro map',
+    'transit card': '교통 카드|티머니|T-money|transport card',
+    'ticket machine': '무인발매기|발권기',
+    'transfer': 'change trains|갈아타다',
+    'priority seat': '교통약자석',
+    'platform': '플랫폼|타는 곳',
+    'luggage rack': '캐리어 받침대',
+    'digital door lock': '도어락|도어록',
+    'parcel': 'package',
+    'receipt': '영수증',
+    'coins': 'coin',
+    'shopping trolley': 'shopping cart',
+    'queue': 'waiting line',
+    'water tap': 'faucet',
+    'power socket': 'outlet',
+    'rubbish bag': 'garbage bag|trash bag|종량제 봉투',
+    'tumble dryer': 'clothes dryer',
+    'torch': 'flashlight',
+    'tyre': 'tire',
+    'flat tyre': 'flat tire',
+    'windscreen': 'windshield',
+    'boot of a car': 'car trunk',
+    'number plate': 'license plate',
+    'car park': 'parking lot',
+    'pavement': 'sidewalk',
+    'petrol station': 'gas station',
+    'carry-on bag': 'hand luggage|cabin bag',
+    'hair salon': 'hairdressers',
+    'fringe': 'bangs',
+    'moisturiser': 'moisturizer',
+    'sunscreen': '선크림|썬크림|sunblock',
+    'zip': 'zipper',
+    'grey': 'gray',
+    'courgette': 'zucchini',
+    'doughnut': 'donut',
+    'sweets': 'candy',
+    'fish-shaped pastry': 'bungeoppang',
+    'soybean paste stew': 'doenjang jjigae',
+    'red chilli paste': 'gochujang',
+    'black bean noodles': 'jajangmyeon|짜장면|jjajangmyeon',
+    'karaoke room': 'noraebang',
+    'mother': 'mom|mum|어머니|엄마',
+    'father': 'dad|아버지|아빠',
+    'neighbour': 'neighbor',
+    'haircut': '커트|컷트',
   },
   'es': {
     'television': 'tele|televisión',

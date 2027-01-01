@@ -126,7 +126,7 @@ class _ExploreState extends State<Explore> {
                   'zh' => '汉字, pinyin or English',
                   'ja' => '日本語, rōmaji or English',
                   'es' => 'Español or English',
-                  _ => '한국어 or English',
+                  _ => pictures ? '한국어, ㅈㅎㅊ or English' : '한국어 or English',
                 }, (v) => setState(() => query = v)),
               ),
               IconButton(

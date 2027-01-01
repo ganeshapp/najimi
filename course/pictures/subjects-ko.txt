@@ -1,0 +1,44 @@
+k-metro|On the subway|Getting around|subway station,transit card,ticket machine,fare gate,platform,platform screen doors,railway tracks,subway map,station exit,transfer,priority seat,hand strap,seat,passenger,locker,station attendant
+k-road|On the road|Getting around|motorway,tollgate,tunnel,intersection,roundabout,footbridge,cycle lane,pavement,speed bump,car park,petrol station,car wash,traffic jam,roadworks,tow truck,breakdown
+k-car|Behind the wheel|Getting around|steering wheel,dashboard,rear-view mirror,side mirror,windscreen,wipers,headlight,tyre,boot of a car,number plate,car seat,car key,brake pedal,gear lever,charging station,flat tyre
+k-airport|At the airport|Getting around|airport,boarding pass,check-in counter,security screening,departure gate,runway,control tower,pilot,flight attendant,carry-on bag,baggage trolley,overhead locker,window seat,baggage carousel,luggage tag,airport shuttle
+k-places|Around the neighbourhood|Out & about|bank,post office,fire station,library,school,university,department store,supermarket,traditional market,bakery,bookshop,florist,hair salon,dry cleaner,cinema,public bathhouse
+k-pay|At the checkout|Errands|shopping trolley,shopping basket,checkout,cashier,barcode,price tag,receipt,coins,banknote,change,card reader,shopping bag,discount coupon,queue,self-checkout,scales
+k-post|Post & parcels|Errands|parcel,cardboard box,envelope,stamp,postcard,letter,packing tape,bubble wrap,box cutter,string,shipping label,delivery driver,delivery van,parcel locker,mailbox,signature
+k-hotel|A night away|Out & about|hotel,front desk,room key card,single room,twin room,bathrobe,slippers,hanger,safe,mini fridge,room service,luggage rack,do not disturb sign,hotel lobby,breakfast buffet,receptionist
+k-apartment|Moving in|At home|apartment building,studio flat,front entrance,shoe cabinet,doorbell,digital door lock,intercom,balcony,rooftop,basement,corridor,security office,moving van,estate agency,floor plan,contract
+k-utilities|Keeping the flat running|At home|air conditioner,fan,air purifier,humidifier,heater,boiler,thermostat,power socket,plug,power strip,light switch,light bulb,remote control,water tap,water leak,drain
+k-tools|Fixing things|At home|hammer,nail,screw,screwdriver,spanner,pliers,electric drill,ladder,tape measure,saw,torch,batteries,padlock,toolbox,paint roller,extension lead
+k-laundry|Laundry day|At home|laundry detergent,fabric softener,bleach,tumble dryer,drying rack,clothes peg,iron,ironing board,stain,sponge,washing-up liquid,rubber gloves,cleaning cloth,mop,bucket,dustpan
+k-recycle|Sorting the rubbish|At home|recycling bin,food waste,rubbish bag,plastic bottle,glass bottle,drinks can,carton,newspaper,scrap paper,bottle cap,plastic wrap,polystyrene box,paper cup,broken glass,used battery,large waste
+k-rooms|Rooms & furniture|At home|living room,bedroom,bathroom,kitchen,dining table,desk,chest of drawers,drawer,bedside table,mattress,duvet,cushion,rug,blinds,wallpaper,ceiling
+k-cooking|Making dinner|Food & drink|stove,oven,toaster,blender,air fryer,water purifier,sink,sieve,ladle,spatula,tongs,peeler,grater,measuring cup,food container,washing-up bowl
+k-dining|Eating out|Food & drink|restaurant,menu,waiter,customer,order kiosk,call button,table number,napkin,wet wipe,water jug,side dish,grill,serving tray,toothpick,food delivery,takeaway box
+k-soups|Stews & noodles|Food & drink|kimchi stew,soybean paste stew,soft tofu stew,army stew,ginseng chicken soup,beef bone soup,seaweed soup,rice cake soup,spicy beef soup,cold buckwheat noodles,knife-cut noodles,black bean noodles,spicy seafood noodles,glass noodles,rice porridge,dumplings
+k-snacks|Street food & treats|Food & drink|fish cake skewer,fish-shaped pastry,Korean corn dog,blood sausage,fried snacks,scallion pancake,potato pancake,steamed bun,rice cake,half-moon rice cake,roasted sweet potato,roasted chestnuts,walnut cake,dalgona candy,triangular gimbap,cup noodles
+k-sauces|Korean pantry|Food & drink|soy sauce,soybean paste,red chilli paste,chilli flakes,sesame oil,sesame seeds,vinegar,black pepper,ketchup,mayonnaise,mustard,jam,seaweed sheets,dried anchovies,kelp,stock cube
+k-produce|At the produce shop|Food & drink|napa cabbage,Korean radish,bean sprouts,spinach,perilla leaves,garlic chives,lotus root,ginger,sweet potato,courgette,bell pepper,pea,cherry tomato,mandarin orange,plum,Korean melon
+k-sea|Seafood market|Food & drink|squid,octopus,crab,lobster,clam,oyster,mussel,scallop,abalone,mackerel,salmon,tuna,eel,hairtail,sashimi,dried squid
+k-drinks|What to drink|Food & drink|water,sparkling water,cola,lemonade,smoothie,black tea,barley tea,citron tea,rice punch,soy milk,banana milk,beer,soju,makgeolli,wine,ice cubes
+k-bakery|At the bakery|Food & drink|baguette,sliced bread,bread roll,bagel,red bean bun,garlic bread,toast,doughnut,waffle,pancakes,cheesecake,macaron,chocolate bar,sweets,pudding,fruit tart
+k-family|Family & friends|People|family,parents,mother,father,grandmother,grandfather,baby,child,teenager,adult,couple,friends,twins,bride,groom,neighbour
+k-jobs|People at work|Work & study|doctor,nurse,dentist,pharmacist,teacher,student,chef,baker,barista,hairdresser,police officer,firefighter,bus driver,mechanic,farmer,photographer
+k-office|At the office|Work & study|office,meeting room,meeting,presentation,projector,whiteboard,office chair,staff ID,business card,document,folder,photocopier,stamp seal,ink pad,shredder,water dispenser
+k-tech|Phones & computers|Work & study|desktop computer,monitor,tablet computer,USB stick,charging cable,power bank,router,Wi-Fi,webcam,microphone,speaker,smartwatch,screen,phone case,low battery,cracked screen
+k-school|In the classroom|Work & study|classroom,blackboard,chalk,school desk,textbook,dictionary,pencil case,highlighter,sticky notes,calculator,school bell,school uniform,exam,homework,school lunch,graduation
+k-gym|At the gym|Leisure|gym,treadmill,exercise bike,dumbbell,barbell,yoga mat,skipping rope,punching bag,water fountain,changing room,personal trainer,stretching,squat,push-up,yoga,weight training
+k-sports|Game day|Leisure|baseball,basketball,volleyball,badminton,table tennis,golf,bowling,skating,skiing,snowboarding,taekwondo,boxing,stadium,referee,medal,trophy
+k-music|Music & a night out|Leisure|concert,stage,audience,band,singer,drums,violin,flute,saxophone,trumpet,sheet music,record,turntable,karaoke room,tambourine,light stick
+k-beach|By the sea|Leisure|sea,beach,sand,wave,island,cliff,lighthouse,harbour,ferry,seashell,starfish,life jacket,swimming ring,beach parasol,swimsuit,goggles
+k-trail|A mountain weekend|Leisure|hiking boots,walking pole,trail sign,peak,waterfall,stream,forest,rock,pine tree,tent,sleeping bag,camping stove,campfire,lantern,mosquito,mosquito repellent
+k-festivals|Celebrations in Korea|People|birthday,birthday cake,candle,present,balloon,party,wedding,wedding ring,bouquet,invitation,fireworks,hanbok,deep bow,lucky pouch,traditional Korean house,palace
+k-feel|How I feel|People|happy,sad,angry,surprised,worried,scared,tired,sleepy,hungry,thirsty,full after eating,bored,embarrassed,excited,lonely,relieved
+k-routine|From morning to night|Daily actions|wake up,get up,brush your teeth,wash your face,take a shower,get dressed,eat breakfast,leave home,go to work,have lunch,finish work,come home,eat dinner,rest,set an alarm,go to sleep
+k-actions|Everyday actions|Daily actions|walk,sit down,stand up,lie down,open,close,push,pull,lift up,put down,throw,catch,cut,pour,read aloud,write
+k-direction|Finding your way|Getting around|left,right,straight ahead,U-turn,up,down,inside,outside,above,below,in front,behind,next to,between,near,far
+k-contrast|Describing things|Daily actions|big,small,long,short in length,heavy,light in weight,fast,slow,clean,dirty,wet,dry,empty,full container,wide,narrow
+k-colours|Colours & patterns|Out & about|red,orange colour,yellow,green,blue,purple,pink,brown,black,white,grey,navy blue,striped,checked,polka dots,floral pattern
+k-clinic|At the clinic|Health|clinic,waiting room,examination room,patient,hospital bed,ambulance,syringe,blood pressure monitor,X-ray,IV drip,prescription,blood test,cast,splint,first aid kit,ice pack
+k-pain|Aches & injuries|Health|ankle,wrist,elbow,heel,toe,lower back,forehead,chin,cheek,tooth,tongue,bruise,cut wound,burn,nosebleed,swollen ankle
+k-salon|Hair & skincare|Errands|haircut,fringe,ponytail,braid,curly hair,straight hair,short bob,hair dye,hairbrush,razor,shaving foam,face wash,moisturiser,sunscreen,lip balm,sheet mask
+k-fashion|Trying things on|Errands|fitting room,full-length mirror,mannequin,size label,zip,button,pocket,sleeve,hoodie,cardigan,suit,tie,raincoat,sandals,high heels,handbag

@@ -112,3 +112,267 @@ tteokbokki|오늘 떡볶이 먹으러 갈까요?|Shall we go out for tteokbokki 
 bulgogi|오늘 불고기 먹으러 갈까요?|Shall we go out for bulgogi today?
 grilled pork belly|오늘 삼겹살 먹으러 갈까요?|Shall we go out for grilled pork belly today?
 shaved ice|오늘 빙수 먹으러 갈까요?|Shall we go out for shaved ice today?
+#k-metro|Check you’re going the right way|이쪽으로 가면 means “if I go this way”. Use 나와요? to ask if you’ll come to the place you need.
+fare gate|이쪽으로 가면 개찰구가 나와요?|Will I come to the fare gates if I go this way?
+platform|이쪽으로 가면 승강장이 나와요?|Will I reach the platform if I go this way?
+station exit|이쪽으로 가면 출구가 나와요?|Will I come to an exit if I go this way?
+ticket machine|이쪽으로 가면 발매기가 나와요?|Will I find a ticket machine if I go this way?
+locker|이쪽으로 가면 물품 보관함이 나와요?|Will I find the lockers if I go this way?
+#k-road|Tell someone you’re nearly there|Attach 만 to the last landmark on your route. 다 왔어요 literally says you’ve arrived, but here it means you’re nearly there.
+tunnel|저 터널만 지나면 다 왔어요.|We’re nearly there. Just through that tunnel.
+intersection|저 사거리만 지나면 다 왔어요.|We’re nearly there. Just past that intersection.
+roundabout|저 회전교차로만 지나면 다 왔어요.|We’re nearly there. Just past that roundabout.
+footbridge|저 육교만 지나면 다 왔어요.|We’re nearly there. Just past that footbridge.
+petrol station|저 주유소만 지나면 다 왔어요.|We’re nearly there. Just past that petrol station.
+#k-car|Ask for an extra check|Add 도 to a car part to include it in the check. 점검해 주실 수 있나요? is a polite request at a garage.
+tyre|타이어도 점검해 주실 수 있나요?|Could you check the tyres too?
+headlight|전조등도 점검해 주실 수 있나요?|Could you check the headlights too?
+wipers|와이퍼도 점검해 주실 수 있나요?|Could you check the wipers too?
+brake pedal|브레이크 페달도 점검해 주실 수 있나요?|Could you check the brake pedal too?
+side mirror|사이드미러도 점검해 주실 수 있나요?|Could you check the side mirrors too?
+#k-airport|Explain what you’re looking for|찾고 있는데요 leaves room for the other person to offer help. Use 을 after a final consonant and 를 after a vowel.
+check-in counter|체크인 카운터를 찾고 있는데요.|I’m looking for the check-in counter.
+departure gate|탑승구를 찾고 있는데요.|I’m looking for the boarding gate.
+baggage trolley|수하물 카트를 찾고 있는데요.|I’m looking for a luggage trolley.
+airport shuttle|공항 셔틀버스를 찾고 있는데요.|I’m looking for the airport shuttle.
+boarding pass|탑승권을 찾고 있는데요.|I’m looking for my boarding pass.
+#k-places|Ask what’s nearby|이 근처에 means “around here”. Use 이 after a final consonant or 가 after a vowel before 있나요?
+bank|이 근처에 은행이 있나요?|Is there a bank around here?
+post office|이 근처에 우체국이 있나요?|Is there a post office around here?
+dry cleaner|이 근처에 세탁소가 있나요?|Is there a dry cleaner’s around here?
+bookshop|이 근처에 서점이 있나요?|Is there a bookshop around here?
+supermarket|이 근처에 마트가 있나요?|Is there a supermarket around here?
+#k-pay|Check nothing got left behind|챙기셨어요? checks whether someone remembered to take something. Add 도 to ask about one more thing.
+receipt|영수증도 챙기셨어요?|Did you remember to take the receipt too?
+change|거스름돈도 챙기셨어요?|Did you remember to take your change too?
+shopping bag|봉투도 챙기셨어요?|Did you remember to take the bag too?
+discount coupon|할인 쿠폰도 챙기셨어요?|Did you remember to take the discount coupon too?
+coins|동전도 챙기셨어요?|Did you remember to take the coins too?
+#k-post|Ask about packing supplies|The small 도 after the item adds “too”. 여기서 살 수 있어요? asks if it’s available to buy here.
+cardboard box|상자도 여기서 살 수 있어요?|Can I buy a box here too?
+envelope|편지 봉투도 여기서 살 수 있어요?|Can I buy an envelope here too?
+stamp|우표도 여기서 살 수 있어요?|Can I buy stamps here too?
+packing tape|박스 테이프도 여기서 살 수 있어요?|Can I buy packing tape here too?
+bubble wrap|뽁뽁이도 여기서 살 수 있어요?|Can I buy bubble wrap here too?
+#k-hotel|Check what’s in the room|Start with 방에 to narrow the question to the room. The ending 있나요? is useful when checking before you book.
+bathrobe|방에 목욕 가운이 있나요?|Is there a bathrobe in the room?
+slippers|방에 슬리퍼가 있나요?|Are there slippers in the room?
+safe|방에 금고가 있나요?|Is there a safe in the room?
+mini fridge|방에 소형 냉장고가 있나요?|Is there a mini fridge in the room?
+luggage rack|방에 짐 받침대가 있나요?|Is there a luggage rack in the room?
+#k-apartment|Ask to take a look|Use 보여 주실 수 있을까요? when asking someone to show you something. 좀 makes the request a little softer.
+front entrance|현관 좀 보여 주실 수 있을까요?|Could you show me the entrance?
+shoe cabinet|신발장 좀 보여 주실 수 있을까요?|Could you show me the shoe cabinet?
+balcony|베란다 좀 보여 주실 수 있을까요?|Could you show me the balcony?
+floor plan|평면도 좀 보여 주실 수 있을까요?|Could you show me the floor plan?
+contract|계약서 좀 보여 주실 수 있을까요?|Could you show me the contract?
+#k-utilities|Report something switching off|갑자기 means “all of a sudden”. 꺼졌어요 tells the other person the device was on and then went off.
+air conditioner|에어컨이 갑자기 꺼졌어요.|The air conditioner suddenly switched off.
+fan|선풍기가 갑자기 꺼졌어요.|The fan suddenly switched off.
+air purifier|공기청정기가 갑자기 꺼졌어요.|The air purifier suddenly switched off.
+humidifier|가습기가 갑자기 꺼졌어요.|The humidifier suddenly switched off.
+boiler|보일러가 갑자기 꺼졌어요.|The boiler suddenly switched off.
+#k-tools|Borrow a tool from a neighbour|혹시 means “by any chance”. 잠깐 lets your neighbour know you’ll only need the tool for a moment.
+hammer|혹시 망치 잠깐 빌릴 수 있을까요?|Could I borrow a hammer for a moment?
+screwdriver|혹시 드라이버 잠깐 빌릴 수 있을까요?|Could I borrow a screwdriver for a moment?
+pliers|혹시 펜치 잠깐 빌릴 수 있을까요?|Could I borrow some pliers for a moment?
+tape measure|혹시 줄자 잠깐 빌릴 수 있을까요?|Could I borrow a tape measure for a moment?
+ladder|혹시 사다리 잠깐 빌릴 수 있을까요?|Could I borrow a ladder for a moment?
+#k-laundry|Ask someone to pick something up|오는 길에 means “on your way here”. 사다 줄래요? asks someone to buy something and bring it back.
+laundry detergent|오는 길에 세탁 세제 좀 사다 줄래요?|Could you pick up laundry detergent on your way here?
+fabric softener|오는 길에 섬유 유연제 좀 사다 줄래요?|Could you pick up fabric softener on your way here?
+washing-up liquid|오는 길에 주방 세제 좀 사다 줄래요?|Could you pick up washing-up liquid on your way here?
+sponge|오는 길에 수세미 좀 사다 줄래요?|Could you pick up a washing-up sponge on your way here?
+rubber gloves|오는 길에 고무장갑 좀 사다 줄래요?|Could you pick up rubber gloves on your way here?
+#k-recycle|Ask what to separate|따로 means “separately”. Add 은 or 는 to single out the item you’re asking about.
+plastic bottle|페트병은 따로 버려야 해요?|Do I need to throw plastic bottles away separately?
+glass bottle|유리병은 따로 버려야 해요?|Do I need to throw glass bottles away separately?
+carton|종이팩은 따로 버려야 해요?|Do I need to throw cartons away separately?
+bottle cap|병뚜껑은 따로 버려야 해요?|Do I need to throw bottle caps away separately?
+newspaper|신문지는 따로 버려야 해요?|Do I need to throw newspapers away separately?
+#k-rooms|Try a new layout|Point and say 이쪽으로 for “over here”. 옮겨 볼까요? suggests moving something to see how it looks.
+dining table|식탁을 이쪽으로 옮겨 볼까요?|Shall we try moving the dining table over here?
+desk|책상을 이쪽으로 옮겨 볼까요?|Shall we try moving the desk over here?
+chest of drawers|서랍장을 이쪽으로 옮겨 볼까요?|Shall we try moving the chest of drawers over here?
+bedside table|협탁을 이쪽으로 옮겨 볼까요?|Shall we try moving the bedside table over here?
+rug|러그를 이쪽으로 옮겨 볼까요?|Shall we try moving the rug over here?
+#k-cooking|Check if someone’s finished|Put the utensil first and ask 다 쓰셨어요? Use 는 after a vowel or 은 after a final consonant.
+ladle|국자는 다 쓰셨어요?|Are you done with the ladle?
+spatula|뒤집개는 다 쓰셨어요?|Are you done with the spatula?
+tongs|집게는 다 쓰셨어요?|Are you done with the tongs?
+peeler|감자칼은 다 쓰셨어요?|Are you done with the peeler?
+grater|강판은 다 쓰셨어요?|Are you done with the grater?
+#k-dining|Ask for one more|Put 하나 더 after the item you need. 주실래요? turns it into a friendly request.
+menu|메뉴판 하나 더 주실래요?|Could we have another menu?
+wet wipe|물티슈 하나 더 주실래요?|Could we have another wet wipe?
+water jug|물통 하나 더 주실래요?|Could we have another water jug?
+serving tray|쟁반 하나 더 주실래요?|Could we have another tray?
+takeaway box|포장 용기 하나 더 주실래요?|Could we have another takeaway box?
+#k-soups|Suggest lunch|Open with 오늘 점심은 to bring up lunch. After the dish, 어때요? invites the other person’s opinion.
+kimchi stew|오늘 점심은 김치찌개 어때요?|How about kimchi stew for lunch today?
+soft tofu stew|오늘 점심은 순두부찌개 어때요?|How about soft tofu stew for lunch today?
+ginseng chicken soup|오늘 점심은 삼계탕 어때요?|How about ginseng chicken soup for lunch today?
+cold buckwheat noodles|오늘 점심은 냉면 어때요?|How about cold noodles for lunch today?
+black bean noodles|오늘 점심은 짜장면 어때요?|How about black bean noodles for lunch today?
+#k-snacks|Try another snack together|Add 도 for “too”. 하나 먹어 볼까요? suggests trying one together.
+fish-shaped pastry|붕어빵도 하나 먹어 볼까요?|Shall we try a fish-shaped pastry too?
+Korean corn dog|핫도그도 하나 먹어 볼까요?|Shall we try a Korean corn dog too?
+steamed bun|찐빵도 하나 먹어 볼까요?|Shall we try a steamed bun too?
+roasted sweet potato|군고구마도 하나 먹어 볼까요?|Shall we try a roasted sweet potato too?
+walnut cake|호두과자도 하나 먹어 볼까요?|Shall we try a walnut cake too?
+#k-sauces|Get sauce on the side|Use 은 after a final consonant or 는 after a vowel to single out the sauce. 따로 means separately.
+soy sauce|간장은 따로 주시겠어요?|Could I have the soy sauce on the side?
+red chilli paste|고추장은 따로 주시겠어요?|Could I have the red chilli paste on the side?
+ketchup|케첩은 따로 주시겠어요?|Could I have the ketchup on the side?
+mayonnaise|마요네즈는 따로 주시겠어요?|Could I have the mayonnaise on the side?
+mustard|겨자는 따로 주시겠어요?|Could I have the mustard on the side?
+#k-produce|Check what’s fresh|Before 싱싱해요? add 이 if the name ends in a consonant or 가 if it ends in a vowel.
+napa cabbage|오늘 배추가 싱싱해요?|Is the napa cabbage fresh today?
+bean sprouts|오늘 콩나물이 싱싱해요?|Are the bean sprouts fresh today?
+spinach|오늘 시금치가 싱싱해요?|Is the spinach fresh today?
+perilla leaves|오늘 깻잎이 싱싱해요?|Are the perilla leaves fresh today?
+garlic chives|오늘 부추가 싱싱해요?|Are the garlic chives fresh today?
+#k-sea|Ask the fishmonger for help|손질해 주시나요? checks if the seller will clean or trim your seafood. Attach 도 to ask about one more item.
+squid|오징어도 손질해 주시나요?|Could you clean the squid for me too?
+crab|게도 손질해 주시나요?|Could you clean the crab for me too?
+abalone|전복도 손질해 주시나요?|Could you clean the abalone for me too?
+mackerel|고등어도 손질해 주시나요?|Could you clean the mackerel for me too?
+hairtail|갈치도 손질해 주시나요?|Could you clean the hairtail for me too?
+#k-drinks|Choose your drink|To say what you’ll have, use 로 after a vowel or ㄹ and 으로 after other final consonants. Finish with 할게요.
+water|저는 물로 할게요.|I’ll have water.
+sparkling water|저는 탄산수로 할게요.|I’ll have sparkling water.
+black tea|저는 홍차로 할게요.|I’ll have black tea.
+rice punch|저는 식혜로 할게요.|I’ll have rice punch.
+wine|저는 와인으로 할게요.|I’ll have wine.
+#k-bakery|Catch the next batch|If the tray is empty, ask 몇 시에 다시 나와요? The word 다시 tells the baker you mean the next batch.
+baguette|바게트는 몇 시에 다시 나와요?|When will the next batch of baguettes be ready?
+bread roll|모닝빵은 몇 시에 다시 나와요?|When will the next batch of bread rolls be ready?
+bagel|베이글은 몇 시에 다시 나와요?|When will the next batch of bagels be ready?
+red bean bun|단팥빵은 몇 시에 다시 나와요?|When will the next batch of red bean buns be ready?
+doughnut|도넛은 몇 시에 다시 나와요?|When will the next batch of doughnuts be ready?
+#k-family|Say who came along|For “with”, add 랑 after a vowel or 이랑 after a final consonant. Put the destination before 갔어요.
+parents|주말에 부모님이랑 시장에 갔어요.|I went to the market with my parents at the weekend.
+mother|주말에 엄마랑 시장에 갔어요.|I went to the market with my mum at the weekend.
+father|주말에 아빠랑 시장에 갔어요.|I went to the market with my dad at the weekend.
+grandmother|주말에 할머니랑 시장에 갔어요.|I went to the market with my grandmother at the weekend.
+friends|주말에 친구들이랑 시장에 갔어요.|I went to the market with my friends at the weekend.
+#k-jobs|Tell someone what a friend does|After 제 친구는, name the job. End with 예요 after a vowel or 이에요 after a final consonant.
+nurse|제 친구는 간호사예요.|My friend is a nurse.
+teacher|제 친구는 선생님이에요.|My friend is a teacher.
+chef|제 친구는 요리사예요.|My friend is a chef.
+barista|제 친구는 바리스타예요.|My friend is a barista.
+firefighter|제 친구는 소방관이에요.|My friend is a firefighter.
+#k-office|Tell a colleague where to look|Put the landmark before 옆에 있어요. Here the photocopier is the landmark, so the item comes first.
+document|서류는 복사기 옆에 있어요.|The document is next to the photocopier.
+folder|서류철은 복사기 옆에 있어요.|The folder is next to the photocopier.
+ink pad|인주는 복사기 옆에 있어요.|The ink pad is next to the photocopier.
+shredder|문서 세단기는 복사기 옆에 있어요.|The shredder is next to the photocopier.
+water dispenser|냉온수기는 복사기 옆에 있어요.|The water dispenser is next to the photocopier.
+#k-tech|Borrow a device|잠깐 means “for a moment”. 빌려도 될까요? asks if you can borrow something.
+tablet computer|태블릿 잠깐 빌려도 될까요?|Could I borrow your tablet for a moment?
+USB stick|USB 메모리 잠깐 빌려도 될까요?|Could I borrow your USB stick for a moment?
+charging cable|충전 케이블 잠깐 빌려도 될까요?|Could I borrow your charging cable for a moment?
+power bank|보조 배터리 잠깐 빌려도 될까요?|Could I borrow your power bank for a moment?
+microphone|마이크 잠깐 빌려도 될까요?|Could I borrow your microphone for a moment?
+#k-school|Check what to pack|Add 도 to the next thing on your list. 가져가야 해요? asks whether you need to take it along.
+textbook|내일 교과서도 가져가야 해요?|Do I need to take my textbook tomorrow too?
+dictionary|내일 사전도 가져가야 해요?|Do I need to take my dictionary tomorrow too?
+pencil case|내일 필통도 가져가야 해요?|Do I need to take my pencil case tomorrow too?
+highlighter|내일 형광펜도 가져가야 해요?|Do I need to take a highlighter tomorrow too?
+calculator|내일 계산기도 가져가야 해요?|Do I need to take a calculator tomorrow too?
+#k-gym|Pick a first exercise|Attach 부터 to the exercise you want to start with. 할까요? invites your workout partner to decide with you.
+skipping rope|오늘은 줄넘기부터 할까요?|Shall we start with skipping today?
+stretching|오늘은 스트레칭부터 할까요?|Shall we start with stretching today?
+squat|오늘은 스쿼트부터 할까요?|Shall we start with squats today?
+push-up|오늘은 팔굽혀펴기부터 할까요?|Shall we start with push-ups today?
+yoga|오늘은 요가부터 할까요?|Shall we start with yoga today?
+#k-sports|Talk about a new interest|Put 에 after the sport. 관심이 생겼어요 tells a friend you’ve started to take an interest in it.
+baseball|요즘 야구에 관심이 생겼어요.|I’ve been getting into baseball lately.
+volleyball|요즘 배구에 관심이 생겼어요.|I’ve been getting into volleyball lately.
+table tennis|요즘 탁구에 관심이 생겼어요.|I’ve been getting into table tennis lately.
+snowboarding|요즘 스노보드에 관심이 생겼어요.|I’ve been getting into snowboarding lately.
+boxing|요즘 복싱에 관심이 생겼어요.|I’ve been getting into boxing lately.
+#k-music|Talk about an instrument|Put the instrument before 배워 보고 싶어요 to say you’d like to give learning it a try.
+drums|저도 드럼 배워 보고 싶어요.|I’d like to try learning the drums too.
+violin|저도 바이올린 배워 보고 싶어요.|I’d like to try learning the violin too.
+flute|저도 플루트 배워 보고 싶어요.|I’d like to try learning the flute too.
+saxophone|저도 색소폰 배워 보고 싶어요.|I’d like to try learning the saxophone too.
+trumpet|저도 트럼펫 배워 보고 싶어요.|I’d like to try learning the trumpet too.
+#k-beach|Check the view|Add 도 to ask whether you can see that too. 여기서 means “from here”.
+sea|여기서 바다도 보여요?|Can you see the sea from here too?
+beach|여기서 해변도 보여요?|Can you see the beach from here too?
+island|여기서 섬도 보여요?|Can you see the island from here too?
+lighthouse|여기서 등대도 보여요?|Can you see the lighthouse from here too?
+harbour|여기서 항구도 보여요?|Can you see the harbour from here too?
+#k-trail|Check the camping gear|챙겼어요? checks whether someone remembered to pack something. Add 는 after a vowel or 은 after a final consonant.
+tent|텐트는 챙겼어요?|Did you pack the tent?
+sleeping bag|침낭은 챙겼어요?|Did you pack the sleeping bag?
+camping stove|캠핑 버너는 챙겼어요?|Did you pack the camping stove?
+lantern|랜턴은 챙겼어요?|Did you pack the lantern?
+mosquito repellent|모기 기피제는 챙겼어요?|Did you pack the mosquito repellent?
+#k-festivals|Offer to bring something|Start with 제가 to volunteer. 가져갈게요 means you’ll bring it along to the event.
+birthday cake|제가 생일 케이크 가져갈게요.|I’ll bring the birthday cake.
+candle|제가 초 가져갈게요.|I’ll bring the candles.
+present|제가 선물 가져갈게요.|I’ll bring the present.
+balloon|제가 풍선 가져갈게요.|I’ll bring the balloons.
+bouquet|제가 꽃다발 가져갈게요.|I’ll bring the bouquet.
+#k-feel|Check in with a friend|Keep 지금 좀 and let your voice rise at the end to turn a feeling into a gentle question.
+tired|지금 좀 피곤해요?|Are you a bit tired right now?
+sleepy|지금 좀 졸려요?|Are you a bit sleepy right now?
+hungry|지금 좀 배고파요?|Are you a bit hungry right now?
+thirsty|지금 좀 목말라요?|Are you a bit thirsty right now?
+scared|지금 좀 무서워요?|Are you a bit scared right now?
+#k-routine|Ask about someone’s day|평일에는 narrows the question to weekdays. Put the activity straight after 몇 시에 to ask what time it happens.
+get up|평일에는 몇 시에 일어나요?|What time do you get up on weekdays?
+eat breakfast|평일에는 몇 시에 아침을 먹어요?|What time do you have breakfast on weekdays?
+go to work|평일에는 몇 시에 출근해요?|What time do you go to work on weekdays?
+have lunch|평일에는 몇 시에 점심을 먹어요?|What time do you have lunch on weekdays?
+finish work|평일에는 몇 시에 퇴근해요?|What time do you finish work on weekdays?
+#k-actions|Show how it’s done|이렇게 means “like this”. Point or demonstrate as you say it, then finish with the action.
+open|이렇게 열어요.|Open it like this.
+close|이렇게 닫아요.|Close it like this.
+push|이렇게 밀어요.|Push it like this.
+pull|이렇게 당겨요.|Pull it like this.
+lift up|이렇게 들어 올려요.|Lift it up like this.
+#k-direction|Choose where to meet|Use the station as your landmark. Put the position after 역 and add 에서 to mark the meeting spot.
+inside|역 안에서 만날까요?|Shall we meet inside the station?
+outside|역 밖에서 만날까요?|Shall we meet outside the station?
+in front|역 앞에서 만날까요?|Shall we meet in front of the station?
+behind|역 뒤에서 만날까요?|Shall we meet behind the station?
+next to|역 옆에서 만날까요?|Shall we meet next to the station?
+#k-contrast|Compare two items|Point to the one in your hand for 이게. Point to the other one for 저거보다, then say how they differ.
+big|이게 저거보다 더 커요.|This one’s bigger than that one.
+small|이게 저거보다 더 작아요.|This one’s smaller than that one.
+long|이게 저거보다 더 길어요.|This one’s longer than that one.
+heavy|이게 저거보다 더 무거워요.|This one’s heavier than that one.
+light in weight|이게 저거보다 더 가벼워요.|This one’s lighter than that one.
+#k-colours|Ask about another colour|Point at the item and say 이거. Attach 도 to the colour to ask if they have that one too.
+red|이거 빨간색도 있나요?|Does this come in red too?
+green|이거 초록색도 있나요?|Does this come in green too?
+blue|이거 파란색도 있나요?|Does this come in blue too?
+black|이거 검은색도 있나요?|Does this come in black too?
+navy blue|이거 남색도 있나요?|Does this come in navy too?
+#k-clinic|Ask what’s available|혹시 makes this an “any chance” question. Use 도 after the item to ask if it’s available too.
+waiting room|혹시 여기에 대기실도 있나요?|Is there a waiting room here too?
+blood pressure monitor|혹시 여기에 혈압계도 있나요?|Is there a blood pressure monitor here too?
+first aid kit|혹시 여기에 구급상자도 있나요?|Is there a first aid kit here too?
+ice pack|혹시 여기에 아이스팩도 있나요?|Are there ice packs here too?
+splint|혹시 여기에 부목도 있나요?|Do you have splints here too?
+#k-pain|Describe pain after a fall|넘어져서 explains what happened first. Use 이 before 아파요 after a final consonant and 가 after a vowel.
+ankle|넘어져서 발목이 아파요.|My ankle hurts after a fall.
+wrist|넘어져서 손목이 아파요.|My wrist hurts after a fall.
+elbow|넘어져서 팔꿈치가 아파요.|My elbow hurts after a fall.
+lower back|넘어져서 허리가 아파요.|My lower back hurts after a fall.
+chin|넘어져서 턱이 아파요.|My chin hurts after a fall.
+#k-salon|Check a price|Point at the product and ask 이 … 얼마예요? You can leave out the name entirely and say 이거 얼마예요?
+hair dye|이 염색약 얼마예요?|How much is this hair dye?
+hairbrush|이 헤어브러시 얼마예요?|How much is this hairbrush?
+razor|이 면도기 얼마예요?|How much is this razor?
+moisturiser|이 보습 크림 얼마예요?|How much is this moisturiser?
+sunscreen|이 선크림 얼마예요?|How much is this sunscreen?
+#k-fashion|Ask for a different colour|Name the item first. 다른 색 means “another colour” and the 도 in 색도 asks if there’s another option too.
+hoodie|이 후드티 다른 색도 있어요?|Does this hoodie come in another colour?
+cardigan|이 카디건 다른 색도 있어요?|Does this cardigan come in another colour?
+tie|이 넥타이 다른 색도 있어요?|Does this tie come in another colour?
+sandals|이 샌들 다른 색도 있어요?|Do these sandals come in another colour?
+handbag|이 핸드백 다른 색도 있어요?|Does this handbag come in another colour?
