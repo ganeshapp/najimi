@@ -11,11 +11,11 @@ Whose code is it?|Buy fruit, understand a price and handle a phone payment that 
 来一斤，再来一瓶水。|Half a kilo, and a bottle of water too.|Order half a kilo and add one bottle of water.|一瓶水|one bottle of water|Put the bottle between one and water.|Lái yì jīn, zài lái yì píng shuǐ.|yì píng shuǐ
 一共十块。|Ten yuan altogether.|Give the total as ten.|一共|altogether|Use the same beginning as the breakfast bill.|Yígòng shí kuài.|yígòng
 我扫你还是你扫我？|Do I scan you or do you scan me?|Find out who should scan whose code.|还是|or, in a question|Say both possibilities with or between them. No extra question sound needed.|Wǒ sǎo nǐ háishi nǐ sǎo wǒ?|háishi
-我扫你。|I'll scan you.|Volunteer to do the scanning.|扫|scan|The action has a low tone. Give the last word room too.|Wǒ sǎo nǐ.|sǎo
+我扫你。|I'll scan you.|Volunteer to do the scanning.|扫|scan|Scan is low on its own. Hear it rise before you, just like the start of hello.|Wǒ sǎo nǐ.|sǎo
 好，这是付款码。|Okay, here's my payment code.|Show your payment code.|付款码|payment code|Listen for the low sound for code at the end.|Hǎo, zhè shì fùkuǎnmǎ.|fùkuǎnmǎ
 # A quiet scanner|There's no beep. The shopkeeper looks at her screen while you check yours.|…了吗？ · 还没…|Put the two light sounds for yet at the end of a question about a finished action. For a negative answer, put not yet before the action itself.|Does the customer need to pay twice?|No. The payment finally arrives while they're checking.|Give the other person a second to check before doing anything again.|h,g
 付好了吗？|Did the payment go through?|Check whether the payment is complete.|付好了|finished paying|The sound for good can mark an action as finished.|Fù hǎo le ma?|fù hǎo le
-还没收到。|I haven't received it yet.|Say it hasn't come through yet.|收到|receive|The final falling sound suggests it reached you.|Hái méi shōudào.|shōudào
+还没收到。|I haven't received it yet.|Say it hasn't come through yet.|收到|receive|Remember saying not yet at breakfast? Listen for those two rises before the word for receive.|Hái méi shōudào.|shōudào
 要再付一次吗？|Should I pay again?|Ask whether to pay again.|一次|once|Put again before pay and once after it.|Yào zài fù yí cì ma?|yí cì
 等一下，我看看。|Wait a moment. Let me check.|Ask for a moment to check.|看看|take a look|Repeat look with a lighter second sound for a quick check.|Děng yíxià, wǒ kànkan.|kànkan
 现在呢？|How about now?|Ask whether anything has changed now.|现在|now|The question you handed back in the office works with time too.|Xiànzài ne?|xiànzài

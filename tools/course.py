@@ -2,7 +2,8 @@
 
 import json, random
 from voices import ROOT, WORK, ADVANCED, CURRENT, READINGS
-from pack import read, write, PACKS, validate_archive
+import sys
+from pack import archive_name, read, write, PACKS, validate_archive
 from catalog import info
 from master import direct
 
@@ -65,7 +66,7 @@ def unit(t, n):
     data = read(file)
     p = data["pack"]
     c = p["course"]
-    validate_archive(p, PACKS / (lid + "-r1.zip"))
+    validate_archive(p, PACKS / archive_name(lid))
     current = info(t, n, direct(t, n)[0])[1]
     assert c == current, "Stale recording " + lid
     return dict(
@@ -109,6 +110,8 @@ def publish(lessons):
         "*A little more at home, every day.*",
         "",
         "Eight courses, 240 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.",
+        "",
+        "Shanghai Level 1 has new Mandarin voices and more space between speakers. Use Najimi 1.3 or later for these ZIPs. [First-edition audio for older versions](https://github.com/ganeshapp/najimi-assets/releases/tag/najimi-v1).",
         "",
         "The [catalog](catalog.json) lists file sizes, checksums and earlier lessons to revisit. Korean Level 1 uses the original [Life in Korea V3 recordings](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v3).",
         "",
@@ -164,12 +167,30 @@ def main():
     # Published archives are immutable. Keep their metadata even when the
     # original studio takes have been removed from this machine.
     index = ROOT / "assets/course.json"
-    lessons = [l for l in read(index) if l["track"] not in CURRENT]
-    assert [l["id"] for l in lessons] == [
-        f"{t}-{n:02}" for t in ("zh1", "v3", "ko2", *ADVANCED) for n in range(1, 31)
+    prior = read(index)
+    assert [l["id"] for l in prior] == [
+        f"{t}-{n:02}" for t in ("zh1", "v3", "ko2", *ADVANCED, *CURRENT) for n in range(1, 31)
     ]
-    for t in CURRENT:
-        lessons.extend(unit(t, n) for n in range(1, 31))
+    tracks = ("zh1",) if "--mandarin" in sys.argv else CURRENT
+    lessons = []
+    for old in prior:
+        if old["track"] not in tracks:
+            lessons.append(old)
+            continue
+        updated = unit(old["track"], old["number"])
+        if old["track"] == "zh1":
+            assert updated["revision"] == 2 and old["revision"] in (1, 2)
+            clocks = (
+                old.get("previousChapterMs")
+                if old["revision"] == 2
+                else {row["id"]: row["startMs"] for row in old["chapters"]}
+            )
+            assert set(clocks) == {row["id"] for row in updated["chapters"]}
+            assert [(r["id"], r["ko"]) for r in updated["references"]] == [
+                (r["id"], r["ko"]) for r in old["references"]
+            ]
+            updated["previousChapterMs"] = clocks
+        lessons.append(updated)
     seen = set()
     for c in lessons:
         assert c["id"] not in seen and set(c["previous"]) <= seen, c["id"]

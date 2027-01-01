@@ -4,6 +4,8 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import hashlib, json, os, re, sys, subprocess, time, traceback
 
+from mandarin import role_for_word, say_zh, guide_pronunciation
+
 ADVANCED = ("ko3", "ko4", "ko5")
 CURRENT = ("es1", "ja1")
 BEGINNER = ("zh1", *CURRENT)
@@ -87,6 +89,9 @@ def say(role, text, track=None):
         voice = 9
         speed, level = EN[role]
         assert text and not re.search("[가-힣一-鿿ぁ-ヿ]", text), text
+    elif track == "zh1":
+        assert re.search("[一-鿿]", text) and not re.search("[a-zA-Z0-9]", text), text
+        return say_zh(role, text)
     elif track in CURRENT:
         lang = track[:2]
         if lang == "es":
@@ -94,29 +99,27 @@ def say(role, text, track=None):
                 "[0-9가-힣一-鿿ぁ-ヿ]", text
             ), text
         else:
-            assert re.search("[一-鿿ぁ-ヿ]", text) and not re.search("[가-힣a-zA-Z0-9]", text), text
+            assert re.search("[一-鿿ぁ-ヿ]", text) and not re.search(
+                "[가-힣a-zA-Z0-9]", text
+            ), text
         voice = {"f": 0, "m": 5, "g": 3, "h": 7}["f" if role == "slow" else role.lower()]
         speed, level = (
-            (0.70, -18.9) if role == "slow" else (0.77, -19.1) if role.isupper() else (0.94, -19.7)
+            (0.70, -18.9)
+            if role == "slow"
+            else (0.77, -19.1) if role.isupper() else (0.94, -19.7)
         )
     else:
-        zh = bool(re.search("[一-鿿]", text))
-        assert zh or re.search("[가-힣]", text), text
-        assert not re.search("[a-zA-Z0-9]", text), text
-        lang = "zh" if zh else "ko"
-        voice = ({"f": 3, "m": 64, "g": 18, "h": 76} if zh else {"f": 0, "m": 5, "g": 3, "h": 7})[
-            "f" if role == "slow" else role.lower()
-        ]
+        assert re.search("[가-힣]", text) and not re.search("[a-zA-Z0-9一-鿿]", text), text
+        lang = "ko"
+        voice = {"f": 0, "m": 5, "g": 3, "h": 7}["f" if role == "slow" else role.lower()]
         speed, level = (
-            ((0.73 if zh else 0.70), -18.9)
+            (0.70, -18.9)
             if role == "slow"
-            else (
-                ((0.80 if zh else 0.75), -19.1)
-                if role.isupper()
-                else ((0.98 if zh else 0.96), -19.7)
-            )
+            else (0.75, -19.1) if role.isupper() else (0.96, -19.7)
         )
     spoken = pronunciation(text) if lang == "ja" else text
+    if lang == "en" and track == "zh1":
+        spoken = guide_pronunciation(text)
     key = hashlib.sha256(f"njm1|{voice}|{lang}|{speed:.2f}|{spoken}".encode()).hexdigest()[:24]
     return dict(
         key=key,
@@ -209,9 +212,9 @@ def story(track, n):
 
 def inventory(track, n):
     m, acts, chains, b = story(track, n)
-    yield say("host", m[2])
-    yield say("soft", m[3])
-    yield say("soft", m[4])
+    yield say("host", m[2], track)
+    yield say("soft", m[3], track)
+    yield say("soft", m[4], track)
     for a in acts:
         for key, voice in [
             ("scene", "host"),
@@ -219,14 +222,14 @@ def inventory(track, n):
             ("solution", "soft"),
             ("tip", "aside"),
         ]:
-            yield say(voice, a[key])
+            yield say(voice, a[key], track)
         for k, s in enumerate(parts(a["note"])):
-            yield say("soft" if k == 0 else "host", s)
+            yield say("soft" if k == 0 else "host", s, track)
         for i, r in enumerate(a["rows"]):
             for role, t in [
                 (r["voice"], r["ko"]),
                 (r["voice"].upper(), r["ko"]),
-                ("slow", punct(r["word"])),
+                (role_for_word(track, r["voice"]), punct(r["word"])),
                 ("mark", punct(r["gloss"])),
                 ("host", r["en"]),
                 ("ask", r["prompt"]),
@@ -235,7 +238,7 @@ def inventory(track, n):
                 yield say(role, t, track)
             for ko, en in chains.get(r["id"], []):
                 yield say(r["voice"].upper(), ko, track)
-                yield say("mark", punct(en))
+                yield say("mark", punct(en), track)
     for role, t in [
         ("ask", b["prompt"]),
         ("f", b["ko"]),
@@ -252,6 +255,8 @@ def render(items, name):
     )
     if not items:
         return
+    if any(e["lang"] == "zh" for e in items):
+        raise ValueError("Record Mandarin with record_mandarin.py and master the takes first.")
     count = min(int(os.getenv("NAJIMI_WORKERS", "4")), len(items))
     groups = [[] for _ in range(count)]
     for lang in ["en", "ko", "zh", "es", "ja"]:
@@ -298,7 +303,7 @@ if __name__ == "__main__":
                 time.sleep(5)
             items = list(inventory(t, int(n)))
             # Bring back earlier takes even after local recording caches were cleared.
-            if t in (*ADVANCED, *CURRENT):
+            if t in (*ADVANCED, *BEGINNER):
                 items.extend(compose(t, int(n), 15))
             render(items, key)
             cues = WORK / "cues.json"

@@ -1,6 +1,7 @@
 """Build reference cards and player metadata directly from the recording script."""
 
 import json
+from mandarin import role_for_word
 from voices import ROOT, story, punct, say
 from script import study
 from master import ms
@@ -133,11 +134,16 @@ def info(track, n, events):
         sentence["parts"].append(wordid)
         refs.append(
             card(
-                wordid, "word", r["word"], r["gloss"], note=r["coach"], prior=r.get("reviewLesson")
+                wordid,
+                "word",
+                r["word"],
+                r["gloss"],
+                note=r["coach"],
+                prior=r.get("reviewLesson"),
             )
         )
         refs[-1].update(py=r["wpy"], parent=sid)
-        audio[wordid] = say("slow", punct(r["word"]), track)
+        audio[wordid] = say(role_for_word(track, r["voice"]), punct(r["word"]), track)
         for k, (ko, en) in enumerate(builds.get(sid, [])):
             sub = f"{sid}-part-{k+1}"
             refs.append(card(sub, "word", ko, en, note="Build up to " + r["ko"]))

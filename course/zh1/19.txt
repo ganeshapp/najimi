@@ -2,7 +2,7 @@ A flat near the metro|Describe the home you're looking for, ask about rent and c
 # Room for a drawing board|It's Sunday. Lin Yue's sister is looking along metro line two. One flat faces a busy road.|离…近 · 有点…|Put the landmark after the word for distance from. Then say close or far. To describe a home near something, put that whole idea before the word for home.|Does she want two bedrooms?|No. One bedroom is enough. It's a big window she needs.|When a room feels wrong, a little before the problem leaves room for another suggestion.|g,m
 我想找离地铁近的房子。|I'd like a place near the metro.|Ask for a home close to the metro.|离地铁近|close to the metro|The description comes before the home, even when it has several words.|Wǒ xiǎng zhǎo lí dìtiě jìn de fángzi.|lí dìtiě jìn
 要几室几厅？|How many bedrooms and living rooms?|Ask about the layout.|几室几厅|how many bedrooms and living rooms|The two question words expect two different numbers.|Yào jǐ shì jǐ tīng?|jǐ shì jǐ tīng
-一室一厅就够了。|One bedroom and one living room are enough.|Say one of each will do.|一室一厅|one bedroom and one living room|One changes tone before each room. Listen to the difference.|Yí shì yì tīng jiù gòu le.|yí shì yì tīng
+一室一厅就够了。|One bedroom and one living room are enough.|Say one of each will do.|一室一厅|one bedroom and one living room|Listen to how one rises before bedroom and falls before living room.|Yí shì yì tīng jiù gòu le.|yí shì yì tīng
 这套窗户很大。|This flat has big windows.|Point out the size of the windows.|窗户|window|The word right after this counts a whole flat.|Zhè tào chuānghu hěn dà.|chuānghu
 能开一下窗吗？|Could you open the window for a moment?|Ask the agent to open a window.|开一下窗|open a window briefly|The moment goes between open and window.|Néng kāi yíxià chuāng ma?|kāi yíxià chuāng
 可以，外面有点吵。|Sure. It's a little noisy outside.|Agree and mention the street noise.|有点吵|a little noisy|That low last sound is the problem. Now she can hear it herself.|Kěyǐ, wàimian yǒudiǎn chǎo.|yǒudiǎn chǎo
@@ -17,7 +17,7 @@ A flat near the metro|Describe the home you're looking for, ask about rent and c
 房租包不包物业费？|Does rent include the management fee?|Check whether the building fee is included.|物业费|property management fee|It's the building office from the leak, now followed by fee.|Fángzū bāo bu bāo wùyèfèi?|wùyèfèi
 包的，水电费另算。|Yes. Water and electricity are extra.|Confirm the fee and explain utilities are separate.|另算|charged separately|A short phrase at the end can change the cost.|Bāo de, shuǐdiànfèi lìng suàn.|lìng suàn
 你打算租吗？|Are you planning to rent it?|Ask what she's thinking of doing.|打算|plan to|This goes before the action you're considering.|Nǐ dǎsuàn zū ma?|dǎsuàn
-还得量一下。|I still need to measure.|Say you need to measure first.|量一下|take a measurement|The middle sound for need dips low. Measure then rises.|Hái děi liáng yíxià.|liáng yíxià
+还得量一下。|I still need to measure.|Say you need to measure first.|量一下|take a measurement|Listen for the low tone on need, then the rise on measure.|Hái děi liáng yíxià.|liáng yíxià
 看能不能放下画桌？|To see if the drawing table fits?|Guess what she's measuring for.|画桌|drawing table|The first part names the activity, the second part the furniture.|Kàn néng bu néng fàng xià huàzhuō?|huàzhuō
 嗯，放得下我就租。|Yes, if it fits I'll take it.|Make your decision depend on the table fitting.|放得下|it fits|The parcel wouldn't fit. A different light syllable in the middle gives you enough space.|Èn, fàng de xià wǒ jiù zū.|fàng de xià
 +s01|房子。|离地铁近的房子。|A home. / A home near the metro.

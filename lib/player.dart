@@ -62,6 +62,9 @@ class Player extends ChangeNotifier with WidgetsBindingObserver {
   double get downloadProgress => _store.progress;
 
   bool installed(Lesson lesson) => _store.installed(lesson);
+  bool hasAudio(Lesson lesson) => _store.hasAudio(lesson);
+  bool needsUpdate(Lesson lesson) => hasAudio(lesson) && !installed(lesson);
+  int storedBytes(Lesson lesson) => _store.storedBytes(lesson);
   bool downloading(Lesson lesson) => downloadId == lesson.id;
   bool activeFor(Lesson lesson, Mode selected) =>
       active && current?.id == lesson.id && mode == selected;
@@ -89,8 +92,16 @@ class Player extends ChangeNotifier with WidgetsBindingObserver {
   }
 
   Bookmark bookmark(Lesson lesson, [Mode selected = Mode.guided]) {
-    final saved = _saved[_key(lesson, selected)];
+    final key = _key(lesson, selected);
+    final saved = _saved[key];
     if (saved != null && saved.revision == lesson.revision) return saved;
+    if (saved != null &&
+        saved.revision + 1 == lesson.revision &&
+        lesson.previousChapterMs.isNotEmpty) {
+      // Until the first play writes a new native bookmark, the old one is
+      // still the source of truth. Map it once per launch, even when offline.
+      return _saved[key] = saved.retimed(lesson, selected);
+    }
     return Bookmark(
       durationMs:
           selected == Mode.guided
@@ -233,7 +244,9 @@ class Player extends ChangeNotifier with WidgetsBindingObserver {
       return false;
     }
     final lesson = _catalog[data['id']];
-    if (lesson == null) {
+    if (lesson == null ||
+        !installed(lesson) ||
+        (data['revision'] != null && data['revision'] != lesson.revision)) {
       if (active) {
         active = playing = false;
         _changed();

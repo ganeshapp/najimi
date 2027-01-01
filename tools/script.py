@@ -2,7 +2,18 @@
 
 import gzip, json, re
 from functools import lru_cache
-from voices import ADVANCED, BEGINNER, CURRENT, story, parts as note_parts, say, ROOT, WORK, punct
+from mandarin import role_for_word
+from voices import (
+    ADVANCED,
+    BEGINNER,
+    CURRENT,
+    story,
+    parts as note_parts,
+    say,
+    ROOT,
+    WORK,
+    punct,
+)
 
 
 @lru_cache(maxsize=1)
@@ -229,13 +240,13 @@ def compose(track, n, extra=0):
             wait(r["ko"], "echo") if echo else gap,
             r,
             "!" if echo else "",
-            r.get("word", "") if slow else "",
+            r.get("word", "") if slow and track != "zh1" else "",
         )
 
     def word(r, repeat=True):
         t = punct(r["word"])
         put(
-            "slow",
+            role_for_word(track, r["voice"]),
             t,
             wait(t, "echo") if repeat else 0.84,
             {"id": r["id"].replace("s", "w", 1) if r["id"] != "bridge" else "bridge-word"},
@@ -260,7 +271,13 @@ def compose(track, n, extra=0):
 
     def conversation(rows):
         for i, r in enumerate(rows):
-            ko(r, gap=(0.46 if i % 2 == 0 else 0.66) if i < len(rows) - 1 else 1.84)
+            gap = 0.46 if i % 2 == 0 else 0.66
+            if track == "zh1":
+                # Let the learner parse the question before the answer arrives.
+                gap = 0.76 if i % 2 == 0 else 0.94
+                if syllables(r["ko"]) >= 8 or "？" in r["ko"]:
+                    gap += 0.14
+            ko(r, gap=gap if i < len(rows) - 1 else 1.84)
 
     def note(r, i):
         put("soft" if i % 2 == 0 else "aside", r["coach"], 1.15, r)
@@ -377,7 +394,7 @@ def compose(track, n, extra=0):
             put("cue", pick(CALL, j + 3))
             for i in [4, 0, 2]:
                 recall(rows[i], True)
-                events[-1]["gap"] = 0.55
+                events[-1]["gap"] = 0.86 if track == "zh1" else 0.55
                 ko(rows[i + 1], gap=1.42)
         if extra >= 6 + j:
             put("cue", pick(CALL, j + 2))
@@ -400,7 +417,7 @@ def compose(track, n, extra=0):
             for i, r in enumerate(a["rows"]):
                 if i % 2 == 0:
                     recall(r)
-                    events[-1]["gap"] = 0.55
+                    events[-1]["gap"] = 0.86 if track == "zh1" else 0.55
                 else:
                     ko(r, gap=1.36)
     chapter("recall", "Without a script")

@@ -13,8 +13,22 @@ from catalog import info
 from master import direct, assemble, reference, mix, FF, GOAL, RATE, take
 import audioop
 
-TAG = "spanish-japanese-1-v1"
-URL = "https://github.com/ganeshapp/najimi-assets/releases/download/" + TAG + "/"
+TAGS = {
+    "zh1": "shanghai-mandarin-1-v2",
+    **{k: "spanish-japanese-1-v1" for k in CURRENT},
+    **{k: "korean-3-5-v1" for k in ADVANCED},
+}
+
+
+def revision(track):
+    return 2 if track == "zh1" else 1
+
+
+def archive_name(lid):
+    return f"{lid}-r{revision(lid.split('-')[0])}.zip"
+
+
+URL = "https://github.com/ganeshapp/najimi-assets/releases/download/"
 PACKS = WORK / "packs"
 
 
@@ -41,7 +55,19 @@ def check_audio(file):
     # sample counts so that chapters cannot inflate the reported duration.
     data = subprocess.check_output(
         FF
-        + ["-i", str(file), "-map", "0:a:0", "-ar", str(RATE), "-ac", "1", "-f", "s16le", "pipe:1"]
+        + [
+            "-i",
+            str(file),
+            "-map",
+            "0:a:0",
+            "-ar",
+            str(RATE),
+            "-ac",
+            "1",
+            "-f",
+            "s16le",
+            "pipe:1",
+        ]
     )
     if file.name == "lesson.m4a":
         assert abs(len(data) // 2 - GOAL) <= RATE / 20, (file, len(data) // 2)
@@ -69,7 +95,7 @@ def validate_archive(pack, archive):
 
 def pack(track, n):
     lid = f"{track}-{n:02}"
-    archive = PACKS / (lid + "-r1.zip")
+    archive = PACKS / archive_name(lid)
     with tempfile.TemporaryDirectory(dir=WORK, prefix=lid + "-") as tmp:
         folder = Path(tmp)
         (folder / "reference").mkdir()
@@ -104,16 +130,11 @@ def pack(track, n):
                 z.writestr(f, (folder / name).read_bytes(), compresslevel=2)
         p = dict(
             id=lid,
-            revision=1,
+            revision=revision(track),
             kind="course",
             title=outline["title"],
             description=outline["outcome"],
-            url=(
-                URL
-                if track in CURRENT
-                else URL.replace(TAG, "korean-3-5-v1" if track in ADVANCED else "najimi-v1")
-            )
-            + archive.name,
+            url=URL + TAGS.get(track, "najimi-v1") + "/" + archive.name,
             sha256=sha(temp.read_bytes()),
             downloadBytes=temp.stat().st_size,
             installedBytes=sum(files.values()),
@@ -126,7 +147,9 @@ def pack(track, n):
         unit = dict(outline=outline, pack=p, timing=report)
         temp.replace(archive)
         write(PACKS / (lid + ".json"), unit)
-        print(lid, "verified", p["downloadBytes"], report, time.strftime("%H:%M:%S"), flush=True)
+        print(
+            lid, "verified", p["downloadBytes"], report, time.strftime("%H:%M:%S"), flush=True
+        )
     take.cache_clear()
 
 

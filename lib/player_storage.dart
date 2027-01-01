@@ -25,6 +25,9 @@ class LessonStore {
   final void Function() _changed;
   final void Function(String) _report;
   final _local = <String, String>{};
+  // An earlier edition still uses space, but its timing must never be used
+  // for the current captions or reference clips.
+  final _previous = <String, ({Directory folder, int bytes})>{};
   final _id = RegExp(r'^[a-z0-9-]{1,64}$');
   final _reference = RegExp(r'^reference/[a-z0-9_-]+\.m4a$');
   static const _limit = 300000000;
@@ -41,6 +44,9 @@ class LessonStore {
   double progress = 0;
 
   bool installed(Lesson l) => _local[l.id] == l.sha256;
+  bool hasAudio(Lesson l) => installed(l) || _previous.containsKey(l.id);
+  int storedBytes(Lesson l) =>
+      (installed(l) ? l.installedBytes : 0) + (_previous[l.id]?.bytes ?? 0);
   String _folder(Lesson l) => '${l.id}-r${l.revision}';
 
   String path(Lesson l, String file) {
@@ -80,6 +86,10 @@ class LessonStore {
     _root = '${(await _directory()).path}/lessons';
     final root = await Directory(_root).create(recursive: true);
     final folders = {for (final l in lessons) _folder(l): l};
+    final previous = {
+      for (final l in lessons)
+        if (l.previousChapterMs.isNotEmpty) '${l.id}-r${l.revision - 1}': l,
+    };
     await for (final entry in root.list(followLinks: false)) {
       final name = entry.path.split('/').last;
       if (name.endsWith('.part') ||
@@ -88,8 +98,27 @@ class LessonStore {
         await _cleanup(entry);
         continue;
       }
+      if (entry is! Directory) continue;
+      final old = previous[name];
+      if (old != null) {
+        var bytes = 0;
+        try {
+          await for (final file in entry.list(
+            recursive: true,
+            followLinks: false,
+          )) {
+            if (file is File && !file.path.endsWith('/complete')) {
+              bytes += await file.length();
+            }
+          }
+        } on FileSystemException {
+          // A partial recording can still be removed or replaced.
+        }
+        _previous[old.id] = (folder: entry, bytes: bytes);
+        continue;
+      }
       final l = folders[name];
-      if (l == null || entry is! Directory) continue;
+      if (l == null) continue;
       try {
         _validate(l);
         final marker = await File('${entry.path}/complete').readAsString();
@@ -101,6 +130,10 @@ class LessonStore {
       } on FormatException {
         // An invalid folder never blocks other lessons.
       }
+    }
+    // Recover a completed update interrupted just after the atomic rename.
+    for (final id in _local.keys) {
+      await _retirePrevious(id);
     }
   }
 
@@ -250,11 +283,13 @@ class LessonStore {
       if (await destination.exists()) await destination.delete(recursive: true);
       await staging.rename(base);
       _local[l.id] = l.sha256;
+      await _retirePrevious(l.id);
     } catch (e) {
       if (!_abort) {
         if (local) {
+          final filename = Uri.parse(l.url).pathSegments.last;
           _report(
-            'Select the original ZIP for this lesson and check your free space.',
+            'Choose $filename and check your free space.',
           );
         } else if (e is TlsException) {
           _report(
@@ -318,17 +353,36 @@ class LessonStore {
     }
   }
 
-  Future<void> remove(Lesson l) async {
-    if (!installed(l)) return;
-    _validate(l);
-    final folder = Directory('$_root/${_folder(l)}');
+  Future<void> _discard(Directory folder) async {
     if (await folder.exists()) {
       final trash = Directory('${folder.path}.removing');
       await _cleanup(trash);
       await folder.rename(trash.path);
-      _local.remove(l.id);
       await _cleanup(trash);
-    } else {
+    }
+  }
+
+  Future<void> _retirePrevious(String id) async {
+    final old = _previous[id];
+    if (old == null) return;
+    try {
+      await _discard(old.folder);
+      _previous.remove(id);
+    } on FileSystemException {
+      // Keep the old bytes visible in Downloads and retry on the next launch.
+    }
+  }
+
+  Future<void> remove(Lesson l) async {
+    if (!hasAudio(l)) return;
+    _validate(l);
+    final old = _previous[l.id];
+    if (old != null) {
+      await _discard(old.folder);
+      _previous.remove(l.id);
+    }
+    if (installed(l)) {
+      await _discard(Directory('$_root/${_folder(l)}'));
       _local.remove(l.id);
     }
     if (!_disposed) _changed();

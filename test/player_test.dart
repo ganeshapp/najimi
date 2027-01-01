@@ -194,6 +194,8 @@ void main() {
   late Player player;
   final lesson = Lesson({
     ...catalog.first.json,
+    'revision': 1,
+    'previousChapterMs': null,
     'url':
         'https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/${catalog.first.id}-r1.zip',
     'downloadBytes': _bytes.length,
@@ -202,12 +204,28 @@ void main() {
     'installedBytes': 6,
   });
 
-  Future<Player> open() async {
+  final update = Lesson({
+    ...lesson.json,
+    'revision': 2,
+    'url': lesson.url.replaceFirst('-r1.zip', '-r2.zip'),
+    'previousChapterMs': {
+      for (final c in lesson.chapters)
+        c['id']: switch (c['id']) {
+          'listen' => 1320000,
+          'switch' => 1440000,
+          'recall' => 1560000,
+          'closing' => 1740000,
+          _ => c['startMs'],
+        },
+    },
+  });
+
+  Future<Player> open([Lesson? item]) async {
     final p = Player(
       directoryProvider: () async => root,
       clientFactory: () => client,
     );
-    await p.initialize([lesson]);
+    await p.initialize([item ?? lesson]);
     return p;
   }
 
@@ -290,6 +308,121 @@ void main() {
         0,
       );
     });
+
+    test(
+      'updated voices retain chapter progress and complete sessions',
+      () async {
+        player.dispose();
+        const last = 1700000000000;
+        for (final mode in Mode.values) {
+          native.bookmarks['${lesson.id}::${mode.name}'] = {
+            'positionMs': switch (mode) {
+              Mode.guided => 1440000,
+              Mode.rehearsal => 60000,
+              Mode.review => 180000,
+            },
+            'durationMs': switch (mode) {
+              Mode.guided => 1800000,
+              Mode.rehearsal => 240000,
+              Mode.review => 180000,
+            },
+            'revision': 1,
+            'lastPlayed': last,
+            'completed': mode == Mode.review,
+          };
+        }
+        player = await open(update);
+        expect(player.hasAudio(update), isFalse);
+        final switchMs =
+            update.chapters.firstWhere((c) => c['id'] == 'switch')['startMs']
+                as int;
+        final rehearsal = Session(update, Mode.rehearsal);
+        final review = player.bookmark(update, Mode.review);
+        expect(review.completed, isTrue);
+        expect(review.revision, 2);
+        expect(review.lastPlayed, last);
+        expect(review.positionMs, Session(update, Mode.review).durationMs);
+        expect(review.resumeMs, 0);
+        expect(player.bookmark(update).positionMs, switchMs);
+        expect(
+          player.bookmark(update, Mode.rehearsal).positionMs,
+          ((switchMs - rehearsal.startMs) / 2).round(),
+        );
+        await player.refresh();
+        expect(player.bookmark(update).positionMs, switchMs);
+        await player.download(update);
+        await player.play(update);
+        expect(native.state['revision'], 2);
+        expect(player.positionMs, switchMs - 2000);
+        expect(native.state['path'], endsWith('/${lesson.id}-r2/lesson.m4a'));
+      },
+    );
+
+    test(
+      'old recordings stay removable until a verified update replaces them',
+      () async {
+        await player.download(lesson);
+        player.dispose();
+        final old = Directory('${root.path}/lessons/${lesson.id}-r1');
+        final future =
+            await Directory('${root.path}/lessons/${lesson.id}-r3').create();
+        player = await open(update);
+        expect(player.needsUpdate(update), isTrue);
+        expect(player.storedBytes(update), lesson.installedBytes);
+        expect(player.installed(update), isFalse);
+        await player.play(update);
+        await player.playReference(update, 'reference/x.m4a');
+        expect(native.calls.map((c) => c.method), isNot(contains('start')));
+        expect(
+          native.calls.map((c) => c.method),
+          isNot(contains('playReference')),
+        );
+        native.archive = _bytes.reversed.toList();
+        await player.importArchive(update);
+        expect(player.error, contains('${update.id}-r2.zip'));
+        expect(await old.exists(), isTrue);
+        expect(player.needsUpdate(update), isTrue);
+        await player.download(update);
+        expect(client.requests.last.toString(), update.url);
+        expect(player.installed(update), isTrue);
+        expect(player.needsUpdate(update), isFalse);
+        expect(player.storedBytes(update), update.installedBytes);
+        expect(await old.exists(), isFalse);
+        expect(await future.exists(), isTrue);
+        // Simulate a process exit between installing the new recording
+        // and retiring the previous one.
+        await old.create();
+        player.dispose();
+        player = await open(update);
+        expect(player.installed(update), isTrue);
+        expect(await old.exists(), isFalse);
+        expect(await future.exists(), isTrue);
+      },
+    );
+
+    test(
+      'removing old audio before updating preserves the new bookmark',
+      () async {
+        await player.importArchive(lesson);
+        player.dispose();
+        player = await open(update);
+        final before = player.bookmark(update, Mode.review);
+        expect(before.positionMs, isPositive);
+        expect(before.revision, 2);
+        await player.remove(update);
+        expect(player.hasAudio(update), isFalse);
+        expect(player.storedBytes(update), 0);
+        expect(Directory('${root.path}/lessons').listSync(), isEmpty);
+        player.dispose();
+        player = await open(update);
+        expect(
+          player.bookmark(update, Mode.review).positionMs,
+          before.positionMs,
+        );
+        await player.importArchive(update);
+        expect(player.installed(update), isTrue);
+      },
+    );
 
     test(
       'a live background session reattaches without changing its bookmark date',

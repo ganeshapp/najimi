@@ -130,6 +130,26 @@ void main() {
     expect(first.matches('부산에 잘 도착했어요'), isFalse);
   });
 
+  test('updated Mandarin recordings carry their original chapter clocks', () {
+    final shanghai = lessons.where((l) => l.track == 'zh1');
+    expect(shanghai, hasLength(30));
+    for (final l in shanghai) {
+      expect(l.revision, 2, reason: l.id);
+      expect(l.url, endsWith('/${l.id}-r2.zip'));
+      expect(
+        l.previousChapterMs.keys,
+        unorderedEquals(l.chapters.map((c) => c['id'])),
+      );
+      var last = -1;
+      for (final c in l.chapters) {
+        final time = l.previousChapterMs[c['id']]!;
+        expect(time, greaterThan(last), reason: l.id);
+        expect(time, lessThan(l.durationMs), reason: l.id);
+        last = time;
+      }
+    }
+  });
+
   test('pinyin keyboards can type ü without changing English v sounds', () {
     final green = normalized('绿色 Lǜsè green');
     for (final spelling in ['lü se', 'lv4 se4', 'lu:4se4']) {

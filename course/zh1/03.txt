@@ -17,7 +17,7 @@ Breakfast on the corner|Order breakfast at a Shanghai pancake stall, choose fill
 一共多少钱？|How much altogether?|Ask for the total.|多少钱|how much money|The first two sounds ask about an amount. Money tells you which amount.|Yígòng duōshao qián?|duōshao qián
 十六块。|Sixteen yuan.|Give the total as sixteen.|十六|sixteen|Ten comes first. Put six after it.|Shíliù kuài.|shíliù
 给您二十。|Here's twenty.|Hand over twenty politely.|二十|twenty|Here's the other two. It goes in front of ten to make twenty.|Gěi nín èrshí.|èrshí
-找您四块。|Four yuan change.|Give back four yuan.|四块|four yuan|The first sound falls sharply. Compare that with the rising ten.|Zhǎo nín sì kuài.|sì kuài
+找您四块。|Four yuan change.|Give back four yuan.|四块|four yuan|Listen for the sharp fall on four. Compare it with the rise on ten.|Zhǎo nín sì kuài.|sì kuài
 哪个不辣？|Which one isn't spicy?|Check which bag to take.|哪个|which one|Replace the number before the counting word with which.|Nǎ ge bú là?|nǎ ge
 这个不辣。|This one isn't spicy.|Point out the mild one.|这个|this one|This and which fit in the same place. Point as you answer.|Zhè ge bú là.|zhè ge
 +s07|煎饼。|两个煎饼。|Pancakes. / Two pancakes.

@@ -266,10 +266,10 @@ class _LessonState extends State<LessonPage> {
               live(
                 p,
                 () =>
-                    p.installed(l)
+                    p.hasAudio(l) && !p.downloading(l)
                         ? TextButton.icon(
                           icon: const Icon(Icons.delete_outline_rounded),
-                          label: Text('Remove audio · ${mb(l.installedBytes)}'),
+                          label: Text('Remove audio · ${mb(p.storedBytes(l))}'),
                           onPressed: () => removeAudio(c, l),
                         )
                         : const SizedBox.shrink(),
@@ -426,6 +426,8 @@ class _LessonState extends State<LessonPage> {
           Text(
             cue != null
                 ? 'Start at ${clock(cue!)}'
+                : p.needsUpdate(l)
+                ? 'New voices for this lesson. Your place and saved lines will carry over.'
                 : 'One download unlocks all three modes and examples.',
             style: style(13, 600, dim),
             textAlign: TextAlign.center,

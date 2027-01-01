@@ -396,7 +396,7 @@ Widget lessonMenu(BuildContext c, Lesson l) {
             ),
           if (!p.installed(l))
             const PopupMenuItem(value: 'help', child: Text('Download options')),
-          if (p.installed(l))
+          if (p.hasAudio(l) && !p.downloading(l))
             const PopupMenuItem(value: 'remove', child: Text('Remove audio')),
           const PopupMenuItem(value: 'url', child: Text('Copy download link')),
         ],
@@ -422,7 +422,7 @@ Future<void> removeAudio(BuildContext c, Lesson l) async {
         (d) => AlertDialog(
           title: const Text('Remove this audio?'),
           content: Text(
-            'Free ${mb(l.installedBytes)} from “${l.title}”. You’ll keep your place, saved lines and notes.',
+            'Free ${mb(p.storedBytes(l))} from “${l.title}”. You’ll keep your place, saved lines and notes.',
           ),
           actions: [
             TextButton(
@@ -464,6 +464,8 @@ Widget transfer(Player p, Lesson l) => Row(
 Widget downloadButton(BuildContext c, Lesson l, {VoidCallback? then}) {
   final p = app(c).player;
   if (p.downloading(l)) return transfer(p, l);
+  final update = p.needsUpdate(l);
+  final action = update ? 'Update' : 'Download';
   return FilledButton.icon(
     onPressed:
         p.downloadId.isNotEmpty
@@ -476,13 +478,15 @@ Widget downloadButton(BuildContext c, Lesson l, {VoidCallback? then}) {
                 then?.call();
               }
             },
-    icon: const Icon(Icons.download_rounded),
+    icon: Icon(
+      update ? Icons.system_update_alt_rounded : Icons.download_rounded,
+    ),
     label: Text(
       p.downloadId.isNotEmpty
           ? 'Another lesson is downloading'
           : then == null
-          ? 'Download · ${mb(l.downloadBytes)}'
-          : 'Download & play · ${mb(l.downloadBytes)}',
+          ? '$action · ${mb(l.downloadBytes)}'
+          : '$action & play · ${mb(l.downloadBytes)}',
       textAlign: TextAlign.center,
     ),
   );
@@ -510,7 +514,9 @@ Widget speaker(BuildContext c, Lesson l, RowData r) {
                   Text(l.title, style: style(22, 800)),
                   gap,
                   Text(
-                    'Get this lesson once to hear every example offline.',
+                    p.needsUpdate(l)
+                        ? 'Update this lesson to hear the new voices.'
+                        : 'Get this lesson once to hear every example offline.',
                     style: style(15, 500, dim),
                   ),
                   space,

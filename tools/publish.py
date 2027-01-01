@@ -5,22 +5,27 @@ import hashlib
 import json
 import subprocess
 import time
-from pack import PACKS, TAG, read, validate_archive
+from pack import PACKS, TAGS, archive_name, read, validate_archive
 
-from voices import CURRENT
+
+TAG = TAGS["zh1"]
 
 REPO = "ganeshapp/najimi-assets"
 GH = ["gh", "--repo", REPO]
-NOTES = """Spanish Level 1 in Madrid and Japanese Level 1 in Tokyo.
+NOTES = """Shanghai · Mandarin Level 1
 
-Each of the 60 lessons is a separate ZIP. Download in [Najimi](https://github.com/ganeshapp/najimi/releases/latest) or import a ZIP from a lesson’s menu. You can practise the conversation and take a quick review using the same recording.
+Thirty half-hour lessons with new Mandarin dialogue, more space between speakers and revised pronunciation cues. The audio and captions belong together. Use Najimi 1.3 or later to install these packs. Earlier versions still have [their original recordings](https://github.com/ganeshapp/najimi-assets/releases/tag/najimi-v1).
+
+Each of the 30 lessons is a separate ZIP. Download in [Najimi](https://github.com/ganeshapp/najimi/releases/latest) or import a ZIP from a lesson’s menu. You can practise the conversation and take a quick review using the same recording.
 
 [Lesson guide for all eight courses](https://github.com/ganeshapp/najimi-assets)
 
 Made by [gapp](https://www.gapp.in)."""
 
 
-def release(current=None, *, wait_for_assets=False, wait_for_public=False, wait_for_draft=False):
+def release(
+    current=None, *, wait_for_assets=False, wait_for_public=False, wait_for_draft=False
+):
     base = "repos/" + REPO + "/releases"
     for delay in (0, 2, 4, 8, 16):
         time.sleep(delay)
@@ -75,13 +80,16 @@ def anonymous(p):
 
 
 def main(action):
-    names = [f"{t}-{n:02}" for t in CURRENT for n in range(1, 31)]
+    names = [f"zh1-{n:02}" for n in range(1, 31)]
     packs = [
-        read(PACKS / (key + ".json"))["pack"] for key in names if (PACKS / (key + ".json")).exists()
+        read(PACKS / (key + ".json"))["pack"]
+        for key in names
+        if (PACKS / (key + ".json")).exists()
+        and (action != "upload" or (PACKS / archive_name(key)).is_file())
     ]
-    assert packs
+    assert packs and all(p["revision"] == 2 and TAG in p["url"] for p in packs)
     assert action == "upload" or [p["id"] for p in packs] == names
-    expected = {p["id"] + "-r1.zip": p for p in packs}
+    expected = {archive_name(p["id"]): p for p in packs}
     if action in ("upload", "publish"):
         for name, p in expected.items():
             validate_archive(p, PACKS / name)
@@ -94,7 +102,7 @@ def main(action):
                 "create",
                 TAG,
                 "--title",
-                "Najimi · Spanish 1 and Japanese 1",
+                "Najimi · Shanghai · Mandarin Level 1 · Second edition",
                 "--draft",
                 "--notes",
                 NOTES,
@@ -124,7 +132,7 @@ def main(action):
         assert not r["draft"]
         for item in r["assets"]:
             check(expected[item["name"]], item, False)
-        for p in (packs[i] for i in (0, 29, 30, 59)):
+        for p in (packs[i] for i in (0, 5, 18, 29)):
             anonymous(p)
         print(r["html_url"])
 

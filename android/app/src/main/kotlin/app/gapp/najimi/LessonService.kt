@@ -83,6 +83,7 @@ class LessonService : Service() {
         updatePosition()
         return mapOf(
             "ticket" to ticket, "id" to lesson, "mode" to mode,
+            "revision" to revision,
             "active" to active, "playing" to (playing || (seeking && wantsPlay)),
             "completed" to completed, "lastPlayed" to lastPlayed,
             "loading" to (active && !prepared), "positionMs" to position,

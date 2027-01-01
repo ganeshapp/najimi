@@ -66,6 +66,11 @@ class Lesson {
   int get installedBytes => json['installedBytes'];
   int get durationMs => json['durationMs'];
   int get revision => json['revision'];
+  // Only editions with the same chapters and stable lesson/reference IDs
+  // opt in to carrying progress forward from the preceding recording.
+  late final Map<String, int> previousChapterMs = Map<String, int>.from(
+    json['previousChapterMs'] ?? const {},
+  );
   late final Map<String, int> files = Map<String, int>.from(json['files']);
   late final List<RowData> chapters = maps(json['chapters']);
   late final List<RowData> timeline = _expandCues();

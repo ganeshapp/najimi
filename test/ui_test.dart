@@ -6,10 +6,32 @@ import 'package:najimi/model.dart';
 import 'package:najimi/player.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+class _UpdatingPlayer extends Player {
+  String? updated;
+  @override
+  bool hasAudio(Lesson lesson) => lesson.id == 'zh1-01';
+
+  @override
+  bool installed(Lesson lesson) => lesson.id == updated;
+
+  @override
+  int storedBytes(Lesson lesson) => hasAudio(lesson) ? 10000000 : 0;
+
+  @override
+  Future<void> download(Lesson lesson) async {
+    updated = lesson.id;
+    notifyListeners();
+  }
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final lessons = decodeLessons(File('assets/course.json').readAsStringSync());
-  Future<Library> launch(WidgetTester tester, {double width = 390}) async {
+  Future<Library> launch(
+    WidgetTester tester, {
+    double width = 390,
+    Player? player,
+  }) async {
     tester.view.physicalSize = Size(width, 842);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
@@ -18,7 +40,7 @@ void main() {
     final lib = Library(
       lessons,
       await SharedPreferences.getInstance(),
-      Player(),
+      player ?? Player(),
     );
     await tester.pumpWidget(Najimi(library: lib));
     await tester.pumpAndSettle();
@@ -91,6 +113,27 @@ void main() {
     await tap(tester, 'You');
     await tap(tester, 'Downloads');
     expect(find.text('No downloads'), findsOneWidget);
+  });
+
+  testWidgets('new voices can be installed from Downloads on a narrow screen', (
+    tester,
+  ) async {
+    final player = _UpdatingPlayer();
+    final lib = await launch(tester, width: 340, player: player);
+    final lesson = lib.next;
+    final key = refKey(lesson, lesson.references.first);
+    lib.mark(key);
+    expect(find.textContaining('Update & play'), findsOneWidget);
+    await tap(tester, 'You');
+    await tap(tester, 'Downloads');
+    expect(find.textContaining('Update for new voices'), findsOneWidget);
+    expect(find.byTooltip('Remove audio'), findsOneWidget);
+    await tester.tap(find.byTooltip('Update lesson 1').hitTestable().first);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Update for new voices'), findsNothing);
+    expect(player.installed(lesson), isTrue);
+    expect(lib.saved, contains(key));
+    expect(find.byTooltip('Remove audio'), findsOneWidget);
   });
 
   testWidgets('all eight courses are reachable on a narrow screen', (

@@ -31,6 +31,8 @@ Each course contains thirty 30-minute lessons. That’s 120 hours across the lib
 
 Choose the regular APK for a modern 64-bit ARM phone. The arm32 download is for older 32-bit ARM devices. The application ID is `in.gapp.najimi`. Updates use the same local development signing identity.
 
+Already learning Mandarin? Version 1.3 brings a new cast to all 30 Shanghai lessons. Install the APK over the previous version and choose **Update & play** on the lesson you want. The app maps your place to the corresponding part of the chapter and keeps saved lines. It removes the old recording once the new one is verified. Other courses keep their existing downloads.
+
 Tap **Download & play** to keep a lesson offline. The recording includes the speaking pauses, chapter markers and both short modes. The player supports background playback, media controls, five-second skips, line replay and variable speed.
 
 Audio comes directly from public GitHub Releases. Each download is checked against the expected length and SHA-256 before installation. If the phone can’t reach GitHub, transfer the ZIP from the [lesson library](https://github.com/ganeshapp/najimi-assets) and choose **Import a lesson ZIP** from that lesson’s menu. Removing recordings leaves progress, written help and saved lines intact. Uninstalling the app removes local data.

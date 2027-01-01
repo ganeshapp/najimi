@@ -119,6 +119,46 @@ class Bookmark {
 
   int get resumeMs => completed ? 0 : (positionMs - 2000).clamp(0, positionMs);
 
+  /// Keep the learner in the same part of the same chapter when the speakers
+  /// change. Rehearsal and review each store time relative to their own start.
+  Bookmark retimed(Lesson lesson, Mode mode) {
+    final short = mode == Mode.guided ? null : Session(lesson, mode);
+    final chapters = short?.chapters ?? lesson.chapters;
+    final duration = short?.durationMs ?? lesson.durationMs;
+    final old = lesson.previousChapterMs;
+    final offset = short == null ? 0 : old[chapters.first['id']]!;
+    var oldStart = 0, newStart = 0;
+    var oldEnd = durationMs, newEnd = duration;
+    for (final chapter in chapters) {
+      final prior = old[chapter['id']];
+      if (prior == null) continue;
+      final before = prior - offset;
+      final after = chapter['startMs'] as int;
+      if (before <= oldStart || before >= durationMs) continue;
+      if (positionMs < before) {
+        oldEnd = before;
+        newEnd = after;
+        break;
+      }
+      oldStart = before;
+      newStart = after;
+    }
+    final fraction =
+        oldEnd == oldStart
+            ? 0.0
+            : (positionMs - oldStart) / (oldEnd - oldStart);
+    return Bookmark(
+      positionMs:
+          completed
+              ? duration
+              : newStart + ((newEnd - newStart) * fraction).round(),
+      durationMs: duration,
+      completed: completed,
+      lastPlayed: lastPlayed,
+      revision: lesson.revision,
+    );
+  }
+
   factory Bookmark.fromMap(Map raw) {
     int number(String key) =>
         raw[key] is int && (raw[key] as int) >= 0 ? raw[key] as int : 0;

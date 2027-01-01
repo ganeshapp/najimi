@@ -567,7 +567,11 @@ class _LessonsState extends State<Lessons> {
                                     ? "Complete"
                                     : b.positionMs > 0
                                     ? "Resume · ${clock(b.positionMs)}"
-                                    : "30 min"}  ·  ${p.installed(l) ? "Offline" : mb(l.downloadBytes)}',
+                                    : "30 min"}  ·  ${p.installed(l)
+                                    ? "Offline"
+                                    : p.needsUpdate(l)
+                                    ? "Update audio"
+                                    : mb(l.downloadBytes)}',
                                 style: style(12, 700, teal),
                               ),
                             ],
@@ -577,12 +581,7 @@ class _LessonsState extends State<Lessons> {
                       if (p.installed(l))
                         lessonMenu(c, l)
                       else if (!p.downloading(l))
-                        IconButton(
-                          tooltip: 'Download lesson ${l.number}',
-                          onPressed:
-                              p.downloadId.isEmpty ? () => p.download(l) : null,
-                          icon: const Icon(Icons.download_rounded),
-                        ),
+                        _getAudio(p, l),
                     ],
                   ),
                 );
@@ -654,13 +653,13 @@ class You extends StatelessWidget {
                     ),
                     const Divider(),
                     live(p, () {
-                      final offline = lib.all.where(p.installed);
+                      final offline = lib.all.where(p.hasAudio);
                       return ListTile(
                         onTap: () => go(c, const StoragePage()),
                         leading: const Icon(Icons.download_done_rounded),
                         title: const Text('Downloads'),
                         subtitle: Text(
-                          'All courses · ${mb(offline.fold<int>(0, (n, l) => n + l.installedBytes))}',
+                          'All courses · ${mb(offline.fold<int>(0, (n, l) => n + p.storedBytes(l)))}',
                         ),
                         trailing: const Icon(Icons.chevron_right_rounded),
                       );
@@ -703,7 +702,7 @@ class You extends StatelessWidget {
                 child: Column(
                   children: [
                     const Brand(),
-                    Text('馴染み   ·   1.2.0', style: style(13, 600, dim)),
+                    Text('馴染み   ·   1.3.0', style: style(13, 600, dim)),
                     TextButton(
                       onPressed: () => visit(c, 'https://www.gapp.in'),
                       child: const Text('Made by gapp  ↗'),
@@ -718,7 +717,7 @@ class You extends StatelessWidget {
                           () => showLicensePage(
                             context: c,
                             applicationName: 'Najimi',
-                            applicationVersion: '1.2.0',
+                            applicationVersion: '1.3.0',
                           ),
                       child: const Text('Open source licences'),
                     ),
@@ -749,6 +748,17 @@ List<Widget> settings(BuildContext c, String track) {
   ];
 }
 
+Widget _getAudio(Player p, Lesson l) {
+  final update = p.needsUpdate(l);
+  return IconButton(
+    tooltip: '${update ? "Update" : "Download"} lesson ${l.number}',
+    onPressed: p.downloadId.isEmpty ? () => p.download(l) : null,
+    icon: Icon(
+      update ? Icons.system_update_alt_rounded : Icons.download_rounded,
+    ),
+  );
+}
+
 class StoragePage extends StatelessWidget {
   const StoragePage({super.key});
   @override
@@ -758,7 +768,7 @@ class StoragePage extends StatelessWidget {
       appBar: AppBar(title: const Text('Downloads')),
       body: centered(
         live(p, () {
-          final offline = lib.all.where(p.installed).toList();
+          final offline = lib.all.where(p.hasAudio).toList();
           return ListView(
             padding: side,
             children: [
@@ -778,15 +788,28 @@ class StoragePage extends StatelessWidget {
                 ListTile(
                   contentPadding: EdgeInsets.zero,
                   title: Text(l.title),
-                  subtitle: Text(
-                    '${levelName(l.track)} · ${mb(l.installedBytes)}',
-                  ),
+                  subtitle:
+                      p.downloading(l)
+                          ? transfer(p, l)
+                          : Text(
+                            '${levelName(l.track)} · ${mb(p.storedBytes(l))}'
+                            '${p.needsUpdate(l) ? "\nUpdate for new voices" : ""}',
+                          ),
                   onTap: () => openLesson(c, l),
-                  trailing: IconButton(
-                    tooltip: 'Remove audio',
-                    icon: const Icon(Icons.delete_outline_rounded),
-                    onPressed: () => removeAudio(c, l),
-                  ),
+                  trailing:
+                      p.downloading(l)
+                          ? null
+                          : Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              if (p.needsUpdate(l)) _getAudio(p, l),
+                              IconButton(
+                                tooltip: 'Remove audio',
+                                icon: const Icon(Icons.delete_outline_rounded),
+                                onPressed: () => removeAudio(c, l),
+                              ),
+                            ],
+                          ),
                 ),
             ],
           );
