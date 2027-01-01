@@ -1,0 +1,114 @@
+#cafe|Order a drink|Say the drink first. Swap 一つ for 二つ to order two.
+strawberry milkshake|いちごシェイクを一つください。|One strawberry milkshake, please.|Ichigo sheiku o hitotsu kudasai.
+vanilla latte|バニララテを一つください。|One vanilla latte, please.|Banira rate o hitotsu kudasai.
+Americano|アメリカーノを一つください。|One Americano, please.|Amerikāno o hitotsu kudasai.
+orange juice|オレンジジュースを一つください。|One orange juice, please.|Orenji jūsu o hitotsu kudasai.
+iced coffee|アイスコーヒーを一つください。|One iced coffee, please.|Aisu kōhī o hitotsu kudasai.
+#body|Say where it hurts|Put が痛いです after the body part. No need to say “my”.
+shoulder|肩が痛いです。|My shoulder hurts.|Kata ga itai desu.
+hand|手が痛いです。|My hand hurts.|Te ga itai desu.
+leg|脚が痛いです。|My leg hurts.|Ashi ga itai desu.
+knee|膝が痛いです。|My knee hurts.|Hiza ga itai desu.
+neck|首が痛いです。|My neck hurts.|Kubi ga itai desu.
+#fruit|Check what’s ripe|Point to one piece with この. 食べごろ means it’s just right to eat.
+peach|この桃、もう食べごろですか？|Is this peach ripe enough to eat yet?|Kono momo, mō tabegoro desu ka?
+pear|この梨、もう食べごろですか？|Is this pear ripe enough to eat yet?|Kono nashi, mō tabegoro desu ka?
+kiwi|このキウイ、もう食べごろですか？|Is this kiwi ripe enough to eat yet?|Kono kiui, mō tabegoro desu ka?
+mango|このマンゴー、もう食べごろですか？|Is this mango ripe enough to eat yet?|Kono mangō, mō tabegoro desu ka?
+avocado|このアボカド、もう食べごろですか？|Is this avocado ripe enough to eat yet?|Kono abokado, mō tabegoro desu ka?
+#veg|Leave something out|Add 抜き to the ingredient you want left out of your order.
+onion|玉ねぎ抜きでできますか？|Could you make it without onion?|Tamanegi nuki de dekimasu ka?
+garlic|にんにく抜きでできますか？|Could you make it without garlic?|Ninniku nuki de dekimasu ka?
+mushroom|きのこ抜きでできますか？|Could you make it without mushrooms?|Kinoko nuki de dekimasu ka?
+chilli pepper|唐辛子抜きでできますか？|Could you make it without chilli?|Tōgarashi nuki de dekimasu ka?
+spring onion|ねぎ抜きでできますか？|Could you make it without spring onion?|Negi nuki de dekimasu ka?
+#kitchen|Ask before using it|At a friend’s place, 使ってもいいですか asks permission to use something.
+frying pan|このフライパンを使ってもいいですか？|May I use this frying pan?|Kono furaipan o tsukatte mo ii desu ka?
+kitchen knife|この包丁を使ってもいいですか？|May I use this kitchen knife?|Kono hōchō o tsukatte mo ii desu ka?
+chopping board|このまな板を使ってもいいですか？|May I use this chopping board?|Kono manaita o tsukatte mo ii desu ka?
+microwave|この電子レンジを使ってもいいですか？|May I use this microwave?|Kono denshi renji o tsukatte mo ii desu ka?
+kettle|このやかんを使ってもいいですか？|May I use this kettle?|Kono yakan o tsukatte mo ii desu ka?
+#home|Find a spot for it|Add の横に for “next to”. With 置こうか, you’re offering to put something there.
+sofa|ソファの横に置こうか？|Shall I put it next to the sofa?|Sofa no yoko ni okō ka?
+bed|ベッドの横に置こうか？|Shall I put it next to the bed?|Beddo no yoko ni okō ka?
+bookshelf|本棚の横に置こうか？|Shall I put it next to the bookshelf?|Hondana no yoko ni okō ka?
+television|テレビの横に置こうか？|Shall I put it next to the TV?|Terebi no yoko ni okō ka?
+window|窓の横に置こうか？|Shall I put it next to the window?|Mado no yoko ni okō ka?
+#bath|Say what you forgot|With a friend, 忘れちゃった adds a little “oops” to saying you forgot something.
+toothbrush|歯ブラシを忘れちゃった。|Oops, I forgot my toothbrush.|Haburashi o wasurechatta.
+toothpaste|歯磨き粉を忘れちゃった。|Oops, I forgot my toothpaste.|Hamigakiko o wasurechatta.
+towel|タオルを忘れちゃった。|Oops, I forgot my towel.|Taoru o wasurechatta.
+comb|くしを忘れちゃった。|Oops, I forgot my comb.|Kushi o wasurechatta.
+shampoo|シャンプーを忘れちゃった。|Oops, I forgot my shampoo.|Shanpū o wasurechatta.
+#wear|Ask for a size up|Use もう一つ大きい for one size up. Change 大きい to 小さい for one size down.
+T-shirt|このTシャツ、もう一つ大きいサイズはありますか？|Do you have this T-shirt one size up?|Kono tī shatsu, mō hitotsu ōkii saizu wa arimasu ka?
+jumper|このセーター、もう一つ大きいサイズはありますか？|Do you have this jumper one size up?|Kono sētā, mō hitotsu ōkii saizu wa arimasu ka?
+jacket|このジャケット、もう一つ大きいサイズはありますか？|Do you have this jacket one size up?|Kono jaketto, mō hitotsu ōkii saizu wa arimasu ka?
+dress|このワンピース、もう一つ大きいサイズはありますか？|Do you have this dress one size up?|Kono wanpīsu, mō hitotsu ōkii saizu wa arimasu ka?
+coat|このコート、もう一つ大きいサイズはありますか？|Do you have this coat one size up?|Kono kōto, mō hitotsu ōkii saizu wa arimasu ka?
+#bag|Report a lost item|Name the item before を and the place before に. Swap 電車 for バス if you left it on the bus.
+wallet|財布を電車に忘れました。|I left my wallet on the train.|Saifu o densha ni wasuremashita.
+mobile phone|スマホを電車に忘れました。|I left my phone on the train.|Sumaho o densha ni wasuremashita.
+backpack|リュックを電車に忘れました。|I left my backpack on the train.|Ryukku o densha ni wasuremashita.
+umbrella|傘を電車に忘れました。|I left my umbrella on the train.|Kasa o densha ni wasuremashita.
+camera|カメラを電車に忘れました。|I left my camera on the train.|Kamera o densha ni wasuremashita.
+#street|Find one nearby|Start with この辺に for “around here”. Then name what you’re looking for.
+pharmacy|この辺に薬局はありますか？|Is there a pharmacy around here?|Kono hen ni yakkyoku wa arimasu ka?
+convenience store|この辺にコンビニはありますか？|Is there a convenience store around here?|Kono hen ni konbini wa arimasu ka?
+bus stop|この辺にバス停はありますか？|Is there a bus stop around here?|Kono hen ni basutei wa arimasu ka?
+ATM|この辺にATMはありますか？|Is there an ATM around here?|Kono hen ni ē tī emu wa arimasu ka?
+postbox|この辺にポストはありますか？|Is there a postbox around here?|Kono hen ni posuto wa arimasu ka?
+#travel|Suggest how to get there|Put で after the mode of transport. 行きましょうか invites the other person to decide with you.
+taxi|タクシーで行きましょうか？|Shall we take a taxi?|Takushī de ikimashō ka?
+underground train|地下鉄で行きましょうか？|Shall we take the underground?|Chikatetsu de ikimashō ka?
+bus|バスで行きましょうか？|Shall we take the bus?|Basu de ikimashō ka?
+tram|路面電車で行きましょうか？|Shall we take the tram?|Romen densha de ikimashō ka?
+high-speed train|新幹線で行きましょうか？|Shall we take the bullet train?|Shinkansen de ikimashō ka?
+#weather|Point out the view|Start with あ to get a friend’s attention. 見える means you can see something from where you are.
+rainbow|あ、虹が見えるよ。|Oh, I can see a rainbow!|A, niji ga mieru yo.
+moon|あ、月が見えるよ。|Oh, I can see the moon!|A, tsuki ga mieru yo.
+stars|あ、星が見えるよ。|Oh, I can see the stars!|A, hoshi ga mieru yo.
+cloud|あ、雲が見えるよ。|Oh, I can see a cloud!|A, kumo ga mieru yo.
+sun|あ、太陽が見えるよ。|Oh, I can see the sun!|A, taiyō ga mieru yo.
+#health|Describe a symptom|昨日から means “since yesterday”. Swap in 今朝から if it started this morning.
+cough|昨日から咳が続いています。|I’ve had a cough since yesterday.|Kinō kara seki ga tsuzuite imasu.
+fever|昨日から熱が続いています。|I’ve had a fever since yesterday.|Kinō kara netsu ga tsuzuite imasu.
+headache|昨日から頭痛が続いています。|I’ve had a headache since yesterday.|Kinō kara zutsū ga tsuzuite imasu.
+toothache|昨日から歯の痛みが続いています。|I’ve had a toothache since yesterday.|Kinō kara ha no itami ga tsuzuite imasu.
+sore throat|昨日から喉の痛みが続いています。|I’ve had a sore throat since yesterday.|Kinō kara nodo no itami ga tsuzuite imasu.
+#desk|Borrow something|貸して means “lend me”. Add もらえますか to make a polite request.
+pen|ペンを貸してもらえますか？|Could I borrow a pen?|Pen o kashite moraemasu ka?
+pencil|鉛筆を貸してもらえますか？|Could I borrow a pencil?|Enpitsu o kashite moraemasu ka?
+eraser|消しゴムを貸してもらえますか？|Could I borrow an eraser?|Keshigomu o kashite moraemasu ka?
+ruler|定規を貸してもらえますか？|Could I borrow a ruler?|Jōgi o kashite moraemasu ka?
+stapler|ホチキスを貸してもらえますか？|Could I borrow a stapler?|Hochikisu o kashite moraemasu ka?
+#shop|Check the ingredients|Start with これ while pointing at the food. Ask what’s in it with 入っていますか.
+eggs|これ、卵は入っていますか？|Does this contain eggs?|Kore, tamago wa haitte imasu ka?
+flour|これ、小麦粉は入っていますか？|Does this contain flour?|Kore, komugiko wa haitte imasu ka?
+butter|これ、バターは入っていますか？|Does this contain butter?|Kore, batā wa haitte imasu ka?
+prawns|これ、えびは入っていますか？|Does this contain prawns?|Kore, ebi wa haitte imasu ka?
+honey|これ、はちみつは入っていますか？|Does this contain honey?|Kore, hachimitsu wa haitte imasu ka?
+#hobby|Ask what they enjoy|Put の after an action to ask about doing it. Drop か to turn the question into your own answer.
+drawing|絵を描くのが好きですか？|Do you like drawing?|E o kaku no ga suki desu ka?
+taking photos|写真を撮るのが好きですか？|Do you like taking photos?|Shashin o toru no ga suki desu ka?
+singing|歌うのが好きですか？|Do you like singing?|Utau no ga suki desu ka?
+playing guitar|ギターを弾くのが好きですか？|Do you like playing the guitar?|Gitā o hiku no ga suki desu ka?
+playing piano|ピアノを弾くのが好きですか？|Do you like playing the piano?|Piano o hiku no ga suki desu ka?
+#pets|Ask about past pets|飼ったことがありますか asks if they’ve ever kept that animal, even years ago.
+dog|犬を飼ったことがありますか？|Have you ever had a dog as a pet?|Inu o katta koto ga arimasu ka?
+cat|猫を飼ったことがありますか？|Have you ever had a cat as a pet?|Neko o katta koto ga arimasu ka?
+rabbit|うさぎを飼ったことがありますか？|Have you ever had a rabbit as a pet?|Usagi o katta koto ga arimasu ka?
+hamster|ハムスターを飼ったことがありますか？|Have you ever had a hamster as a pet?|Hamusutā o katta koto ga arimasu ka?
+goldfish|金魚を飼ったことがありますか？|Have you ever had a goldfish as a pet?|Kingyo o katta koto ga arimasu ka?
+#park|Arrange a meeting|Add のそばで after the landmark. 待ってるね is a friendly “I’ll be waiting”.
+fountain|噴水のそばで待ってるね。|I’ll wait by the fountain.|Funsui no soba de matteru ne.
+pond|池のそばで待ってるね。|I’ll wait by the pond.|Ike no soba de matteru ne.
+river|川のそばで待ってるね。|I’ll wait by the river.|Kawa no soba de matteru ne.
+slide|滑り台のそばで待ってるね。|I’ll wait by the slide.|Suberidai no soba de matteru ne.
+swing|ブランコのそばで待ってるね。|I’ll wait by the swings.|Buranko no soba de matteru ne.
+#local-ja|Ask for a recommendation|Put the dish before がおいしいお店. 知ってる？ is how you’d ask a friend.
+ramen|ラーメンがおいしいお店、知ってる？|Do you know a good place for ramen?|Rāmen ga oishii omise, shitteru?
+sushi|お寿司がおいしいお店、知ってる？|Do you know a good place for sushi?|Osushi ga oishii omise, shitteru?
+tempura|天ぷらがおいしいお店、知ってる？|Do you know a good place for tempura?|Tenpura ga oishii omise, shitteru?
+octopus balls|たこ焼きがおいしいお店、知ってる？|Do you know a good place for takoyaki?|Takoyaki ga oishii omise, shitteru?
+grilled chicken skewers|焼き鳥がおいしいお店、知ってる？|Do you know a good place for yakitori?|Yakitori ga oishii omise, shitteru?

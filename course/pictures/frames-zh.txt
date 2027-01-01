@@ -1,0 +1,114 @@
+#cafe|Order a drink|Keep 我要一杯 (wǒ yào yì bēi) for “I’d like a cup of”. Swap the drink and finish with a quick 谢谢 (xièxie).
+strawberry milkshake|我要一杯草莓奶昔，谢谢。|I’d like a strawberry milkshake, please.|Wǒ yào yì bēi cǎoméi nǎixī, xièxie.
+vanilla latte|我要一杯香草拿铁，谢谢。|I’d like a vanilla latte, please.|Wǒ yào yì bēi xiāngcǎo nátiě, xièxie.
+Americano|我要一杯美式咖啡，谢谢。|I’d like an Americano, please.|Wǒ yào yì bēi Měishì kāfēi, xièxie.
+orange juice|我要一杯橙汁，谢谢。|I’d like an orange juice, please.|Wǒ yào yì bēi chéngzhī, xièxie.
+green tea|我要一杯绿茶，谢谢。|I’d like a green tea, please.|Wǒ yào yì bēi lǜchá, xièxie.
+#body|Say where it hurts|Slip 右 (yòu) before the body part for the right side. Change it to 左 (zuǒ) for the left.
+shoulder|我右肩膀疼。|My right shoulder hurts.|Wǒ yòu jiānbǎng téng.
+hand|我右手疼。|My right hand hurts.|Wǒ yòu shǒu téng.
+leg|我右腿疼。|My right leg hurts.|Wǒ yòu tuǐ téng.
+knee|我右膝盖疼。|My right knee hurts.|Wǒ yòu xīgài téng.
+foot|我右脚疼。|My right foot hurts.|Wǒ yòu jiǎo téng.
+#fruit|Check the price|Name the fruit first. 一斤多少钱 (yì jīn duōshao qián) asks how much half a kilo costs.
+apple|苹果一斤多少钱？|How much for half a kilo of apples?|Píngguǒ yì jīn duōshao qián?
+pear|梨一斤多少钱？|How much for half a kilo of pears?|Lí yì jīn duōshao qián?
+orange|橙子一斤多少钱？|How much for half a kilo of oranges?|Chéngzi yì jīn duōshao qián?
+banana|香蕉一斤多少钱？|How much for half a kilo of bananas?|Xiāngjiāo yì jīn duōshao qián?
+grapes|葡萄一斤多少钱？|How much for half a kilo of grapes?|Pútao yì jīn duōshao qián?
+#veg|Leave something out|Put the ingredient after 别放 (bié fàng), “leave out”. 我这份 (wǒ zhè fèn) makes it clear you mean just your portion.
+chilli pepper|我这份别放辣椒，谢谢。|No chilli in mine, please.|Wǒ zhè fèn bié fàng làjiāo, xièxie.
+onion|我这份别放洋葱，谢谢。|No onion in mine, please.|Wǒ zhè fèn bié fàng yángcōng, xièxie.
+garlic|我这份别放大蒜，谢谢。|No garlic in mine, please.|Wǒ zhè fèn bié fàng dàsuàn, xièxie.
+spring onion|我这份别放小葱，谢谢。|No spring onion in mine, please.|Wǒ zhè fèn bié fàng xiǎocōng, xièxie.
+mushroom|我这份别放蘑菇，谢谢。|No mushrooms in mine, please.|Wǒ zhè fèn bié fàng mógu, xièxie.
+#kitchen|Ask for one more|Use 双 (shuāng) for chopsticks, 把 (bǎ) for spoons and forks, and 个 (ge) for bowls and plates.
+chopsticks|再给我一双筷子，好吗？|Could I have another pair of chopsticks?|Zài gěi wǒ yì shuāng kuàizi, hǎo ma?
+spoon|再给我一把勺子，好吗？|Could I have another spoon?|Zài gěi wǒ yì bǎ sháozi, hǎo ma?
+fork|再给我一把叉子，好吗？|Could I have another fork?|Zài gěi wǒ yì bǎ chāzi, hǎo ma?
+bowl|再给我一个碗，好吗？|Could I have another bowl?|Zài gěi wǒ yí ge wǎn, hǎo ma?
+plate|再给我一个盘子，好吗？|Could I have another plate?|Zài gěi wǒ yí ge pánzi, hǎo ma?
+#home|Arrange the furniture|After the furniture, say 放哪儿 (fàng nǎr) for “put where”. The final 呢 (ne) invites a suggestion.
+sofa|沙发放哪儿呢？|Where shall we put the sofa?|Shāfā fàng nǎr ne?
+table|桌子放哪儿呢？|Where shall we put the table?|Zhuōzi fàng nǎr ne?
+bookshelf|书架放哪儿呢？|Where shall we put the bookshelf?|Shūjià fàng nǎr ne?
+wardrobe|衣柜放哪儿呢？|Where shall we put the wardrobe?|Yīguì fàng nǎr ne?
+bed|床放哪儿呢？|Where shall we put the bed?|Chuáng fàng nǎr ne?
+#bath|Find a missing item|你把 (nǐ bǎ) brings the object forward. Follow it with 放哪儿了 (fàng nǎr le) to ask where it ended up.
+towel|你把毛巾放哪儿了？|Where did you put the towel?|Nǐ bǎ máojīn fàng nǎr le?
+comb|你把梳子放哪儿了？|Where did you put the comb?|Nǐ bǎ shūzi fàng nǎr le?
+hair dryer|你把吹风机放哪儿了？|Where did you put the hair dryer?|Nǐ bǎ chuīfēngjī fàng nǎr le?
+toothpaste|你把牙膏放哪儿了？|Where did you put the toothpaste?|Nǐ bǎ yágāo fàng nǎr le?
+shampoo|你把洗发水放哪儿了？|Where did you put the shampoo?|Nǐ bǎ xǐfàshuǐ fàng nǎr le?
+#wear|Try something on|After 这 (zhè), use 件 (jiàn) for a top, 条 (tiáo) for jeans or 双 (shuāng) for shoes.
+shirt|我想试试这件衬衫。|I’d like to try on this shirt.|Wǒ xiǎng shìshi zhè jiàn chènshān.
+jumper|我想试试这件毛衣。|I’d like to try on this jumper.|Wǒ xiǎng shìshi zhè jiàn máoyī.
+jacket|我想试试这件夹克。|I’d like to try on this jacket.|Wǒ xiǎng shìshi zhè jiàn jiākè.
+jeans|我想试试这条牛仔裤。|I’d like to try on these jeans.|Wǒ xiǎng shìshi zhè tiáo niúzǎikù.
+trainers|我想试试这双运动鞋。|I’d like to try on these trainers.|Wǒ xiǎng shìshi zhè shuāng yùndòngxié.
+#bag|Say what you forgot|我忘带 (wǒ wàng dài) means “I forgot to bring”. Put the item before the final 了 (le).
+passport|我忘带护照了。|I forgot my passport.|Wǒ wàng dài hùzhào le.
+wallet|我忘带钱包了。|I forgot my wallet.|Wǒ wàng dài qiánbāo le.
+charger|我忘带充电器了。|I forgot my charger.|Wǒ wàng dài chōngdiànqì le.
+umbrella|我忘带雨伞了。|I forgot my umbrella.|Wǒ wàng dài yǔsǎn le.
+bank card|我忘带银行卡了。|I forgot my bank card.|Wǒ wàng dài yínhángkǎ le.
+#street|Find a place nearby|Start with 请问 (qǐngwèn) to get someone’s attention. Put the place between 附近有 (fùjìn yǒu) and 吗 (ma).
+pharmacy|请问，附近有药店吗？|Excuse me, is there a pharmacy nearby?|Qǐngwèn, fùjìn yǒu yàodiàn ma?
+ATM|请问，附近有取款机吗？|Excuse me, is there a cash machine nearby?|Qǐngwèn, fùjìn yǒu qǔkuǎnjī ma?
+bus stop|请问，附近有公交车站吗？|Excuse me, is there a bus stop nearby?|Qǐngwèn, fùjìn yǒu gōngjiāochē zhàn ma?
+convenience store|请问，附近有便利店吗？|Excuse me, is there a convenience store nearby?|Qǐngwèn, fùjìn yǒu biànlìdiàn ma?
+police station|请问，附近有派出所吗？|Excuse me, is there a police station nearby?|Qǐngwèn, fùjìn yǒu pàichūsuǒ ma?
+#travel|Suggest a way to get there|Put the ride after 坐 (zuò). End with 去吧 (qù ba) to suggest going that way together.
+underground train|我们坐地铁去吧。|Let’s take the metro.|Wǒmen zuò dìtiě qù ba.
+taxi|我们坐出租车去吧。|Let’s take a taxi.|Wǒmen zuò chūzūchē qù ba.
+bus|我们坐公交车去吧。|Let’s take the bus.|Wǒmen zuò gōngjiāochē qù ba.
+high-speed train|我们坐高铁去吧。|Let’s take the high-speed train.|Wǒmen zuò gāotiě qù ba.
+boat|我们坐船去吧。|Let’s go by boat.|Wǒmen zuò chuán qù ba.
+#weather|Ask about tomorrow|Use 下 (xià) for rain or snow, 刮 (guā) for wind and 起 (qǐ) for fog. Cold goes straight after 会 (huì).
+rain|明天会下雨吗？|Will it rain tomorrow?|Míngtiān huì xià yǔ ma?
+snow|明天会下雪吗？|Will it snow tomorrow?|Míngtiān huì xià xuě ma?
+wind|明天会刮风吗？|Will it be windy tomorrow?|Míngtiān huì guā fēng ma?
+fog|明天会起雾吗？|Will it be foggy tomorrow?|Míngtiān huì qǐ wù ma?
+cold|明天会冷吗？|Will it be cold tomorrow?|Míngtiān huì lěng ma?
+#health|Describe a new symptom|Put the symptom after 今天早上开始 (jīntiān zǎoshang kāishǐ) to say it started this morning.
+headache|我今天早上开始头疼。|My headache started this morning.|Wǒ jīntiān zǎoshang kāishǐ tóuténg.
+toothache|我今天早上开始牙疼。|My toothache started this morning.|Wǒ jīntiān zǎoshang kāishǐ yáténg.
+cough|我今天早上开始咳嗽。|I started coughing this morning.|Wǒ jīntiān zǎoshang kāishǐ késou.
+runny nose|我今天早上开始流鼻涕。|My nose started running this morning.|Wǒ jīntiān zǎoshang kāishǐ liú bítì.
+sore throat|我今天早上开始喉咙疼。|My throat started hurting this morning.|Wǒ jīntiān zǎoshang kāishǐ hóulong téng.
+#desk|Borrow something briefly|Place the object after 借用一下 (jièyòng yíxià). The 一下 (yíxià) makes it sound like a small favour.
+stapler|我能借用一下你的订书机吗？|Could I borrow your stapler for a moment?|Wǒ néng jièyòng yíxià nǐ de dìngshūjī ma?
+scissors|我能借用一下你的剪刀吗？|Could I borrow your scissors for a moment?|Wǒ néng jièyòng yíxià nǐ de jiǎndāo ma?
+pen|我能借用一下你的笔吗？|Could I borrow your pen for a moment?|Wǒ néng jièyòng yíxià nǐ de bǐ ma?
+ruler|我能借用一下你的尺子吗？|Could I borrow your ruler for a moment?|Wǒ néng jièyòng yíxià nǐ de chǐzi ma?
+eraser|我能借用一下你的橡皮吗？|Could I borrow your eraser for a moment?|Wǒ néng jièyòng yíxià nǐ de xiàngpí ma?
+#shop|Check before buying|家里 (jiā li) sets the scene at home. Ask 还有…吗 (hái yǒu…ma) to see what’s left.
+eggs|家里还有鸡蛋吗？|Have we still got eggs at home?|Jiā li hái yǒu jīdàn ma?
+bread|家里还有面包吗？|Have we still got bread at home?|Jiā li hái yǒu miànbāo ma?
+butter|家里还有黄油吗？|Have we still got butter at home?|Jiā li hái yǒu huángyóu ma?
+rice|家里还有大米吗？|Have we still got rice at home?|Jiā li hái yǒu dàmǐ ma?
+cooking oil|家里还有食用油吗？|Have we still got cooking oil at home?|Jiā li hái yǒu shíyòngyóu ma?
+#hobby|Make weekend plans|Put an activity after 周末一起去 (zhōumò yìqǐ qù). Ask with 吗 (ma) or suggest it with 吧 (ba).
+cycling|周末一起去骑车吗？|Want to go cycling together this weekend?|Zhōumò yìqǐ qù qí chē ma?
+swimming|周末一起去游泳吗？|Want to go swimming together this weekend?|Zhōumò yìqǐ qù yóuyǒng ma?
+hiking|周末一起去徒步吗？|Want to go hiking together this weekend?|Zhōumò yìqǐ qù túbù ma?
+playing tennis|周末一起去打网球吗？|Want to play tennis together this weekend?|Zhōumò yìqǐ qù dǎ wǎngqiú ma?
+camping|周末一起去露营吗？|Want to go camping together this weekend?|Zhōumò yìqǐ qù lùyíng ma?
+#pets|Ask about past pets|过 (guo) after 养 (yǎng) asks about someone’s experience of keeping a pet, even years ago.
+dog|你养过狗吗？|Have you ever had a dog?|Nǐ yǎng guo gǒu ma?
+cat|你养过猫吗？|Have you ever had a cat?|Nǐ yǎng guo māo ma?
+rabbit|你养过兔子吗？|Have you ever had a rabbit?|Nǐ yǎng guo tùzi ma?
+hamster|你养过仓鼠吗？|Have you ever had a hamster?|Nǐ yǎng guo cāngshǔ ma?
+parrot|你养过鹦鹉吗？|Have you ever had a parrot?|Nǐ yǎng guo yīngwǔ ma?
+#park|Pick a meeting spot|Put a landmark between 在 (zài) and 旁边 (pángbiān) for “by”. Finish with 见吧 (jiàn ba) for “let’s meet”.
+fountain|我们在喷泉旁边见吧。|Let’s meet by the fountain.|Wǒmen zài pēnquán pángbiān jiàn ba.
+pond|我们在池塘旁边见吧。|Let’s meet by the pond.|Wǒmen zài chítáng pángbiān jiàn ba.
+playground|我们在儿童游乐区旁边见吧。|Let’s meet by the playground.|Wǒmen zài értóng yóulèqū pángbiān jiàn ba.
+slide|我们在滑梯旁边见吧。|Let’s meet by the slide.|Wǒmen zài huátī pángbiān jiàn ba.
+swing|我们在秋千旁边见吧。|Let’s meet by the swing.|Wǒmen zài qiūqiān pángbiān jiàn ba.
+#local-zh|Add to your order|After 再来 (zài lái), count by the basket 笼 (lóng), portion 份 (fèn), cup 杯 (bēi) or bowl 碗 (wǎn).
+soup dumplings|再来一笼小笼包吧。|Let’s get another basket of soup dumplings.|Zài lái yì lóng xiǎolóngbāo ba.
+pan-fried buns|再来一份生煎吧。|Let’s get another portion of pan-fried buns.|Zài lái yí fèn shēngjiān ba.
+soy milk|再来一杯豆浆吧。|Let’s get another cup of soy milk.|Zài lái yì bēi dòujiāng ba.
+wontons|再来一碗馄饨吧。|Let’s get another bowl of wontons.|Zài lái yì wǎn húntun ba.
+scallion oil noodles|再来一碗葱油拌面吧。|Let’s get another bowl of scallion oil noodles.|Zài lái yì wǎn cōngyóu bànmiàn ba.

@@ -1,0 +1,22 @@
+cafe|At the café|Food & drink|Americano,vanilla latte,orange juice,strawberry milkshake,green tea,iced coffee,hot chocolate,milk,cookie,sandwich,croissant,slice of cake,muffin,ice cream,straw,takeaway cup
+body|Your body|Health|head,hair,eye,ear,nose,mouth,neck,shoulder,chest,belly,arm,hand,finger,leg,knee,foot
+fruit|Fruit stall|Food & drink|apple,pear,orange,lemon,banana,grapes,watermelon,strawberry,peach,cherries,pineapple,mango,kiwi,avocado,blueberries,persimmon
+veg|Fresh vegetables|Food & drink|carrot,potato,onion,garlic,tomato,cucumber,aubergine,mushroom,broccoli,cabbage,lettuce,sweetcorn,radish,chilli pepper,pumpkin,spring onion
+kitchen|In the kitchen|At home|fridge,microwave,rice cooker,kettle,frying pan,saucepan,kitchen knife,chopping board,plate,bowl,chopsticks,spoon,fork,glass,mug,apron
+home|Around the house|At home|sofa,armchair,lamp,television,bed,pillow,blanket,wardrobe,window,curtains,door,keys,table,chair,bookshelf,clock
+bath|Wash & clean|At home|toothbrush,toothpaste,soap,shampoo,towel,comb,hair dryer,mirror,shower,bathtub,toilet,toilet paper,washing machine,laundry basket,broom,vacuum cleaner
+wear|Getting dressed|Out & about|T-shirt,shirt,jumper,jacket,dress,skirt,jeans,shorts,coat,socks,trainers,boots,cap,scarf,gloves,belt
+bag|In my bag|Out & about|backpack,wallet,cash,bank card,mobile phone,charger,earbuds,camera,umbrella,sunglasses,water bottle,watch,passport,ticket,map,tissues
+street|On the street|Out & about|pedestrian crossing,traffic lights,bus stop,bridge,stairs,lift,escalator,bench,street lamp,postbox,bin,ATM,pharmacy,convenience store,hospital,police station
+travel|Getting around|Out & about|bicycle,motorbike,car,taxi,bus,tram,underground train,high-speed train,plane,helicopter,boat,lorry,wheelchair,suitcase,seat belt,helmet
+weather|What’s the weather?|Out & about|sun,cloud,rain,snow,wind,lightning,fog,rainbow,moon,stars,spring,summer,autumn,winter,hot,cold
+health|At the pharmacy|Health|thermometer,plaster,bandage,tablets,eye drops,cough syrup,ointment,face mask,crutches,stethoscope,headache,toothache,cough,runny nose,fever,sore throat
+desk|At my desk|At home|laptop,keyboard,mouse,printer,headphones,notebook,pen,pencil,eraser,scissors,ruler,glue,stapler,paper clip,calendar,book
+shop|Grocery basket|Food & drink|eggs,bread,cheese,butter,yoghurt,tofu,chicken,beef,fish,prawns,rice,flour,salt,sugar,cooking oil,honey
+hobby|Time off|Leisure|reading,drawing,taking photos,cooking,dancing,singing,playing guitar,playing piano,running,swimming,cycling,hiking,playing football,playing tennis,fishing,camping
+pets|Animals|Leisure|dog,cat,rabbit,hamster,goldfish,turtle,parrot,horse,cow,pig,sheep,goat,duck,hen,squirrel,pigeon
+park|In the park|Leisure|tree,flower,leaf,grass,pond,river,mountain,path,fountain,playground,slide,swing,kite,ball,butterfly,bee
+local-ko|Korean favourites|Food & drink|gimbap,tteokbokki,bibimbap,kimchi,bulgogi,grilled pork belly,hotteok,shaved ice
+local-zh|A taste of Shanghai|Food & drink|soup dumplings,pan-fried buns,scallion pancakes,soy milk,fried dough sticks,wontons,scallion oil noodles,braised pork belly
+local-ja|Tokyo favourites|Food & drink|rice ball,ramen,sushi,tempura,octopus balls,grilled chicken skewers,miso soup,fish-shaped cake
+local-es|A taste of Madrid|Food & drink|potato omelette,churros,squid sandwich,ham croquettes,gazpacho,patatas bravas,olives,milk coffee

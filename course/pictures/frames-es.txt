@@ -1,0 +1,114 @@
+#cafe|Order a drink to go|At the counter, start with ¿Me pones…? and finish with para llevar to take your drink away.
+strawberry milkshake|¿Me pones un batido de fresa para llevar?|Could I have a strawberry milkshake to go?
+vanilla latte|¿Me pones un latte de vainilla para llevar?|Could I have a vanilla latte to go?
+Americano|¿Me pones un café americano para llevar?|Could I have an Americano to go?
+orange juice|¿Me pones un zumo de naranja para llevar?|Could I have an orange juice to go?
+green tea|¿Me pones un té verde para llevar?|Could I have a green tea to go?
+#body|Say where it hurts|Me tells us who’s hurting, so use el or la for the body part. Desde esta mañana tells us when it started.
+shoulder|Me duele el hombro desde esta mañana.|My shoulder’s been hurting since this morning.
+hand|Me duele la mano desde esta mañana.|My hand’s been hurting since this morning.
+leg|Me duele la pierna desde esta mañana.|My leg’s been hurting since this morning.
+knee|Me duele la rodilla desde esta mañana.|My knee’s been hurting since this morning.
+neck|Me duele el cuello desde esta mañana.|My neck’s been hurting since this morning.
+#fruit|Check if it’s ripe|Listen for the last vowel. Use maduro with el and madura with la.
+mango|¿Está ya maduro el mango?|Is the mango ripe yet?
+pineapple|¿Está ya madura la piña?|Is the pineapple ripe yet?
+avocado|¿Está ya maduro el aguacate?|Is the avocado ripe yet?
+watermelon|¿Está ya madura la sandía?|Is the watermelon ripe yet?
+peach|¿Está ya maduro el melocotón?|Is the peach ripe yet?
+#veg|Ask to leave something out|Lo stands for the dish you just ordered. Put the ingredient straight after sin.
+onion|¿Me lo puedes poner sin cebolla?|Could I have it without onion?
+garlic|¿Me lo puedes poner sin ajo?|Could I have it without garlic?
+tomato|¿Me lo puedes poner sin tomate?|Could I have it without tomato?
+cucumber|¿Me lo puedes poner sin pepino?|Could I have it without cucumber?
+sweetcorn|¿Me lo puedes poner sin maíz dulce?|Could I have it without sweetcorn?
+#kitchen|Ask someone to pass it|Use el, la or los to point out the thing on the table. Por favor can go at the end.
+spoon|¿Me pasas la cuchara, por favor?|Could you pass me the spoon, please?
+fork|¿Me pasas el tenedor, por favor?|Could you pass me the fork, please?
+chopsticks|¿Me pasas los palillos, por favor?|Could you pass me the chopsticks, please?
+plate|¿Me pasas el plato, por favor?|Could you pass me the plate, please?
+bowl|¿Me pasas el cuenco, por favor?|Could you pass me the bowl, please?
+#home|Say where the keys are|Las llaves takes están because you’re talking about several keys. After al lado, de and el join to make del.
+sofa|Las llaves están al lado del sofá.|The keys are next to the sofa.
+lamp|Las llaves están al lado de la lámpara.|The keys are next to the lamp.
+television|Las llaves están al lado de la tele.|The keys are next to the TV.
+pillow|Las llaves están al lado de la almohada.|The keys are next to the pillow.
+armchair|Las llaves están al lado del sillón.|The keys are next to the armchair.
+#bath|Find something in the house|¿Dónde has dejado…? asks where someone put something. Keep the same opening for every item.
+towel|¿Dónde has dejado la toalla?|Where did you put the towel?
+shampoo|¿Dónde has dejado el champú?|Where did you put the shampoo?
+hair dryer|¿Dónde has dejado el secador?|Where did you put the hair dryer?
+broom|¿Dónde has dejado la escoba?|Where did you put the broom?
+vacuum cleaner|¿Dónde has dejado la aspiradora?|Where did you put the vacuum cleaner?
+#wear|Ask for another colour|Use este or esta for one item and estos or estas for a pair. Tenéis addresses the shop staff.
+shirt|¿Tenéis esta camisa en otro color?|Does this shirt come in another colour?
+jumper|¿Tenéis este jersey en otro color?|Does this jumper come in another colour?
+jeans|¿Tenéis estos vaqueros en otro color?|Do these jeans come in another colour?
+boots|¿Tenéis estas botas en otro color?|Do these boots come in another colour?
+dress|¿Tenéis este vestido en otro color?|Does this dress come in another colour?
+#bag|Look for a lost item|Use mi for one thing and mis for a pair like gafas de sol. Por aquí narrows the search to nearby.
+wallet|¿Has visto mi cartera por aquí?|Have you seen my wallet around here?
+mobile phone|¿Has visto mi móvil por aquí?|Have you seen my phone around here?
+passport|¿Has visto mi pasaporte por aquí?|Have you seen my passport around here?
+umbrella|¿Has visto mi paraguas por aquí?|Have you seen my umbrella around here?
+sunglasses|¿Has visto mis gafas de sol por aquí?|Have you seen my sunglasses around here?
+#street|Find a place nearby|Ask ¿Hay…? to find out if there’s one nearby. Use un or una because any one will do.
+pharmacy|¿Hay una farmacia cerca de aquí?|Is there a pharmacy near here?
+bus stop|¿Hay una parada de autobús cerca de aquí?|Is there a bus stop near here?
+ATM|¿Hay un cajero automático cerca de aquí?|Is there an ATM near here?
+hospital|¿Hay un hospital cerca de aquí?|Is there a hospital near here?
+police station|¿Hay una comisaría cerca de aquí?|Is there a police station near here?
+#travel|Suggest how to get there|Put the vehicle straight after en. A rising ¿Vamos…? turns the plan into a suggestion.
+bus|¿Vamos en autobús?|Shall we go by bus?
+taxi|¿Vamos en taxi?|Shall we go by taxi?
+underground train|¿Vamos en metro?|Shall we take the underground?
+bicycle|¿Vamos en bici?|Shall we go by bike?
+car|¿Vamos en coche?|Shall we go by car?
+#weather|Check what’s visible|Desde ahí means “from where you are”. Use se ve for one thing and se ven for more than one.
+sun|¿Se ve el sol desde ahí?|Can you see the sun from there?
+moon|¿Se ve la luna desde ahí?|Can you see the moon from there?
+stars|¿Se ven las estrellas desde ahí?|Can you see the stars from there?
+rainbow|¿Se ve el arcoíris desde ahí?|Can you see the rainbow from there?
+cloud|¿Se ve esa nube desde ahí?|Can you see that cloud from there?
+#health|Say when it started|Tengo means “I have”. Put the symptom right after it and add desde anoche for “since last night”.
+headache|Tengo dolor de cabeza desde anoche.|I’ve had a headache since last night.
+toothache|Tengo dolor de muelas desde anoche.|I’ve had a toothache since last night.
+cough|Tengo tos desde anoche.|I’ve had a cough since last night.
+fever|Tengo fiebre desde anoche.|I’ve had a fever since last night.
+sore throat|Tengo dolor de garganta desde anoche.|I’ve had a sore throat since last night.
+#desk|Borrow something briefly|¿Me dejas…? asks to borrow something. Use tu for one thing and tus for tijeras.
+pen|¿Me dejas tu boli un momento?|Could I borrow your pen for a moment?
+eraser|¿Me dejas tu goma de borrar un momento?|Could I borrow your eraser for a moment?
+scissors|¿Me dejas tus tijeras un momento?|Could I borrow your scissors for a moment?
+stapler|¿Me dejas tu grapadora un momento?|Could I borrow your stapler for a moment?
+ruler|¿Me dejas tu regla un momento?|Could I borrow your ruler for a moment?
+#shop|Check before buying more|Nos queda asks what we have left. For more than one item, as with huevos, use nos quedan.
+eggs|¿Nos quedan huevos en casa?|Do we have any eggs left at home?
+bread|¿Nos queda pan en casa?|Do we have any bread left at home?
+butter|¿Nos queda mantequilla en casa?|Do we have any butter left at home?
+rice|¿Nos queda arroz en casa?|Do we have any rice left at home?
+cooking oil|¿Nos queda aceite en casa?|Do we have any cooking oil left at home?
+#hobby|Make a Sunday plan|Put the activity after ¿Te apetece…? Keep the verb in its basic form, like nadar or bailar.
+swimming|¿Te apetece nadar el domingo?|Do you fancy going swimming on Sunday?
+cycling|¿Te apetece montar en bici el domingo?|Do you fancy going cycling on Sunday?
+hiking|¿Te apetece hacer senderismo el domingo?|Do you fancy going hiking on Sunday?
+playing tennis|¿Te apetece jugar al tenis el domingo?|Do you fancy playing tennis on Sunday?
+taking photos|¿Te apetece hacer fotos el domingo?|Do you fancy taking photos on Sunday?
+#pets|Ask about past pets|Alguna vez adds “ever” to the question. Follow it with un or una and the animal.
+dog|¿Has tenido alguna vez un perro?|Have you ever had a dog?
+cat|¿Has tenido alguna vez un gato?|Have you ever had a cat?
+rabbit|¿Has tenido alguna vez un conejo?|Have you ever had a rabbit?
+turtle|¿Has tenido alguna vez una tortuga?|Have you ever had a turtle?
+parrot|¿Has tenido alguna vez un loro?|Have you ever had a parrot?
+#park|Suggest a meeting spot|Give the meeting place after en. Add a las cinco to agree on a time too.
+fountain|¿Nos vemos en la fuente a las cinco?|Shall we meet at the fountain at five?
+playground|¿Nos vemos en el parque infantil a las cinco?|Shall we meet at the playground at five?
+pond|¿Nos vemos en el estanque a las cinco?|Shall we meet at the pond at five?
+slide|¿Nos vemos en el tobogán a las cinco?|Shall we meet at the slide at five?
+swing|¿Nos vemos en el columpio a las cinco?|Shall we meet at the swing at five?
+#local-es|Order a plate to share|Una ración de is a serving of the dish. Add para compartir to tell the server it’s for the table.
+ham croquettes|Una ración de croquetas de jamón para compartir, por favor.|One serving of ham croquettes to share, please.
+patatas bravas|Una ración de patatas bravas para compartir, por favor.|One serving of patatas bravas to share, please.
+potato omelette|Una ración de tortilla de patatas para compartir, por favor.|One serving of potato omelette to share, please.
+olives|Una ración de aceitunas para compartir, por favor.|One serving of olives to share, please.
+churros|Una ración de churros para compartir, por favor.|One serving of churros to share, please.

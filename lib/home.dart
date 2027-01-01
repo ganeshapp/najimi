@@ -652,6 +652,16 @@ class You extends StatelessWidget {
                       ),
                     ),
                     const Divider(),
+                    ListTile(
+                      onTap: () => go(c, const SavedPictures()),
+                      leading: const Icon(Icons.collections_bookmark_outlined),
+                      title: const Text('Saved pictures'),
+                      trailing: Text(
+                        '${lib.saved.where((s) => s.startsWith("picture/${languageCode(lib.track)}/")).length}  ›',
+                        style: style(16, 800, teal),
+                      ),
+                    ),
+                    const Divider(),
                     live(p, () {
                       final offline = lib.all.where(p.hasAudio);
                       return ListTile(
@@ -702,7 +712,7 @@ class You extends StatelessWidget {
                 child: Column(
                   children: [
                     const Brand(),
-                    Text('馴染み   ·   1.3.0', style: style(13, 600, dim)),
+                    Text('馴染み   ·   1.4.0', style: style(13, 600, dim)),
                     TextButton(
                       onPressed: () => visit(c, 'https://www.gapp.in'),
                       child: const Text('Made by gapp  ↗'),
@@ -717,7 +727,7 @@ class You extends StatelessWidget {
                           () => showLicensePage(
                             context: c,
                             applicationName: 'Najimi',
-                            applicationVersion: '1.3.0',
+                            applicationVersion: '1.4.0',
                           ),
                       child: const Text('Open source licences'),
                     ),

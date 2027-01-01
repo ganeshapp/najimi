@@ -1,0 +1,315 @@
+#cafe|En la cafetería|At a Madrid counter, ¿Me pones…? is an everyday way to order. Add para llevar for takeaway.
+el café americano|¿Me pones un café americano, por favor?|Could I have an Americano, please?
+el latte de vainilla|¿El latte de vainilla lleva azúcar?|Is there sugar in the vanilla latte?
+el zumo de naranja|¿Tenéis zumo de naranja natural?|Do you have freshly squeezed orange juice?
+el batido de fresa|Para mí, un batido de fresa.|A strawberry milkshake for me.
+el té verde|¿Me traes un té verde con limón?|Could I have a green tea with lemon?
+el café con hielo|¿Me pones un café con hielo?|Could I have an iced coffee?
+el chocolate caliente|¡Qué bien sienta un chocolate caliente con este frío!|Hot chocolate really hits the spot in this cold!
+la leche|¿Me traes la leche aparte?|Could you bring the milk on the side?
+la galleta|¿Esta galleta lleva frutos secos?|Does this cookie contain nuts?
+el sándwich|¿Me calientas el sándwich, por favor?|Could you warm up the sandwich, please?
+el cruasán|¿Queda algún cruasán?|Are there any croissants left?
+la porción de tarta|¿Compartimos una porción de tarta?|Shall we share a slice of cake?
+el muffin|¿De qué es ese muffin?|What flavour is that muffin?
+el helado|¿Qué sabores de helado tenéis?|What ice cream flavours do you have?
+la pajita|Sin pajita, gracias.|No straw, thanks.
+el vaso para llevar|¿Me lo pones en un vaso para llevar?|Could you put it in a takeaway cup?
+#body|El cuerpo|Try me duele la cabeza for “my head hurts”. Switch to me duelen for a pair, as in me duelen los pies.
+la cabeza|Me duele la cabeza desde ayer.|I’ve had a headache since yesterday.
+el pelo|Hoy me voy a cortar el pelo.|I’m getting my hair cut today.
+el ojo|Me escuece el ojo derecho.|My right eye stings.
+la oreja|Tengo la oreja izquierda roja.|My left ear is red.
+la nariz|Tengo la nariz tapada.|My nose is blocked.
+la boca|¿Abro la boca un poco más?|Shall I open my mouth a bit wider?
+el cuello|Me duele el cuello al girar la cabeza.|My neck hurts when I turn my head.
+el hombro|Me duele aquí, en el hombro.|It hurts here, in my shoulder.
+el pecho|Noto una presión en el pecho.|I feel pressure in my chest.
+la barriga|Me duele la barriga después de comer.|My stomach hurts after I eat.
+el brazo|No puedo levantar el brazo.|I can’t lift my arm.
+la mano|Dame la mano para cruzar.|Hold my hand while we cross.
+el dedo|Me he pillado el dedo con la puerta.|I caught my finger in the door.
+la pierna|Se me ha dormido la pierna.|My leg’s gone to sleep.
+la rodilla|Me duele la rodilla al bajar las escaleras.|My knee hurts when I go downstairs.
+el pie|Me he torcido el pie.|I’ve twisted my foot.
+#fruit|La frutería|At a market counter, a kilo is un kilo. Just medio means half a kilo if the seller already knows what you want.
+la manzana|¿Me das una manzana para el camino?|Can I have an apple for the journey?
+la pera|¿Está madura esta pera?|Is this pear ripe?
+la naranja|¿Me pelas una naranja?|Could you peel an orange for me?
+el limón|¿Me pones una rodaja de limón?|Could I have a slice of lemon?
+el plátano|Este plátano aún está verde.|This banana’s still green.
+las uvas|¿A cuánto están las uvas?|How much are the grapes?
+la sandía|¿Me das media sandía?|Could I have half a watermelon?
+la fresa|Esta fresa está dulcísima.|This strawberry’s really sweet.
+el melocotón|¿Este melocotón es de los blandos?|Is this one of the soft peaches?
+las cerezas|Ponme medio kilo de cerezas, por favor.|Half a kilo of cherries, please.
+la piña|¿Me cortas la piña en trozos?|Could you cut the pineapple into chunks for me?
+el mango|Quería un mango para comer hoy.|I’d like a mango that’s ready to eat today.
+el kiwi|¿Partimos el kiwi por la mitad?|Shall we cut the kiwi in half?
+el aguacate|¿Me eliges un aguacate para mañana?|Could you pick out an avocado for tomorrow?
+los arándanos|¿Cuánto cuesta la bandeja de arándanos?|How much is the punnet of blueberries?
+el caqui|Me gusta el caqui cuando aún está duro.|I like persimmon while it’s still firm.
+#veg|Verduras y hortalizas|In Madrid, a frutería usually sells vegetables too. ¿A cuánto está…? asks the going price.
+la zanahoria|Solo necesito una zanahoria.|I only need one carrot.
+la patata|¿A cuánto está el kilo de patatas?|How much is a kilo of potatoes?
+la cebolla|Sin cebolla, por favor.|No onion, please.
+el ajo|¿Le echo otro diente de ajo?|Shall I add another clove of garlic?
+el tomate|Dame un tomate para ensalada, por favor.|I’d like a tomato for a salad, please.
+el pepino|¿Pelo el pepino?|Shall I peel the cucumber?
+la berenjena|¿Hacemos la berenjena al horno?|Shall we roast the aubergine?
+la seta|¿Cómo se llama esta seta?|What’s this mushroom called?
+el brócoli|Hoy hay brócoli de primero.|We’re having broccoli as a starter today.
+el repollo|¿Me das medio repollo?|Could I have half a cabbage?
+la lechuga|¿Has lavado la lechuga?|Have you washed the lettuce?
+el maíz dulce|¿Le ponemos maíz dulce a la ensalada?|Shall we add sweetcorn to the salad?
+el rabanito|Este rabanito pica un poco.|This radish has a bit of a kick.
+la guindilla|Con una guindilla basta.|One chilli pepper is enough.
+la calabaza|Voy a hacer una crema de calabaza.|I’m going to make pumpkin soup.
+la cebolleta|¿Corto la cebolleta en rodajas?|Shall I slice the spring onion?
+#kitchen|En la cocina|¿Me pasas…? works for anything within reach. For the salt, try ¿Me pasas la sal?
+la nevera|La leche está en la nevera.|The milk’s in the fridge.
+el microondas|¿Puedo meter esto en el microondas?|Can I put this in the microwave?
+la arrocera|¿Queda arroz en la arrocera?|Is there any rice left in the rice cooker?
+el hervidor|¿Llenas el hervidor de agua?|Could you fill the kettle with water?
+la sartén|¿Dónde guardas la sartén?|Where do you keep the frying pan?
+el cazo|Caliento la leche en un cazo.|I heat the milk in a saucepan.
+el cuchillo de cocina|¿Me pasas el cuchillo de cocina?|Could you pass me the kitchen knife?
+la tabla de cortar|Deja el pan en la tabla de cortar.|Leave the bread on the chopping board.
+el plato|¿Me pasas un plato limpio?|Could you pass me a clean plate?
+el cuenco|¿Tienes un cuenco más grande?|Have you got a bigger bowl?
+los palillos|No sé comer con palillos.|I don’t know how to eat with chopsticks.
+la cuchara|¿Me traes una cuchara?|Could you bring me a spoon?
+el tenedor|Me falta un tenedor.|I’m missing a fork.
+el vaso|¿Quieres un vaso de agua?|Would you like a glass of water?
+la taza|Siempre uso esta taza para el café.|I always use this mug for coffee.
+el delantal|¿Me atas el delantal?|Could you tie my apron for me?
+#home|En casa|Use hay to point out what’s there and está to locate a particular thing. Hay una silla. La silla está aquí.
+el sofá|Siéntate en el sofá.|Have a seat on the sofa.
+el sillón|Leo en el sillón junto a la ventana.|I read in the armchair by the window.
+la lámpara|¿Enciendes la lámpara de la mesilla?|Could you turn on the bedside lamp?
+la tele|¿Bajas un poco el volumen de la tele?|Could you turn the TV down a little?
+la cama|La maleta está debajo de la cama.|The suitcase is under the bed.
+la almohada|¿Me traes otra almohada?|Could you bring me another pillow?
+la manta|Hay una manta a los pies de la cama.|There’s a blanket at the foot of the bed.
+el armario|Cuelga el abrigo en el armario.|Hang your coat in the wardrobe.
+la ventana|¿Te importa si abro la ventana?|Do you mind if I open the window?
+las cortinas|¿Puedes cerrar las cortinas?|Can you close the curtains?
+la puerta|Cierra la puerta al salir, por favor.|Please close the door on your way out.
+las llaves|¿Has visto mis llaves?|Have you seen my keys?
+la mesa|Las llaves están encima de la mesa.|The keys are on the table.
+la silla|¿Está libre esta silla?|Is this chair free?
+la estantería|Hay sitio al lado de la estantería.|There’s room next to the bookshelf.
+el reloj de pared|El reloj de pared va un poco adelantado.|The clock on the wall is a little fast.
+#bath|Baño y limpieza|Se nos ha acabado… means we’ve run out. If it’s nearly gone, say queda poco or queda poca.
+el cepillo de dientes|Me he dejado el cepillo de dientes en casa.|I left my toothbrush at home.
+la pasta de dientes|Queda poca pasta de dientes.|We’re nearly out of toothpaste.
+el jabón|El jabón está al lado del lavabo.|The soap’s next to the sink.
+el champú|Se nos ha acabado el champú.|We’ve run out of shampoo.
+la toalla|¿Me das una toalla limpia?|Could I have a clean towel?
+el peine|¿Me prestas el peine?|Can I borrow your comb?
+el secador|¿Dónde está el secador?|Where’s the hair dryer?
+el espejo|Se ha empañado el espejo.|The mirror’s steamed up.
+la ducha|La ducha gotea.|The shower’s dripping.
+la bañera|Estoy llenando la bañera.|I’m running a bath.
+el váter|Se ha atascado el váter.|The toilet’s blocked.
+el papel higiénico|No queda papel higiénico.|There’s no toilet paper left.
+la lavadora|¿Pongo la lavadora ahora?|Shall I put the washing machine on now?
+el cesto de la ropa|Deja los calcetines en el cesto de la ropa.|Put your socks in the laundry basket.
+la escoba|¿Me pasas la escoba?|Could you pass me the broom?
+la aspiradora|Hoy paso yo la aspiradora.|I’ll do the vacuuming today.
+#wear|¿Qué me pongo?|Ask for a talla in clothes and a número in shoes. ¿Tenéis un número más? gets you the next shoe size up.
+la camiseta|¿Tenéis esta camiseta en otro color?|Does this T-shirt come in another colour?
+la camisa|¿Me puedo probar esta camisa?|Can I try on this shirt?
+el jersey|Este jersey pica un poco.|This jumper’s a bit itchy.
+la chaqueta|Me queda grande la chaqueta.|The jacket’s too big for me.
+el vestido|¿Tenéis este vestido en una talla menos?|Do you have this dress one size smaller?
+la falda|Me gusta el largo de la falda.|I like the length of the skirt.
+los vaqueros|¿Me podéis coger el bajo de los vaqueros?|Could you take up the hem of these jeans?
+los pantalones cortos|En verano suelo llevar pantalones cortos.|I usually wear shorts in summer.
+el abrigo|Coge el abrigo, que hace frío.|Grab your coat, it’s cold.
+los calcetines|Necesito dos pares de calcetines.|I need two pairs of socks.
+las zapatillas|¿Tenéis estas zapatillas en el cuarenta?|Do you have these trainers in size 40?
+las botas|Estas botas son comodísimas.|These boots are really comfortable.
+la gorra|¿Me puedo probar la gorra?|Can I try on the cap?
+la bufanda|¿De quién es esta bufanda?|Whose scarf is this?
+los guantes|No encuentro los guantes.|I can’t find my gloves.
+el cinturón|Este cinturón me queda corto.|This belt’s too short for me.
+#bag|En mi mochila|Me he dejado… en casa is a natural way to say you left something at home by mistake.
+la mochila|Mira en el bolsillo de la mochila.|Look in the pocket of the backpack.
+la cartera|Me he dejado la cartera en casa.|I left my wallet at home.
+el efectivo|¿Puedo pagar en efectivo?|Can I pay in cash?
+la tarjeta bancaria|¿Aceptáis esta tarjeta bancaria?|Do you accept this bank card?
+el móvil|¿Me llamas al móvil a ver si lo encuentro?|Could you ring my phone so I can find it?
+el cargador|¿Me prestas tu cargador?|Can I borrow your charger?
+los auriculares de botón|Uso auriculares de botón en el metro.|I use earbuds on the underground.
+la cámara|¿Has traído la cámara?|Did you bring the camera?
+el paraguas|¿Compartimos el paraguas?|Shall we share the umbrella?
+las gafas de sol|Me he dejado las gafas de sol en el coche.|I left my sunglasses in the car.
+la botella de agua|¿Puedo rellenar la botella de agua aquí?|Can I refill my water bottle here?
+el reloj de pulsera|Se me ha parado el reloj de pulsera.|My watch has stopped.
+el pasaporte|Llevo el pasaporte en la mochila.|I’ve got my passport in my backpack.
+el billete|¿Dónde compro el billete?|Where can I buy a ticket?
+el mapa|¿Me lo señalas en el mapa?|Could you point it out on the map?
+los pañuelos de papel|¿Tienes pañuelos de papel?|Do you have any tissues?
+#street|Por la calle|Todo recto means straight ahead. If someone says está enfrente de, look across from the place they name.
+el paso de peatones|Cruza por el paso de peatones.|Cross at the pedestrian crossing.
+el semáforo|Gira a la derecha en el segundo semáforo.|Turn right at the second set of traffic lights.
+la parada de autobús|¿Dónde está la parada de autobús más cercana?|Where’s the nearest bus stop?
+el puente|Está justo al cruzar el puente.|It’s just across the bridge.
+las escaleras|¿Subimos por las escaleras?|Shall we take the stairs up?
+el ascensor|¿Hay ascensor en esta estación?|Does this station have a lift?
+las escaleras mecánicas|Baja por las escaleras mecánicas.|Take the escalator down.
+el banco|¿Nos sentamos un rato en ese banco?|Shall we sit on that bench for a bit?
+la farola|Te espero debajo de la farola.|I’ll wait under the street lamp.
+el buzón|¿Hay algún buzón por aquí?|Is there a postbox around here?
+la papelera|No veo ninguna papelera.|I can’t see a bin anywhere.
+el cajero automático|¿Dónde hay un cajero automático?|Where can I find an ATM?
+la farmacia|Está enfrente de la farmacia.|It’s across from the pharmacy.
+la tienda 24 horas|Hay una tienda 24 horas en la esquina.|There’s a convenience store on the corner.
+el hospital|¿Por aquí se va al hospital?|Is this the way to the hospital?
+la comisaría|¿Se puede ir andando a la comisaría?|Can I walk to the police station?
+#travel|Cómo moverse|In Madrid, coger el metro means to take the underground. Use me bajo en… to name your stop.
+la bici|¿Vamos en bici al Retiro?|Shall we cycle to Retiro Park?
+la moto|¿Dónde puedo aparcar la moto?|Where can I park my motorbike?
+el coche|¿Cuánto se tarda en coche?|How long does it take by car?
+el taxi|¿Pedimos un taxi?|Shall we call a taxi?
+el autobús|¿Este autobús pasa por Atocha?|Does this bus go via Atocha?
+el tranvía|¿Dónde se coge el tranvía?|Where do you catch the tram?
+el metro|¿Qué línea de metro va a Sol?|Which underground line goes to Sol?
+el tren de alta velocidad|Vamos a Valencia en tren de alta velocidad.|We’re taking the high-speed train to Valencia.
+el avión|El avión sale con una hora de retraso.|The plane’s leaving an hour late.
+el helicóptero|¿Oyes el helicóptero?|Can you hear the helicopter?
+el barco|¿Cuánto se tarda en barco hasta la isla?|How long is the boat trip to the island?
+el camión|Alquilamos un camión para la mudanza.|We hired a lorry for the move.
+la silla de ruedas|¿Se puede entrar en silla de ruedas?|Is there wheelchair access?
+la maleta|¿Puedo dejar la maleta aquí?|Can I leave my suitcase here?
+el cinturón de seguridad|¿Te has puesto el cinturón de seguridad?|Have you put your seat belt on?
+el casco|¿También alquiláis el casco?|Do you rent out helmets too?
+#weather|¿Qué tiempo hace?|Hace calor describes the weather. Tengo calor tells someone how you feel. Both work with frío too.
+el sol|¡Por fin ha salido el sol!|The sun’s finally come out!
+la nube|No hay ni una nube.|There isn’t a single cloud.
+la lluvia|¿Esperamos a que pare la lluvia?|Shall we wait for the rain to stop?
+la nieve|Ya hay nieve en la sierra.|There’s already snow in the mountains.
+el viento|Hace mucho viento en la terraza.|It’s really windy out on the terrace.
+el relámpago|¿Has visto ese relámpago?|Did you see that flash of lightning?
+la niebla|Hay mucha niebla esta mañana.|It’s very foggy this morning.
+el arcoíris|¡Mira el arcoíris!|Look at the rainbow!
+la luna|Esta noche hay luna llena.|There’s a full moon tonight.
+las estrellas|Desde aquí se ven muy bien las estrellas.|You can see the stars clearly from here.
+la primavera|En primavera vamos mucho al parque.|We go to the park a lot in spring.
+el verano|¿Qué planes tienes para este verano?|What are your plans for this summer?
+el otoño|Me encanta Madrid en otoño.|I love Madrid in autumn.
+el invierno|¿Nieva mucho aquí en invierno?|Does it snow a lot here in winter?
+hace calor|Hoy hace calor hasta en la sombra.|It’s hot even in the shade today.
+hace frío|¿Hace frío fuera?|Is it cold outside?
+#health|En la farmacia|¿Desde cuándo? asks when it started. Desde ayer works for yesterday and desde anoche for last night.
+el termómetro|¿Tenéis un termómetro digital?|Do you have a digital thermometer?
+la tirita|¿Me das una tirita?|Could I have a plaster?
+la venda|¿Hay alguna venda más ancha?|Is there a wider bandage?
+los comprimidos|Me cuesta tragar los comprimidos.|I find it hard to swallow tablets.
+el colirio|Me he dejado el colirio en casa.|I left my eye drops at home.
+el jarabe para la tos|¿Qué sabor tiene este jarabe para la tos?|What flavour is this cough syrup?
+la pomada|¿Cuánto cuesta esta pomada?|How much is this ointment?
+la mascarilla|¿Se puede comprar una sola mascarilla?|Can I buy just one face mask?
+las muletas|¿Se pueden alquilar muletas aquí?|Can I rent crutches here?
+el fonendoscopio|¡Qué frío está el fonendoscopio!|The stethoscope feels so cold!
+el dolor de cabeza|Tengo dolor de cabeza desde ayer.|I’ve had a headache since yesterday.
+el dolor de muelas|El dolor de muelas no me ha dejado dormir.|My toothache kept me up all night.
+la tos|Por la noche tengo más tos.|My cough gets worse at night.
+me gotea la nariz|Me gotea la nariz desde ayer.|I’ve had a runny nose since yesterday.
+la fiebre|Anoche tuve fiebre.|I had a fever last night.
+el dolor de garganta|Me he levantado con dolor de garganta.|I woke up with a sore throat.
+#desk|En el escritorio|¿Me dejas…? is a quick way to borrow something. Add un momento to say you’ll only need it briefly.
+el portátil|¿Puedo cargar el portátil aquí?|Can I charge my laptop here?
+el teclado|Se me ha caído el café en el teclado.|I spilled coffee on the keyboard.
+el ratón|No me funciona el ratón.|My mouse isn’t working.
+la impresora|Se ha atascado el papel en la impresora.|There’s a paper jam in the printer.
+los auriculares de diadema|Prefiero los auriculares de diadema para trabajar.|I prefer over-ear headphones for work.
+el cuaderno|Me lo apunto en el cuaderno.|I’ll jot it down in my notebook.
+el boli|¿Me dejas un boli un momento?|Can I borrow a pen for a second?
+el lápiz|¿Lo puedo hacer a lápiz?|Can I do it in pencil?
+la goma de borrar|¿Tienes una goma de borrar?|Do you have an eraser?
+las tijeras|Las tijeras están en el cajón.|The scissors are in the drawer.
+la regla|¿Lo medimos con la regla?|Shall we measure it with the ruler?
+el pegamento|¿Tienes pegamento en barra?|Have you got a glue stick?
+la grapadora|¿Me dejas la grapadora?|Can I borrow the stapler?
+el clip|Sujeta las hojas con un clip.|Fasten the sheets with a paper clip.
+el calendario|Lo marco en el calendario.|I’ll mark it on the calendar.
+el libro|¿Has terminado el libro?|Have you finished the book?
+#shop|La cesta de la compra|At a Madrid deli counter, a quarter of a kilo is un cuarto. If you hear ¿Algo más?, you’re being asked if you’d like anything else.
+los huevos|¿Compramos media docena de huevos?|Shall we get half a dozen eggs?
+el pan|¿Queda pan de esta mañana?|Is there any bread left from this morning?
+el queso|¿Me pones un cuarto de queso en lonchas?|Could I have 250 grams of sliced cheese?
+la mantequilla|¿Tenéis mantequilla sin sal?|Do you have unsalted butter?
+el yogur|Tomo un yogur todas las mañanas.|I have a yoghurt every morning.
+el tofu|¿Dónde está el tofu?|Where’s the tofu?
+el pollo|¿Me cortas el pollo en trozos?|Could you cut the chicken into pieces?
+la carne de ternera|Quería carne de ternera para guisar.|I’d like some beef for a stew.
+el pescado|¿Me limpias el pescado, por favor?|Could you clean the fish for me, please?
+las gambas|¿Cuánto cuestan las gambas?|How much are the prawns?
+el arroz|Nos queda medio paquete de arroz.|We’ve got half a packet of rice left.
+la harina|¿Este pan lleva harina de trigo?|Does this bread contain wheat flour?
+la sal|¿Me pasas la sal?|Could you pass the salt?
+el azúcar|El café lo tomo sin azúcar.|I have my coffee without sugar.
+el aceite|Nos queda poco aceite para freír.|We’re low on cooking oil for frying.
+la miel|¿Quieres un poco de miel en el té?|Would you like a little honey in your tea?
+#hobby|Tiempo libre|¿Te apetece…? is a relaxed invitation. Add an activity like salir a correr, then a time like esta tarde.
+leer|Me gusta leer en el metro.|I like reading on the underground.
+dibujar|Estoy aprendiendo a dibujar.|I’m learning to draw.
+hacer fotos|Es un buen sitio para hacer fotos.|It’s a good spot for taking photos.
+cocinar|Me encanta cocinar para mis amigos.|I love cooking for my friends.
+bailar|¿Te apetece salir a bailar?|Do you fancy going dancing?
+cantar|¿Te gusta cantar en el coche?|Do you like singing in the car?
+tocar la guitarra|Mi hermana me enseñó a tocar la guitarra.|My sister taught me to play the guitar.
+tocar el piano|¿Sabes tocar el piano?|Can you play the piano?
+correr|¿Te apetece salir a correr esta tarde?|Do you fancy going for a run this afternoon?
+nadar|Voy a nadar dos veces por semana.|I go swimming twice a week.
+montar en bici|¿Vamos a montar en bici el domingo?|Shall we go cycling on Sunday?
+hacer senderismo|Nos gusta hacer senderismo por la sierra.|We like hiking in the mountains.
+jugar al fútbol|Quedamos para jugar al fútbol los sábados.|We meet up to play football on Saturdays.
+jugar al tenis|¿Te apetece jugar al tenis mañana?|Do you fancy playing tennis tomorrow?
+pescar|¿Dónde sueles ir a pescar?|Where do you usually go fishing?
+ir de acampada|Este verano queremos ir de acampada.|We want to go camping this summer.
+#pets|Los animales|For a pet’s name, ask ¿Cómo se llama? To check if you can pet a dog, try ¿Puedo acariciarlo?
+el perro|¿Cómo se llama tu perro?|What’s your dog’s name?
+el gato|Mi gato duerme en el sofá.|My cat sleeps on the sofa.
+el conejo|¡Qué orejas tan largas tiene ese conejo!|That rabbit has such long ears!
+el hámster|Mi hámster sale de noche.|My hamster comes out at night.
+el pez dorado|Hay un pez dorado en la pecera.|There’s a goldfish in the tank.
+la tortuga|La tortuga se ha metido en el agua.|The turtle’s gone into the water.
+el loro|¿Tu loro habla?|Can your parrot talk?
+el caballo|Aprendí a montar a caballo de pequeña.|I learnt to ride a horse as a little girl.
+la vaca|La vaca está comiendo hierba.|The cow’s eating grass.
+el cerdo|¿Cuánto pesa ese cerdo?|How much does that pig weigh?
+la oveja|¿Puedo darle de comer a la oveja?|Can I feed the sheep?
+la cabra|La cabra está junto a la valla.|The goat’s by the fence.
+el pato|Mira cómo nada ese pato.|Look at that duck swimming.
+la gallina|La gallina ha puesto un huevo.|The hen’s laid an egg.
+la ardilla|¿Ves la ardilla en el árbol?|Can you see the squirrel in the tree?
+la paloma|Se ha posado una paloma en el balcón.|A pigeon’s landed on the balcony.
+#park|En el parque|¿Quedamos en…? suggests a meeting point. In Madrid’s Retiro Park, agree on a particular entrance or fountain.
+el árbol|¿Nos sentamos a la sombra de ese árbol?|Shall we sit in the shade of that tree?
+la flor|¿Cómo se llama esta flor?|What’s this flower called?
+la hoja|Ha caído una hoja en el agua.|A leaf has fallen into the water.
+el césped|¿Podemos sentarnos en el césped?|Can we sit on the grass?
+el estanque|¿Damos una vuelta al estanque?|Shall we walk around the pond?
+el río|¿Paseamos junto al río?|Shall we walk by the river?
+la montaña|¿Has subido a esa montaña?|Have you climbed that mountain?
+el camino|¿Adónde lleva este camino?|Where does this path lead?
+la fuente|¿Quedamos en la fuente?|Shall we meet at the fountain?
+el parque infantil|Hay un parque infantil cerca de la entrada.|There’s a playground near the entrance.
+el tobogán|¿Quieres tirarte por el tobogán?|Do you want to go down the slide?
+el columpio|¿Me empujas en el columpio?|Can you give me a push on the swing?
+la cometa|Hace buen día para volar la cometa.|It’s a good day to fly a kite.
+la pelota|¿Me pasas la pelota?|Could you pass me the ball?
+la mariposa|Se ha posado una mariposa en la flor.|A butterfly landed on the flower.
+la abeja|Ha entrado una abeja por la ventana.|A bee’s flown in through the window.
+#local-es|Sabores de Madrid|For a wedge of tortilla, ask for un pincho. If you hear ¿Con o sin cebolla?, you get to choose whether it has onion.
+la tortilla de patatas|Un pincho de tortilla de patatas, por favor.|A wedge of potato omelette, please.
+los churros|¿Pedimos churros con chocolate?|Shall we order churros with hot chocolate?
+el bocadillo de calamares|¿Dónde hacen un buen bocadillo de calamares?|Where do they make a good squid sandwich?
+las croquetas de jamón|¿Cuántas croquetas de jamón vienen en la ración?|How many ham croquettes come in a portion?
+el gazpacho|¿Me traes un vaso de gazpacho?|Could I have a glass of gazpacho?
+las patatas bravas|¿Pica mucho la salsa de las patatas bravas?|Is the sauce on the patatas bravas very spicy?
+las aceitunas|¿Estas aceitunas tienen hueso?|Do these olives have stones?
+el café con leche|Un café con leche en vaso, por favor.|A coffee with milk in a glass, please.

@@ -1,0 +1,114 @@
+#cafe|Order a drink to go|한 잔 counts one drink. Keep 포장해 주세요 at the end to take it with you.
+strawberry milkshake|딸기 셰이크 한 잔 포장해 주세요.|One strawberry milkshake to go, please.
+vanilla latte|바닐라 라테 한 잔 포장해 주세요.|One vanilla latte to go, please.
+Americano|아메리카노 한 잔 포장해 주세요.|One Americano to go, please.
+orange juice|오렌지 주스 한 잔 포장해 주세요.|One orange juice to go, please.
+green tea|녹차 한 잔 포장해 주세요.|One green tea to go, please.
+#body|Say where it hurts|Start with 오른쪽 for the right side. Before 아파요, use 이 after a final consonant and 가 after a vowel.
+shoulder|오른쪽 어깨가 아파요.|My right shoulder hurts.
+hand|오른쪽 손이 아파요.|My right hand hurts.
+leg|오른쪽 다리가 아파요.|My right leg hurts.
+knee|오른쪽 무릎이 아파요.|My right knee hurts.
+ear|오른쪽 귀가 아파요.|My right ear hurts.
+#fruit|Check the price for two|두 개에 sets the price question up for two pieces of fruit. To ask about just one, say 한 개에.
+apple|사과 두 개에 얼마예요?|How much for two apples?
+pear|배 두 개에 얼마예요?|How much for two pears?
+peach|복숭아 두 개에 얼마예요?|How much for two peaches?
+mango|망고 두 개에 얼마예요?|How much for two mangoes?
+avocado|아보카도 두 개에 얼마예요?|How much for two avocados?
+#veg|Ask to leave something out|Name the ingredient first. Use 은 after a final consonant or 는 after a vowel to single it out.
+onion|양파는 빼 주실 수 있어요?|Could you leave out the onion?
+garlic|마늘은 빼 주실 수 있어요?|Could you leave out the garlic?
+cucumber|오이는 빼 주실 수 있어요?|Could you leave out the cucumber?
+mushroom|버섯은 빼 주실 수 있어요?|Could you leave out the mushrooms?
+spring onion|대파는 빼 주실 수 있어요?|Could you leave out the spring onion?
+#kitchen|Ask someone to pass it|좀 softens the request. 건네주실래요? asks the person to hand you something within reach.
+spoon|숟가락 좀 건네주실래요?|Could you pass me the spoon?
+fork|포크 좀 건네주실래요?|Could you pass me the fork?
+chopsticks|젓가락 좀 건네주실래요?|Could you pass me the chopsticks?
+plate|접시 좀 건네주실래요?|Could you pass me the plate?
+bowl|그릇 좀 건네주실래요?|Could you pass me the bowl?
+#home|Say where the bag is|Put the landmark before 옆에, even though English puts it after “next to”.
+sofa|가방은 소파 옆에 있어요.|The bag’s next to the sofa.
+bed|가방은 침대 옆에 있어요.|The bag’s next to the bed.
+wardrobe|가방은 옷장 옆에 있어요.|The bag’s next to the wardrobe.
+door|가방은 문 옆에 있어요.|The bag’s next to the door.
+bookshelf|가방은 책장 옆에 있어요.|The bag’s next to the bookshelf.
+#bath|Find something in the house|어디에 means “where”. 두셨어요? politely asks where the other person put something.
+towel|수건 어디에 두셨어요?|Where did you put the towels?
+shampoo|샴푸 어디에 두셨어요?|Where did you put the shampoo?
+hair dryer|드라이기 어디에 두셨어요?|Where did you put the hair dryer?
+broom|빗자루 어디에 두셨어요?|Where did you put the broom?
+vacuum cleaner|청소기 어디에 두셨어요?|Where did you put the vacuum cleaner?
+#wear|Ask for another colour|이 points to the item in your hand. 다른 색도 asks if there are other colours too.
+shirt|이 셔츠 다른 색도 있나요?|Does this shirt come in other colours?
+jacket|이 재킷 다른 색도 있나요?|Does this jacket come in other colours?
+dress|이 원피스 다른 색도 있나요?|Does this dress come in other colours?
+cap|이 모자 다른 색도 있나요?|Does this cap come in other colours?
+trainers|이 운동화 다른 색도 있나요?|Do these trainers come in other colours?
+#bag|Look for a lost item|혹시 adds “by any chance”. Put 제 before the item to say it belongs to you.
+wallet|혹시 제 지갑 보셨어요?|Have you seen my wallet by any chance?
+mobile phone|혹시 제 휴대폰 보셨어요?|Have you seen my phone by any chance?
+passport|혹시 제 여권 보셨어요?|Have you seen my passport by any chance?
+umbrella|혹시 제 우산 보셨어요?|Have you seen my umbrella by any chance?
+earbuds|혹시 제 이어폰 보셨어요?|Have you seen my earbuds by any chance?
+#street|Check the walking time|여기서 means “from here”. Attach 까지 to the place you want to reach.
+pharmacy|여기서 약국까지 걸어서 몇 분 걸려요?|How many minutes is the walk from here to the pharmacy?
+bus stop|여기서 버스 정류장까지 걸어서 몇 분 걸려요?|How many minutes is the walk from here to the bus stop?
+convenience store|여기서 편의점까지 걸어서 몇 분 걸려요?|How many minutes is the walk from here to the convenience store?
+hospital|여기서 병원까지 걸어서 몇 분 걸려요?|How many minutes is the walk from here to the hospital?
+police station|여기서 경찰서까지 걸어서 몇 분 걸려요?|How many minutes is the walk from here to the police station?
+#travel|Suggest how to get there|Put the vehicle before 타고 갈까요? to suggest taking it together.
+bus|우리 버스 타고 갈까요?|Shall we take the bus?
+taxi|우리 택시 타고 갈까요?|Shall we take a taxi?
+underground train|우리 지하철 타고 갈까요?|Shall we take the underground?
+bicycle|우리 자전거 타고 갈까요?|Shall we go by bike?
+high-speed train|우리 고속철 타고 갈까요?|Shall we take the high-speed train?
+#weather|Point out the view|여기서도 means “even from here”. Add 이 or 가 to the thing you can see, then ask 보여요?
+rainbow|여기서도 무지개가 보여요?|Can you see the rainbow from here too?
+moon|여기서도 달이 보여요?|Can you see the moon from here too?
+stars|여기서도 별이 보여요?|Can you see the stars from here too?
+sun|여기서도 해가 보여요?|Can you see the sun from here too?
+cloud|여기서도 구름이 보여요?|Can you see the clouds from here too?
+#health|Check what a pharmacy sells|Attach 도 to the item to ask if the shop sells that too. 혹시 makes the question less direct.
+thermometer|혹시 체온계도 파세요?|Do you happen to sell thermometers too?
+plaster|혹시 반창고도 파세요?|Do you happen to sell plasters too?
+bandage|혹시 붕대도 파세요?|Do you happen to sell bandages too?
+face mask|혹시 마스크도 파세요?|Do you happen to sell face masks too?
+eye drops|혹시 안약도 파세요?|Do you happen to sell eye drops too?
+#desk|Borrow something briefly|잠깐 tells the owner you only need a moment. 써도 될까요? asks permission to use it.
+pen|잠깐 볼펜 써도 될까요?|Could I use your pen for a moment?
+eraser|잠깐 지우개 써도 될까요?|Could I use your eraser for a moment?
+scissors|잠깐 가위 써도 될까요?|Could I use your scissors for a moment?
+stapler|잠깐 스테이플러 써도 될까요?|Could I use your stapler for a moment?
+laptop|잠깐 노트북 써도 될까요?|Could I use your laptop for a moment?
+#shop|Check before buying more|집에 sets the place. 남아 있어요? asks if there’s any left there.
+eggs|집에 달걀 남아 있어요?|Do we have any eggs left at home?
+bread|집에 빵 남아 있어요?|Do we have any bread left at home?
+butter|집에 버터 남아 있어요?|Do we have any butter left at home?
+rice|집에 쌀 남아 있어요?|Do we have any rice left at home?
+cooking oil|집에 식용유 남아 있어요?|Do we have any cooking oil left at home?
+#hobby|Share a new interest|요즘 means “these days”. Put 에 after the activity to show what’s caught your interest.
+cooking|요즘 요리에 관심이 있어요.|I’m interested in cooking these days.
+swimming|요즘 수영에 관심이 있어요.|I’m interested in swimming these days.
+hiking|요즘 등산에 관심이 있어요.|I’m interested in hiking these days.
+playing tennis|요즘 테니스에 관심이 있어요.|I’m interested in tennis these days.
+camping|요즘 캠핑에 관심이 있어요.|I’m interested in camping these days.
+#pets|Ask about past pets|키워 본 적 있어요? asks if someone has ever kept that kind of animal. Use 을 after a consonant or 를 after a vowel.
+dog|개를 키워 본 적 있어요?|Have you ever had a dog?
+cat|고양이를 키워 본 적 있어요?|Have you ever had a cat?
+rabbit|토끼를 키워 본 적 있어요?|Have you ever had a rabbit?
+horse|말을 키워 본 적 있어요?|Have you ever kept a horse?
+goldfish|금붕어를 키워 본 적 있어요?|Have you ever had a goldfish?
+#park|Suggest a meeting spot|앞에서 puts your meeting in front of the landmark. 만날까요? invites the other person to agree.
+fountain|분수 앞에서 만날까요?|Shall we meet in front of the fountain?
+playground|놀이터 앞에서 만날까요?|Shall we meet in front of the playground?
+slide|미끄럼틀 앞에서 만날까요?|Shall we meet in front of the slide?
+swing|그네 앞에서 만날까요?|Shall we meet in front of the swings?
+tree|나무 앞에서 만날까요?|Shall we meet in front of the tree?
+#local-ko|Invite someone out to eat|먹으러 means “to eat”. Add 갈까요? to suggest going out for the dish you named.
+bibimbap|오늘 비빔밥 먹으러 갈까요?|Shall we go out for bibimbap today?
+tteokbokki|오늘 떡볶이 먹으러 갈까요?|Shall we go out for tteokbokki today?
+bulgogi|오늘 불고기 먹으러 갈까요?|Shall we go out for bulgogi today?
+grilled pork belly|오늘 삼겹살 먹으러 갈까요?|Shall we go out for grilled pork belly today?
+shaved ice|오늘 빙수 먹으러 갈까요?|Shall we go out for shaved ice today?

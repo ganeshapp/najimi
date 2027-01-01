@@ -24,8 +24,19 @@ Each course contains thirty 30-minute lessons. That’s 120 hours across the lib
 - **Listen** to a whole exchange, learn it in pieces, then speak in the pauses before the other person answers. Earlier phrases return in later lessons, even across level changes. Each new course picks up a thread from the one before.
 - **Take a role** for just the conversational practice or choose **Review** to answer from memory. All three modes have their own bookmarks. The player resumes with a two-second lead-in.
 - **Explore** sentences, words and grammar without downloading audio. Search in English or the local script. Type Spanish without accents, use Mandarin pinyin with or without tones, or enter Japanese rōmaji with or without macrons. Choose **All levels** in Korean to include the other four courses. Tap a line for its notes, related clips and recording position.
+- **Pictures** in Explore opens a visual dictionary of 296 words in 19 topics per language. Tap the dots in eight scenes, from a café to a kitchen. Open any picture for a sentence, swipe to nearby words and save favourites in **You → Saved pictures**. Tap **Swap the word** to change a sentence by choosing a different object. Switch off labels for recall or try **Find it** for a short matching round. The dictionary works offline, even before your first lesson download.
 - **Practise** with a listening question or try saying a reply before revealing the model. Save lines for later. Review intervals grow when you remember them.
 - **You** holds reading preferences, saved material, downloads and progress. Toggle rōmaji and pinyin independently. No account, microphone, analytics or system speech voices are required.
+
+## Try a sentence with Pictures
+
+Open **Explore → Pictures → Health → Your body**. Tap the shoulder to see the word. Choose **Swap the word**, then tap the hand. In Korean, watch 어깨가 become 손이 in the same sentence.
+
+<p>
+  <img src="docs/pictures/collections.webp" width="30%" alt="Browse the Korean café and everyday collections">
+  <img src="docs/pictures/body.webp" width="30%" alt="Choose a body part on an illustration">
+  <img src="docs/pictures/swap.webp" width="30%" alt="Practise saying that your right hand hurts in Korean">
+</p>
 
 ## Installing and managing audio
 
@@ -53,6 +64,6 @@ The release build uses the local Android development keystore. Builds signed on 
 
 The [course production notes](tools/README.md) cover the lesson format, synthetic voices, timing and archive checks. Korean 1 uses the original [Everyday V3](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v3) recordings. The app is independent of Teum and contains only everyday language material.
 
-[City artwork](tools/artwork.md) · [Manrope licence](assets/OFL-Manrope.txt)
+[Picture dictionary](tools/pictures.md) · [City artwork](tools/artwork.md) · [Manrope licence](assets/OFL-Manrope.txt)
 
 Made by [gapp](https://www.gapp.in)

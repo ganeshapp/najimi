@@ -6,10 +6,14 @@ import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'model.dart';
+import 'picture_book.dart';
 import 'player.dart';
 
 part 'home.dart';
 part 'reading.dart';
+part 'pictures.dart';
+part 'picture_cards.dart';
+part 'picture_scenes.dart';
 part 'lesson.dart';
 part 'practice.dart';
 part 'widgets.dart';
@@ -38,6 +42,27 @@ class Library extends ChangeNotifier {
   late String track;
   late Set<String> saved, passed;
   late Map<String, dynamic> recall;
+  bool browsingPictures = false;
+  final _pictureBooks = <String, Future<PictureBook>>{};
+  Future<PictureBook> pictures(String code) =>
+      _pictureBooks.putIfAbsent(code, () => PictureBook.load(code));
+  bool get pictureLabels => setting('pictureLabels');
+  bool get showPictureReading => switch (languageCode(track)) {
+    'ko' => prefs.getBool('pictureKorean') ?? false,
+    'zh' => setting('pinyin'),
+    'ja' => setting('romaji'),
+    _ => false,
+  };
+  void openPicture(PictureWord w) {
+    final ids = prefs.getStringList('seenPictures')?.toSet() ?? <String>{};
+    if (!ids.add(w.key)) return;
+    prefs.setStringList('seenPictures', ids.toList());
+    notifyListeners();
+  }
+
+  Set<String> get seenPictures =>
+      (prefs.getStringList('seenPictures') ?? []).toSet();
+
   Library(this.all, this.prefs, this.player) {
     final last = prefs.getString('track');
     track = tracks.contains(last) ? last! : 'zh1';

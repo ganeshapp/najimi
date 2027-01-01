@@ -1,0 +1,315 @@
+#cafe|카페에서|Use 한 잔 for one drink and 두 잔 for two. At the counter, 포장이요 means you’re taking it to go.
+아메리카노|아메리카노 한 잔 주세요.|One Americano, please.|amerikano
+바닐라 라테|바닐라 라테는 덜 달게 해 주세요.|Could you make the vanilla latte less sweet?|banilla rate
+오렌지 주스|오렌지 주스 두 잔 주세요.|Two orange juices, please.|orenji juseu
+딸기 셰이크|딸기 셰이크 하나 주세요.|One strawberry milkshake, please.|ttalgi syeikeu
+녹차|따뜻한 녹차 있어요?|Do you have hot green tea?|nokcha
+아이스커피|아이스커피에 얼음 조금만 넣어 주세요.|Just a little ice in my iced coffee, please.|aiseukeopi
+핫초코|저는 핫초코로 할게요.|I’ll have the hot chocolate.|hatchoko
+우유|우유 좀 더 주실 수 있어요?|Could I have a little more milk?|uyu
+쿠키|쿠키도 하나 주세요.|A cookie too, please.|kuki
+샌드위치|이 샌드위치에 뭐가 들어가요?|What’s in this sandwich?|saendeuwichi
+크루아상|크루아상 좀 데워 주세요.|Could you warm up the croissant?|keuruasang
+조각 케이크|조각 케이크 하나 나눠 먹을까요?|Shall we share a slice of cake?|jogak keikeu
+머핀|머핀은 포장해 주세요.|The muffin’s to go, please.|meopin
+아이스크림|아이스크림 한 스쿱 추가해 주세요.|An extra scoop of ice cream, please.|aiseukeurim
+빨대|빨대는 안 주셔도 돼요.|I don’t need a straw, thanks.|ppaldae
+테이크아웃 컵|테이크아웃 컵에 담아 주실래요?|Could you put it in a takeaway cup?|teikeuaut keop
+#body|우리 몸|To say where it hurts, add 이 아파요 after a final consonant or 가 아파요 after a vowel. Try 손이 and 어깨가.
+머리|아침부터 머리가 아파요.|My head’s been hurting since this morning.|meori
+머리카락|옷에 머리카락이 붙었어요.|There’s a hair on your clothes.|meorikarak
+눈|왼쪽 눈이 따가워요.|My left eye stings.|nun
+귀|오른쪽 귀가 잘 안 들려요.|I can’t hear well in my right ear.|gwi
+코|코가 막혔어요.|My nose is blocked.|ko
+입|입을 크게 벌려 보세요.|Open your mouth wide, please.|ip
+목|자고 일어났더니 목이 뻐근해요.|I woke up with a stiff neck.|mok
+어깨|여기 어깨가 아파요.|My shoulder hurts right here.|eokkae
+가슴|가슴이 답답해요.|My chest feels tight.|gaseum
+배|밥을 먹고 나면 배가 아파요.|My stomach hurts after I eat.|bae
+팔|팔을 위로 들기 힘들어요.|It’s hard to raise my arm.|pal
+손|손이 너무 차가워요.|My hands are so cold.|son
+손가락|문에 손가락이 끼었어요.|I caught my finger in the door.|songarak
+다리|오래 걸어서 다리가 아파요.|My legs hurt from walking so much.|dari
+무릎|계단을 내려갈 때 무릎이 아파요.|My knee hurts when I go downstairs.|mureup
+발|이 신발을 신으면 발이 아파요.|My feet hurt when I wear these shoes.|bal
+#fruit|과일 가게|At a market, 한 송이 is one bunch of grapes. 한 팩 is one punnet and 한 통 is a whole melon.
+사과|사과 세 개 주세요.|Three apples, please.|sagwa
+배|이 배는 달아요?|Is this pear sweet?|bae
+오렌지|오렌지 하나 까 드릴까요?|Shall I peel an orange for you?|orenji
+레몬|물에 레몬 한 조각 넣어 주세요.|A slice of lemon in my water, please.|remon
+바나나|바나나가 아직 덜 익었어요.|The bananas aren’t ripe yet.|banana
+포도|포도 한 송이만 주세요.|Just one bunch of grapes, please.|podo
+수박|수박 한 통에 얼마예요?|How much for a whole watermelon?|subak
+딸기|딸기 두 팩 주세요.|Two punnets of strawberries, please.|ttalgi
+복숭아|딱딱한 복숭아도 있어요?|Do you have firm peaches too?|boksunga
+체리|체리 하나 먹어 봐도 돼요?|May I try a cherry?|cheri
+파인애플|파인애플 좀 잘라 주실 수 있어요?|Could you cut up the pineapple for me?|painaepeul
+망고|오늘 먹을 망고로 골라 주세요.|Could you pick a mango that’s ready to eat today?|manggo
+키위|키위는 반으로 잘라서 떠먹어요.|I halve the kiwi and eat it with a spoon.|kiwi
+아보카도|이 아보카도는 내일 먹어도 될까요?|Will this avocado be ready to eat tomorrow?|abokado
+블루베리|블루베리 한 팩 더 살까요?|Shall we get another punnet of blueberries?|beulluberi
+감|저는 아삭한 감을 좋아해요.|I like crunchy persimmons.|gam
+#veg|채소 가게|A bunch of greens is 한 단. Ask for 반만 주세요 if you only want half.
+당근|당근 하나만 있으면 돼요.|I only need one carrot.|danggeun
+감자|감자 한 봉지 주세요.|A bag of potatoes, please.|gamja
+양파|양파는 빼 주세요.|Leave out the onion, please.|yangpa
+마늘|마늘 좀 더 넣을까요?|Shall we add a bit more garlic?|maneul
+토마토|토마토는 잘 익은 걸로 주세요.|Ripe tomatoes, please.|tomato
+오이|오이 두 개만 사 와 주세요.|Please pick up just two cucumbers.|oi
+가지|가지 구워 먹을까요?|Shall we grill some aubergine?|gaji
+버섯|이 버섯은 이름이 뭐예요?|What’s this mushroom called?|beoseot
+브로콜리|브로콜리 좀 데쳐 주세요.|Could you blanch the broccoli?|beurokolli
+양배추|양배추 반 통만 주세요.|Just half a cabbage, please.|yangbaechu
+상추|상추 한 봉지 더 살까요?|Shall we get another bag of lettuce?|sangchu
+옥수수|옥수수 두 개 삶았어요.|I boiled two ears of sweetcorn.|oksusu
+래디시|샐러드에 래디시도 넣을까요?|Shall we add some radish to the salad too?|raedisi
+고추|안 매운 고추 있어요?|Do you have mild chilli peppers?|gochu
+호박|이 호박으로 죽을 끓일 거예요.|I’m going to make porridge with this pumpkin.|hobak
+대파|대파 한 단에 얼마예요?|How much is a bunch of spring onions?|daepa
+#kitchen|부엌에서|At a shared table, 좀 건네주세요 is a friendly way to ask someone to pass you something.
+냉장고|우유는 냉장고에 있어요.|The milk’s in the fridge.|naengjanggo
+전자레인지|전자레인지에 데워도 돼요?|Can I heat this in the microwave?|jeonjareinji
+밥솥|밥솥에 밥이 좀 남았어요.|There’s some rice left in the rice cooker.|bapsot
+주전자|주전자에 물 좀 받아 주세요.|Could you put some water in the kettle?|jujeonja
+프라이팬|프라이팬은 어디에 있어요?|Where’s the frying pan?|peuraipaen
+냄비|작은 냄비 좀 꺼내 주세요.|Could you get out the small saucepan?|naembi
+식칼|이 식칼은 잘 들어요.|This kitchen knife cuts really well.|sikkal
+도마|도마 위에 놓아 주세요.|Put it on the chopping board, please.|doma
+접시|앞에 있는 접시 좀 건네주세요.|Could you pass me the plate in front of you?|jeopsi
+그릇|조금 더 큰 그릇 있어요?|Do you have a slightly bigger bowl?|geureut
+젓가락|젓가락 한 벌 더 주세요.|One more pair of chopsticks, please.|jeotgarak
+숟가락|숟가락도 하나 주세요.|A spoon too, please.|sutgarak
+포크|포크로 먹어도 될까요?|Would it be okay to use a fork?|pokeu
+유리잔|유리잔 두 개만 꺼내 주세요.|Could you get out two glasses?|yurijan
+머그컵|이 머그컵 써도 돼요?|Can I use this mug?|meogeukeop
+앞치마|앞치마 끈 좀 묶어 주실래요?|Could you tie my apron for me?|apchima
+#home|집 안에서|Add 옆에 for beside, 위에 for on top and 밑에 for underneath. Then use 있어요 to say where something is.
+소파|소파에 앉으세요.|Have a seat on the sofa.|sopa
+안락의자|창가에 안락의자를 놨어요.|I put an armchair by the window.|allaguija
+스탠드|침대 옆 스탠드 좀 켜 주세요.|Could you turn on the lamp by the bed?|seutaendeu
+텔레비전|텔레비전 소리 좀 줄여 주세요.|Could you turn the TV down a little?|tellebijeon
+침대|가방은 침대 밑에 있어요.|The bag’s under the bed.|chimdae
+베개|베개 하나 더 받을 수 있을까요?|Could I get another pillow?|begae
+담요|추우시면 담요 드릴게요.|I’ll get you a blanket if you’re cold.|damnyo
+옷장|옷장에 걸어 두세요.|Hang it up in the wardrobe.|otjang
+창문|창문 좀 열어도 돼요?|Can I open the window a little?|changmun
+커튼|커튼을 좀 걷어 주세요.|Could you open the curtains?|keoteun
+문|나갈 때 문 좀 닫아 주세요.|Please close the door on your way out.|mun
+열쇠|열쇠 어디에 뒀어요?|Where did you put the keys?|yeolsoe
+탁자|열쇠는 탁자 위에 있어요.|The keys are on the table.|takja
+의자|이 의자 써도 돼요?|Can I use this chair?|uija
+책장|책장 옆에 자리가 있어요.|There’s room beside the bookshelf.|chaekjang
+시계|벽에 있는 시계가 좀 빨라요.|The clock on the wall is a little fast.|sigye
+#bath|씻고 청소하기|다 떨어졌어요 means you’ve run out. 다 써 가요 gives your housemate a little more warning.
+칫솔|새 칫솔 하나 있어요?|Do you have a spare toothbrush?|chitsol
+치약|치약이 다 떨어졌어요.|We’re out of toothpaste.|chiyak
+비누|비누는 세면대 옆에 있어요.|The soap’s next to the sink.|binu
+샴푸|샴푸를 거의 다 써 가요.|We’re nearly out of shampoo.|syampu
+수건|깨끗한 수건 좀 주실래요?|Could I have a clean towel?|sugeon
+빗|빗 좀 빌려도 돼요?|Can I borrow your comb?|bit
+드라이기|드라이기는 어디 있어요?|Where’s the hair dryer?|deuraigi
+거울|거울에 김이 서렸어요.|The mirror’s steamed up.|geoul
+샤워기|샤워기에서 물이 새요.|The shower head is leaking.|syawogi
+욕조|욕조에 물을 받고 있어요.|I’m running a bath.|yokjo
+변기|변기가 막혔어요.|The toilet’s blocked.|byeongi
+휴지|화장실에 휴지가 없어요.|There’s no toilet paper in the bathroom.|hyuji
+세탁기|지금 세탁기 돌려도 돼요?|Can I put the washing machine on now?|setakgi
+빨래 바구니|양말은 빨래 바구니에 넣어 주세요.|Put your socks in the laundry basket, please.|ppallae baguni
+빗자루|빗자루로 바닥을 쓸었어요.|I swept the floor with a broom.|bitjaru
+청소기|청소기는 제가 돌릴게요.|I’ll do the vacuuming.|cheongsogi
+#wear|옷 입기|Ask to try on clothes with 입어 봐도 돼요? For shoes use 신어, for a hat 써 and for gloves 껴.
+티셔츠|이 티셔츠 다른 색도 있어요?|Does this T-shirt come in other colours?|tisyeocheu
+셔츠|이 셔츠 입어 봐도 돼요?|Can I try this shirt on?|syeocheu
+스웨터|이 스웨터는 좀 따가워요.|This jumper’s a bit itchy.|seuweteo
+재킷|재킷이 저한테 좀 커요.|The jacket’s a bit big on me.|jaekit
+원피스|이 원피스 한 사이즈 작은 거 있어요?|Do you have this dress one size smaller?|wonpiseu
+치마|이 치마는 길이가 딱 좋아요.|This skirt’s just the right length.|chima
+청바지|이 청바지 기장 좀 줄일 수 있어요?|Could you shorten these jeans?|cheongbaji
+반바지|여름에는 반바지를 자주 입어요.|I often wear shorts in summer.|banbaji
+코트|밖이 추우니까 코트 입고 가세요.|It’s cold out, so wear your coat.|koteu
+양말|양말 두 켤레 주세요.|Two pairs of socks, please.|yangmal
+운동화|이 운동화 신어 봐도 돼요?|Can I try these trainers on?|undonghwa
+부츠|이 부츠는 발이 편해요.|These boots feel comfortable.|bucheu
+모자|이 모자 써 봐도 돼요?|Can I try on this cap?|moja
+목도리|목도리를 두르니까 따뜻해요.|I’m warm now I’ve wrapped my scarf around me.|mokdori
+장갑|이 장갑 껴 봐도 돼요?|Can I try these gloves on?|janggap
+벨트|이 벨트는 좀 짧아요.|This belt’s a bit short.|belteu
+#bag|가방 속|To check before leaving, say 챙겼어요? To say you left something behind, use 두고 왔어요.
+백팩|백팩 앞주머니를 보세요.|Check the front pocket of the backpack.|baekpaek
+지갑|지갑을 집에 두고 왔어요.|I left my wallet at home.|jigap
+현금|현금으로 내도 돼요?|Can I pay in cash?|hyeongeum
+카드|카드로 결제할게요.|I’ll pay by card.|kadeu
+휴대폰|제 휴대폰으로 전화 좀 걸어 주실래요?|Could you ring my phone?|hyudaepon
+충전기|충전기 좀 빌릴 수 있을까요?|Could I borrow a charger?|chungjeongi
+이어폰|이어폰 한쪽이 안 들려요.|One of my earbuds isn’t working.|ieopon
+카메라|카메라 챙겼어요?|Did you pack the camera?|kamera
+우산|우산 같이 쓸까요?|Shall we share an umbrella?|usan
+선글라스|선글라스를 차에 두고 왔어요.|I left my sunglasses in the car.|seongeullaseu
+물병|여기서 물병에 물을 채워도 돼요?|Can I fill my water bottle here?|mulbyeong
+손목시계|손목시계가 멈췄어요.|My watch has stopped.|sonmoksigye
+여권|여권은 제가 가지고 있어요.|I’ve got the passports.|yeogwon
+표|표는 어디서 사요?|Where do I buy a ticket?|pyo
+지도|지도에서 여기 좀 찾아 주세요.|Could you find this place on the map?|jido
+휴대용 티슈|휴대용 티슈 한 팩 주세요.|One pocket pack of tissues, please.|hyudaeyong tisyu
+#street|길에서|Look for 건너편 in directions. 약국 건너편 puts you across the street from the pharmacy.
+횡단보도|저 횡단보도를 건너세요.|Cross at that pedestrian crossing.|hoengdanbodo
+신호등|두 번째 신호등에서 오른쪽으로 도세요.|Turn right at the second set of traffic lights.|sinhodeung
+버스 정류장|버스 정류장이 어디예요?|Where’s the bus stop?|beoseu jeongnyujang
+다리|다리를 건너면 바로 보여요.|You’ll see it just across the bridge.|dari
+계단|계단으로 올라갈까요?|Shall we take the stairs up?|gyedan
+엘리베이터|이쪽에도 엘리베이터가 있어요?|Is there a lift on this side too?|ellibeiteo
+에스컬레이터|에스컬레이터를 타고 내려가세요.|Take the escalator down.|eseukeolleiteo
+벤치|벤치에 잠깐 앉을까요?|Shall we sit on the bench for a bit?|benchi
+가로등|가로등 밑에서 기다릴게요.|I’ll wait under the street lamp.|garodeung
+우체통|근처에 우체통이 있어요?|Is there a postbox nearby?|uchetong
+쓰레기통|쓰레기통을 못 찾겠어요.|I can’t find a bin.|sseuregitong
+현금 인출기|이 근처에 현금 인출기가 있나요?|Is there an ATM around here?|hyeongeum inchulgi
+약국|약국 건너편에 있어요.|It’s across the street from the pharmacy.|yakguk
+편의점|편의점 앞에서 만나요.|Let’s meet outside the convenience store.|pyeonuijeom
+병원|병원 입구가 이쪽이에요?|Is the hospital entrance this way?|byeongwon
+경찰서|경찰서까지 걸어서 얼마나 걸려요?|How long is the walk to the police station?|gyeongchalseo
+#travel|이동 수단|Use 타요 for getting on a bus or into a taxi. 내려요 covers both getting off and getting out.
+자전거|한강에서 자전거 탈까요?|Shall we go cycling by the Han River?|jajeongeo
+오토바이|오토바이는 어디에 세워요?|Where do I park my motorbike?|otobai
+자동차|자동차로 가면 얼마나 걸려요?|How long does it take by car?|jadongcha
+택시|여기서 택시를 잡을 수 있어요?|Can I get a taxi here?|taeksi
+버스|이 버스 서울역에 가요?|Does this bus go to Seoul Station?|beoseu
+트램|트램은 어디서 타요?|Where do I catch the tram?|teuraem
+지하철|지하철로 두 정거장이에요.|It’s two stops on the underground.|jihacheol
+고속철|부산까지 고속철을 타고 갔어요.|I took the high-speed train to Busan.|gosokcheol
+비행기|비행기가 한 시간 늦게 출발해요.|The plane’s leaving an hour late.|bihaenggi
+헬리콥터|저기 헬리콥터가 보여요?|Can you see the helicopter over there?|hellikopteo
+배|섬까지 배로 얼마나 걸려요?|How long is the boat ride to the island?|bae
+트럭|이사할 때 트럭을 빌렸어요.|We hired a lorry for the move.|teureok
+휠체어|휠체어로 들어갈 수 있어요?|Is there wheelchair access?|hwilcheeo
+캐리어|캐리어를 여기에 둬도 돼요?|Can I leave my suitcase here?|kaerieo
+안전벨트|안전벨트 매셨어요?|Have you fastened your seat belt?|anjeonbelteu
+헬멧|헬멧도 빌릴 수 있어요?|Can I rent a helmet too?|helmet
+#weather|오늘 날씨|Korean uses 와요 for both rain and snow. Listen for 비 or 눈 to hear which one is coming down.
+해|이제 해가 났어요.|The sun’s out now.|hae
+구름|오늘은 구름이 많아요.|It’s cloudy today.|gureum
+비|밖에 비가 와요?|Is it raining outside?|bi
+눈|서울에 첫눈이 왔어요.|Seoul had its first snow.|nun
+바람|바람이 세게 불어요.|The wind’s blowing hard.|baram
+번개|방금 번개 쳤어요?|Was that lightning just now?|beongae
+안개|아침에 안개가 많이 꼈어요.|It was very foggy this morning.|angae
+무지개|저기 무지개 좀 보세요!|Look at that rainbow!|mujigae
+달|오늘은 달이 참 밝아요.|The moon’s so bright tonight.|dal
+별|여기서는 별이 잘 보여요.|You can see the stars clearly here.|byeol
+봄|봄에 꽃 보러 갈까요?|Shall we go see the blossoms in spring?|bom
+여름|여름에는 어디로 휴가 가세요?|Where do you go for your summer holidays?|yeoreum
+가을|가을에 단풍 보러 가요.|Let’s go see the autumn leaves.|gaeul
+겨울|부산은 겨울에 많이 추워요?|Does it get very cold in Busan in winter?|gyeoul
+더워요|오늘은 어제보다 더워요.|It’s hotter today than yesterday.|deowoyo
+추워요|밖이 많이 추워요?|Is it very cold outside?|chuwoyo
+#health|약국에서|어디가 불편하세요? is a common opening at a pharmacy. You can start with 어제부터 to say it began yesterday.
+체온계|체온계 있어요?|Do you have thermometers?|cheongye
+반창고|작은 반창고 한 상자 주세요.|A box of small plasters, please.|banchanggo
+붕대|이것보다 넓은 붕대 있어요?|Do you have a wider bandage than this?|bungdae
+알약|알약을 삼키기가 힘들어요.|I find it hard to swallow tablets.|allyak
+안약|제 안약을 두고 왔어요.|I forgot my eye drops.|annyak
+시럽형 기침약|시럽형 기침약도 있어요?|Do you have cough syrup too?|sireophyeong gichimnyak
+연고|이 연고는 얼마예요?|How much is this ointment?|yeongo
+마스크|마스크 다섯 장 주세요.|Five face masks, please.|maseukeu
+목발|목발을 빌릴 수 있을까요?|Could I borrow some crutches?|mokbal
+청진기|청진기가 차가워요.|The stethoscope feels cold.|cheongjingi
+두통|어제부터 두통이 있어요.|I’ve had a headache since yesterday.|dutong
+치통|치통 때문에 잠을 못 잤어요.|I couldn’t sleep because of a toothache.|chitong
+기침|밤에 기침이 더 심해져요.|My cough gets worse at night.|gichim
+콧물|콧물이 계속 나요.|My nose keeps running.|konmul
+열|어젯밤에 열이 났어요.|I had a fever last night.|yeol
+목이 아파요|침을 삼킬 때 목이 아파요.|My throat hurts when I swallow.|mogi apayo
+#desk|책상 위|잠깐 means a moment. Try 잠깐 빌려도 돼요? if you just need to borrow a pen to sign something.
+노트북|노트북을 여기서 충전해도 돼요?|Can I charge my laptop here?|noteubuk
+키보드|키보드에 커피를 쏟았어요.|I spilled coffee on the keyboard.|kibodeu
+마우스|마우스가 안 움직여요.|The mouse isn’t moving.|mauseu
+프린터|프린터에 종이가 걸렸어요.|There’s a paper jam in the printer.|peurinteo
+헤드폰|헤드폰을 끼고 있어서 못 들었어요.|I didn’t hear you because I had headphones on.|hedeupon
+공책|공책에 적어 둘게요.|I’ll write it down in my notebook.|gongchaek
+볼펜|볼펜 잠깐 빌려도 돼요?|Can I borrow your pen for a moment?|bolpen
+연필|연필로 써도 돼요?|Can I write in pencil?|yeonpil
+지우개|지우개 좀 빌려 주실래요?|Could you lend me an eraser?|jiugae
+가위|가위는 서랍에 있어요.|The scissors are in the drawer.|gawi
+자|자로 길이를 재 볼까요?|Shall we measure it with a ruler?|ja
+풀|풀로 붙이면 돼요?|Can I stick it on with glue?|pul
+스테이플러|스테이플러 잠깐 써도 돼요?|Can I use the stapler for a second?|seuteipeulleo
+클립|클립으로 묶어 주세요.|Please hold these together with a paper clip.|keullip
+달력|달력에 표시해 둘게요.|I’ll mark it on my calendar.|dallyeok
+책|이 책 다 읽으셨어요?|Have you finished this book?|chaek
+#shop|장보기|Many packaged foods have their own counter. Try 한 판 for a tray of eggs and 한 모 for a block of tofu.
+달걀|달걀 한 판 살까요?|Shall we buy a tray of eggs?|dalgyal
+빵|빵은 오늘 아침에 나왔어요?|Was the bread baked this morning?|ppang
+치즈|치즈도 한 장 넣어 주세요.|Add a slice of cheese too, please.|chijeu
+버터|소금이 안 들어간 버터 있어요?|Do you have unsalted butter?|beoteo
+요거트|아침마다 요거트를 먹어요.|I have yoghurt every morning.|yogeoteu
+두부|두부 한 모 주세요.|One block of tofu, please.|dubu
+닭고기|닭고기는 어느 쪽에 있어요?|Where can I find the chicken?|dakgogi
+소고기|국 끓일 소고기 좀 주세요.|I’d like some beef for soup.|sogogi
+생선|이 생선 손질해 주실 수 있어요?|Could you clean this fish for me?|saengseon
+새우|새우는 껍질을 벗겨 주세요.|Could you peel the prawns?|saeu
+쌀|쌀 한 포대 주문했어요.|I ordered a sack of rice.|ssal
+밀가루|이 빵에 밀가루가 들어가요?|Does this bread contain wheat flour?|milgaru
+소금|소금은 조금만 넣어 주세요.|Just a little salt, please.|sogeum
+설탕|설탕은 안 넣어도 돼요.|There’s no need to add sugar.|seoltang
+식용유|식용유 한 병 사다 줄래요?|Could you pick up a bottle of cooking oil?|sigyongnyu
+꿀|차에 꿀 좀 넣을까요?|Shall I put a little honey in your tea?|kkul
+#hobby|쉬는 날|취미가 뭐예요? asks about hobbies. Use 요즘 to talk about something you’re into these days.
+독서|제 취미는 독서예요.|My hobby is reading.|dokseo
+그림 그리기|요즘 그림 그리기에 푹 빠졌어요.|I’m really into drawing these days.|geurim geurigi
+사진 찍기|여기는 사진 찍기 좋은 곳이에요.|This is a good spot for taking photos.|sajin jjikgi
+요리|주말에 요리하는 걸 좋아해요.|I like cooking at weekends.|yori
+춤|요즘 춤을 배우고 있어요.|I’m learning to dance these days.|chum
+노래|노래 부르는 거 좋아하세요?|Do you like singing?|norae
+기타 치기|요즘 기타 치기가 재미있어요.|I’m enjoying playing the guitar these days.|gita chigi
+피아노 치기|제 취미는 피아노 치기예요.|My hobby is playing the piano.|piano chigi
+달리기|아침마다 달리기를 해요.|I go running every morning.|dalligi
+수영|내일 같이 수영하러 갈까요?|Shall we go swimming together tomorrow?|suyeong
+자전거 타기|오늘은 자전거 타기 딱 좋아요.|Today’s perfect for cycling.|jajeongeo tagi
+등산|주말에 등산 가실래요?|Would you like to go hiking this weekend?|deungsan
+축구|일요일마다 친구들이랑 축구를 해요.|I play football with friends every Sunday.|chukgu
+테니스|같이 테니스 칠래요?|Would you like to play tennis together?|teniseu
+낚시|낚시하러 어디로 가세요?|Where do you go fishing?|naksi
+캠핑|다음 달에 캠핑 갈 거예요.|I’m going camping next month.|kaemping
+#pets|동물들|Use 마리 to count animals, from fish to horses. 한 마리 is one and 두 마리 is two.
+개|개를 키우세요?|Do you have a dog?|gae
+고양이|고양이 두 마리를 키워요.|I have two cats.|goyangi
+토끼|토끼 귀가 정말 길어요.|The rabbit’s ears are so long.|tokki
+햄스터|우리 햄스터는 밤에 잘 놀아요.|Our hamster likes to play at night.|haemseuteo
+금붕어|어항에 금붕어가 몇 마리 있어요?|How many goldfish are in the tank?|geumbungeo
+거북이|거북이가 물에 들어갔어요.|The turtle went into the water.|geobugi
+앵무새|저 앵무새는 말을 해요?|Can that parrot talk?|aengmusae
+말|제주도에서 말을 타 봤어요.|I tried horse riding on Jeju Island.|mal
+소|저기 소가 풀을 먹고 있어요.|There’s a cow eating grass over there.|so
+돼지|아기 돼지가 몇 마리예요?|How many piglets are there?|dwaeji
+양|양한테 먹이를 줘도 돼요?|May I feed the sheep?|yang
+염소|염소가 울타리 옆에 있어요.|The goat’s by the fence.|yeomso
+오리|오리들이 줄지어 가요.|The ducks are going along in a line.|ori
+암탉|저 암탉이 알을 낳았어요.|That hen laid an egg.|amtak
+다람쥐|나무에 다람쥐가 보여요?|Can you see the squirrel in the tree?|daramjwi
+비둘기|비둘기 한 마리가 날아왔어요.|A pigeon flew over here.|bidulgi
+#park|공원에서|볼까요? turns a suggestion into an invitation. 걸어 볼까요? is a gentle way to ask someone to take a walk with you.
+나무|저 나무 아래에서 쉴까요?|Shall we rest under that tree?|namu
+꽃|이 꽃 이름이 뭐예요?|What’s this flower called?|kkot
+나뭇잎|나뭇잎이 빨갛게 물들었어요.|The leaves have turned red.|namunnip
+잔디|잔디에 앉아도 돼요?|Can we sit on the grass?|jandi
+연못|연못에 오리가 있어요.|There are ducks on the pond.|yeonmot
+강|강을 따라 걸어 볼까요?|Shall we walk along the river?|gang
+산|저 산에 올라가 봤어요?|Have you climbed that mountain?|san
+산책로|이 산책로는 어디까지 이어져요?|Where does this path lead?|sanchaengno
+분수|분수 앞에서 사진 찍을까요?|Shall we take a photo in front of the fountain?|bunsu
+놀이터|놀이터는 공원 안에 있어요.|The playground’s inside the park.|noriteo
+미끄럼틀|아이가 미끄럼틀을 타고 있어요.|The child’s going down the slide.|mikkeureomteul
+그네|그네 좀 밀어 주세요.|Could you give me a push on the swing?|geune
+연|오늘은 연을 날리기 좋아요.|It’s a good day to fly a kite.|yeon
+공|공 좀 던져 주실래요?|Could you throw me the ball?|gong
+나비|꽃에 나비가 앉았어요.|A butterfly landed on a flower.|nabi
+벌|벌이 안으로 들어왔어요.|A bee flew inside.|beol
+#local-ko|한국의 맛|Order gimbap by the roll with 한 줄 and tteokbokki by the serving with 일 인분. You can ask for both in one breath.
+김밥|김밥 한 줄 주세요.|One roll of gimbap, please.|gimbap
+떡볶이|떡볶이 일 인분도 주세요.|One serving of tteokbokki too, please.|tteokbokki
+비빔밥|비빔밥에 고추장은 따로 주세요.|Could I have the chilli paste on the side with my bibimbap?|bibimbap
+김치|김치 좀 더 주실 수 있어요?|Could we get some more kimchi?|gimchi
+불고기|불고기는 많이 달아요?|Is the bulgogi very sweet?|bulgogi
+삼겹살|삼겹살 이 인분 주세요.|Two portions of pork belly, please.|samgyeopsal
+호떡|호떡 하나씩 먹을까요?|Shall we get a hotteok each?|hotteok
+빙수|빙수 하나 시켜서 나눠 먹어요.|Let’s order one shaved ice and share it.|bingsu

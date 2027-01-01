@@ -1,0 +1,315 @@
+#cafe|在咖啡店|Start an order with 来一杯 (lái yì bēi) for one drink. Add 少冰 (shǎo bīng) at the end for less ice.
+美式咖啡|Měishì kāfēi|来一杯美式咖啡。|Lái yì bēi Měishì kāfēi.|One Americano, please.
+香草拿铁|xiāngcǎo nátiě|香草拿铁能少放点糖吗？|Xiāngcǎo nátiě néng shǎo fàng diǎn táng ma?|Could you make the vanilla latte a little less sweet?
+橙汁|chéngzhī|橙汁是鲜榨的吗？|Chéngzhī shì xiānzhà de ma?|Is the orange juice freshly squeezed?
+草莓奶昔|cǎoméi nǎixī|我想试试草莓奶昔。|Wǒ xiǎng shìshi cǎoméi nǎixī.|I’d like to try the strawberry milkshake.
+绿茶|lǜchá|有热绿茶吗？|Yǒu rè lǜchá ma?|Do you have hot green tea?
+冰咖啡|bīng kāfēi|来杯冰咖啡，少冰。|Lái bēi bīng kāfēi, shǎo bīng.|An iced coffee with less ice, please.
+热巧克力|rè qiǎokèlì|这杯热巧克力是你的。|Zhè bēi rè qiǎokèlì shì nǐ de.|This hot chocolate is yours.
+牛奶|niúnǎi|能加点牛奶吗？|Néng jiā diǎn niúnǎi ma?|Could you add some milk?
+饼干|bǐnggān|要不要来块饼干？|Yào bu yào lái kuài bǐnggān?|Fancy a cookie?
+三明治|sānmíngzhì|三明治能帮我热一下吗？|Sānmíngzhì néng bāng wǒ rè yíxià ma?|Could you warm up the sandwich for me?
+可颂|kěsòng|再来一个可颂。|Zài lái yí ge kěsòng.|And a croissant, please.
+一块蛋糕|yí kuài dàngāo|咱们分一块蛋糕吧。|Zánmen fēn yí kuài dàngāo ba.|Let’s share a slice of cake.
+玛芬|mǎfēn|还有蓝莓玛芬吗？|Hái yǒu lánméi mǎfēn ma?|Do you have any blueberry muffins left?
+冰淇淋|bīngqílín|冰淇淋有什么口味？|Bīngqílín yǒu shénme kǒuwèi?|What flavours of ice cream do you have?
+吸管|xīguǎn|不用吸管，谢谢。|Bú yòng xīguǎn, xièxie.|No straw, thanks.
+打包杯|dǎbāo bēi|能换成打包杯吗？|Néng huàn chéng dǎbāo bēi ma?|Could I get that in a takeaway cup?
+#body|身体部位|Put 左 (zuǒ) or 右 (yòu) directly before the body part. Add 有点疼 (yǒudiǎn téng) to say it hurts a little.
+头|tóu|小心，别碰到头！|Xiǎoxīn, bié pèngdào tóu!|Careful, mind your head!
+头发|tóufa|你剪头发了？|Nǐ jiǎn tóufa le?|Did you get a haircut?
+眼睛|yǎnjing|我眼睛有点干。|Wǒ yǎnjing yǒudiǎn gān.|My eyes feel a bit dry.
+耳朵|ěrduo|我左耳朵有点疼。|Wǒ zuǒ ěrduo yǒudiǎn téng.|My left ear hurts a little.
+鼻子|bízi|我鼻子不通。|Wǒ bízi bù tōng.|My nose is blocked.
+嘴巴|zuǐba|嘴巴张大一点。|Zuǐba zhāng dà yìdiǎn.|Open your mouth a little wider.
+脖子|bózi|我脖子有点酸。|Wǒ bózi yǒudiǎn suān.|My neck feels a little sore.
+肩膀|jiānbǎng|右肩膀还疼吗？|Yòu jiānbǎng hái téng ma?|Does your right shoulder still hurt?
+胸口|xiōngkǒu|我胸口疼。|Wǒ xiōngkǒu téng.|My chest hurts.
+肚子|dùzi|我肚子饿了。|Wǒ dùzi è le.|I’m hungry.
+胳膊|gēbo|我胳膊抬不起来。|Wǒ gēbo tái bu qǐlái.|I can’t lift my arm.
+手|shǒu|你的手好凉！|Nǐ de shǒu hǎo liáng!|Your hands are so cold!
+手指|shǒuzhǐ|哪根手指疼？|Nǎ gēn shǒuzhǐ téng?|Which finger hurts?
+腿|tuǐ|走了一天，腿好酸。|Zǒu le yì tiān, tuǐ hǎo suān.|My legs ache after a whole day of walking.
+膝盖|xīgài|我摔了一跤，膝盖破了。|Wǒ shuāi le yì jiāo, xīgài pò le.|I fell and scraped my knee.
+脚|jiǎo|不好意思，踩到你的脚了。|Bù hǎoyìsi, cǎidào nǐ de jiǎo le.|Sorry, I stepped on your foot.
+#fruit|水果摊|Ask 多少钱一斤 (duōshao qián yì jīn) at a Shanghai fruit stall to get the price for half a kilo.
+苹果|píngguǒ|苹果多少钱一斤？|Píngguǒ duōshao qián yì jīn?|How much for half a kilo of apples?
+梨|lí|帮我挑两个梨吧。|Bāng wǒ tiāo liǎng ge lí ba.|Could you pick out two pears for me?
+橙子|chéngzi|这橙子甜吗？|Zhè chéngzi tián ma?|Are these oranges sweet?
+柠檬|níngméng|水里放片柠檬吧。|Shuǐ li fàng piàn níngméng ba.|Let’s put a slice of lemon in the water.
+香蕉|xiāngjiāo|我带了两根香蕉。|Wǒ dài le liǎng gēn xiāngjiāo.|I brought two bananas.
+葡萄|pútao|这种葡萄有籽吗？|Zhè zhǒng pútao yǒu zǐ ma?|Do these grapes have seeds?
+西瓜|xīguā|我要半个西瓜。|Wǒ yào bàn ge xīguā.|I’ll take half a watermelon.
+草莓|cǎoméi|草莓一盒多少钱？|Cǎoméi yì hé duōshao qián?|How much for a box of strawberries?
+桃子|táozi|我喜欢吃脆桃子。|Wǒ xǐhuan chī cuì táozi.|I like crunchy peaches.
+樱桃|yīngtáo|樱桃能尝一颗吗？|Yīngtáo néng cháng yì kē ma?|Could I try a cherry?
+菠萝|bōluó|菠萝能帮我削皮吗？|Bōluó néng bāng wǒ xiāopí ma?|Could you peel the pineapple for me?
+芒果|mángguǒ|这个芒果熟了吗？|Zhège mángguǒ shú le ma?|Is this mango ripe?
+猕猴桃|míhóutáo|猕猴桃还有点硬。|Míhóutáo hái yǒudiǎn yìng.|The kiwi is still a bit firm.
+牛油果|niúyóuguǒ|帮我挑个今天能吃的牛油果。|Bāng wǒ tiāo ge jīntiān néng chī de niúyóuguǒ.|Could you find me an avocado I can eat today?
+蓝莓|lánméi|蓝莓洗好了吗？|Lánméi xǐ hǎo le ma?|Have the blueberries been washed?
+柿子|shìzi|这柿子真软！|Zhè shìzi zhēn ruǎn!|This persimmon is so soft!
+#veg|蔬菜摊|In Shanghai you’ll hear 番茄 (fānqié) for tomato. 西红柿 (xīhóngshì) means the same thing.
+胡萝卜|húluóbo|还剩一根胡萝卜。|Hái shèng yì gēn húluóbo.|There’s one carrot left.
+土豆|tǔdòu|土豆切小一点吧。|Tǔdòu qiē xiǎo yìdiǎn ba.|Let’s cut the potatoes a bit smaller.
+洋葱|yángcōng|能不放洋葱吗？|Néng bú fàng yángcōng ma?|Could you leave the onion out?
+大蒜|dàsuàn|剥两瓣大蒜吧。|Bāo liǎng bàn dàsuàn ba.|Let’s peel two cloves of garlic.
+番茄|fānqié|今晚做番茄炒蛋吧。|Jīnwǎn zuò fānqié chǎodàn ba.|Let’s make stir-fried tomato and eggs tonight.
+黄瓜|huángguā|买两根黄瓜吧。|Mǎi liǎng gēn huángguā ba.|Let’s get two cucumbers.
+茄子|qiézi|茄子要去皮吗？|Qiézi yào qù pí ma?|Do we need to peel the aubergine?
+蘑菇|mógu|汤里有蘑菇吗？|Tāng li yǒu mógu ma?|Are there mushrooms in the soup?
+西兰花|xīlánhuā|西兰花怎么卖？|Xīlánhuā zěnme mài?|How much is the broccoli?
+卷心菜|juǎnxīncài|半颗卷心菜就够了。|Bàn kē juǎnxīncài jiù gòu le.|Half a cabbage will do.
+生菜|shēngcài|再加点生菜吧。|Zài jiā diǎn shēngcài ba.|Let’s add a bit more lettuce.
+玉米|yùmǐ|这玉米甜不甜？|Zhè yùmǐ tián bu tián?|Is this sweetcorn sweet?
+樱桃萝卜|yīngtáo luóbo|这樱桃萝卜辣吗？|Zhè yīngtáo luóbo là ma?|Are these little red radishes spicy?
+辣椒|làjiāo|我这份不要辣椒。|Wǒ zhè fèn bú yào làjiāo.|No chilli in mine, please.
+南瓜|nánguā|南瓜能买一小块吗？|Nánguā néng mǎi yì xiǎo kuài ma?|Can I buy a small piece of pumpkin?
+小葱|xiǎocōng|家里还有小葱吗？|Jiā li hái yǒu xiǎocōng ma?|Do we still have spring onions at home?
+#kitchen|厨房里|When you ask for chopsticks, 一双 (yì shuāng) means one pair. Another pair is 再来一双 (zài lái yì shuāng).
+冰箱|bīngxiāng|牛奶放冰箱里吧。|Niúnǎi fàng bīngxiāng li ba.|Let’s put the milk in the fridge.
+微波炉|wēibōlú|能用一下微波炉吗？|Néng yòng yíxià wēibōlú ma?|Could I use the microwave?
+电饭煲|diànfànbāo|电饭煲里还有饭。|Diànfànbāo li hái yǒu fàn.|There’s still some rice in the rice cooker.
+水壶|shuǐhú|水壶里有热水吗？|Shuǐhú li yǒu rè shuǐ ma?|Is there hot water in the kettle?
+平底锅|píngdǐguō|用平底锅煎个蛋吧。|Yòng píngdǐguō jiān ge dàn ba.|Let’s fry an egg in the frying pan.
+小汤锅|xiǎo tāngguō|用小汤锅煮面吧。|Yòng xiǎo tāngguō zhǔ miàn ba.|Let’s cook the noodles in the small saucepan.
+菜刀|càidāo|这把菜刀很锋利。|Zhè bǎ càidāo hěn fēnglì.|This kitchen knife is very sharp.
+砧板|zhēnbǎn|我来洗砧板吧。|Wǒ lái xǐ zhēnbǎn ba.|I’ll wash the chopping board.
+盘子|pánzi|再拿个盘子吧。|Zài ná ge pánzi ba.|Could you grab another plate?
+碗|wǎn|给我个小碗吧。|Gěi wǒ ge xiǎo wǎn ba.|Could I have a small bowl?
+筷子|kuàizi|麻烦再给我一双筷子。|Máfan zài gěi wǒ yì shuāng kuàizi.|Another pair of chopsticks, please.
+勺子|sháozi|能给我个勺子吗？|Néng gěi wǒ ge sháozi ma?|Could I have a spoon?
+叉子|chāzi|有叉子吗？|Yǒu chāzi ma?|Do you have a fork?
+玻璃杯|bōlibēi|这个玻璃杯是谁的？|Zhège bōlibēi shì shéi de?|Whose glass is this?
+马克杯|mǎkèbēi|我用这个马克杯吧。|Wǒ yòng zhège mǎkèbēi ba.|I’ll use this mug.
+围裙|wéiqún|围裙挂在门后面。|Wéiqún guà zài mén hòumian.|The apron’s hanging behind the door.
+#home|家里|Start with the thing you need and add 在哪儿 (zài nǎr) to ask where it is. 在哪里 (zài nǎlǐ) works just as well.
+沙发|shāfā|沙发放这边怎么样？|Shāfā fàng zhèbiān zěnmeyàng?|How about putting the sofa over here?
+扶手椅|fúshǒuyǐ|我喜欢窗边那把扶手椅。|Wǒ xǐhuan chuāngbiān nà bǎ fúshǒuyǐ.|I like that armchair by the window.
+灯|dēng|能帮我开一下灯吗？|Néng bāng wǒ kāi yíxià dēng ma?|Could you turn the light on for me?
+电视|diànshì|电视声音小一点好吗？|Diànshì shēngyīn xiǎo yìdiǎn hǎo ma?|Could you turn the TV down a bit?
+床|chuáng|这张床有多宽？|Zhè zhāng chuáng yǒu duō kuān?|How wide is this bed?
+枕头|zhěntou|能再给我一个枕头吗？|Néng zài gěi wǒ yí ge zhěntou ma?|Could I have another pillow?
+毯子|tǎnzi|沙发上有条毯子。|Shāfā shang yǒu tiáo tǎnzi.|There’s a blanket on the sofa.
+衣柜|yīguì|衣柜里有衣架吗？|Yīguì li yǒu yījià ma?|Are there hangers in the wardrobe?
+窗户|chuānghu|我能开窗户吗？|Wǒ néng kāi chuānghu ma?|Can I open the window?
+窗帘|chuānglián|把窗帘拉开吧。|Bǎ chuānglián lākāi ba.|Let’s open the curtains.
+门|mén|出去的时候关一下门。|Chūqu de shíhou guān yíxià mén.|Please close the door on your way out.
+钥匙|yàoshi|我的钥匙在哪儿？|Wǒ de yàoshi zài nǎr?|Where are my keys?
+桌子|zhuōzi|钥匙在桌子上。|Yàoshi zài zhuōzi shang.|The keys are on the table.
+椅子|yǐzi|这把椅子有人坐吗？|Zhè bǎ yǐzi yǒu rén zuò ma?|Is anyone using this chair?
+书架|shūjià|书架放得下吗？|Shūjià fàng de xià ma?|Will the bookshelf fit?
+钟|zhōng|这个钟慢了五分钟。|Zhège zhōng màn le wǔ fēnzhōng.|This clock is five minutes slow.
+#bath|洗漱和打扫|Say 用完了 (yòngwán le) after a product to say it’s all gone. 快用完了 (kuài yòngwán le) means you’re nearly out.
+牙刷|yáshuā|我忘带牙刷了。|Wǒ wàng dài yáshuā le.|I forgot my toothbrush.
+牙膏|yágāo|牙膏快用完了。|Yágāo kuài yòngwán le.|We’re nearly out of toothpaste.
+肥皂|féizào|这里有肥皂吗？|Zhèlǐ yǒu féizào ma?|Is there any soap here?
+洗发水|xǐfàshuǐ|洗发水用完了。|Xǐfàshuǐ yòngwán le.|We’re out of shampoo.
+毛巾|máojīn|哪条毛巾是我的？|Nǎ tiáo máojīn shì wǒ de?|Which towel is mine?
+梳子|shūzi|能借我把梳子吗？|Néng jiè wǒ bǎ shūzi ma?|Could you lend me a comb?
+吹风机|chuīfēngjī|吹风机在哪儿？|Chuīfēngjī zài nǎr?|Where’s the hair dryer?
+镜子|jìngzi|我来擦镜子。|Wǒ lái cā jìngzi.|I’ll wipe the mirror.
+淋浴|línyù|这间房有淋浴吗？|Zhè jiān fáng yǒu línyù ma?|Does this room have a shower?
+浴缸|yùgāng|我想要带浴缸的房间。|Wǒ xiǎng yào dài yùgāng de fángjiān.|I’d like a room with a bathtub.
+马桶|mǎtǒng|马桶堵了。|Mǎtǒng dǔ le.|The toilet’s blocked.
+卫生纸|wèishēngzhǐ|卫生纸还有一卷。|Wèishēngzhǐ hái yǒu yì juǎn.|There’s one roll of toilet paper left.
+洗衣机|xǐyījī|洗衣机怎么开？|Xǐyījī zěnme kāi?|How do I start the washing machine?
+洗衣篮|xǐyīlán|袜子放洗衣篮里吧。|Wàzi fàng xǐyīlán li ba.|Put the socks in the laundry basket, please.
+扫把|sàobǎ|扫把在阳台上。|Sàobǎ zài yángtái shang.|The broom’s on the balcony.
+吸尘器|xīchénqì|我能借用一下吸尘器吗？|Wǒ néng jièyòng yíxià xīchénqì ma?|Could I borrow the vacuum cleaner?
+#wear|穿什么|Use 件 (jiàn) for a top, 条 (tiáo) for trousers or a scarf and 双 (shuāng) for a pair of shoes, socks or gloves.
+T恤|T xù|这件T恤有大一码的吗？|Zhè jiàn T xù yǒu dà yì mǎ de ma?|Do you have this T-shirt one size up?
+衬衫|chènshān|我能试试这件衬衫吗？|Wǒ néng shìshi zhè jiàn chènshān ma?|Can I try this shirt on?
+毛衣|máoyī|今天穿毛衣会热吗？|Jīntiān chuān máoyī huì rè ma?|Will I be too warm in a jumper today?
+夹克|jiākè|带件夹克吧。|Dài jiàn jiākè ba.|Take a jacket with you.
+连衣裙|liányīqún|这条连衣裙真适合你。|Zhè tiáo liányīqún zhēn shìhé nǐ.|That dress really suits you.
+半身裙|bànshēnqún|这条半身裙有口袋吗？|Zhè tiáo bànshēnqún yǒu kǒudài ma?|Does this skirt have pockets?
+牛仔裤|niúzǎikù|这条牛仔裤有点紧。|Zhè tiáo niúzǎikù yǒudiǎn jǐn.|These jeans are a bit tight.
+短裤|duǎnkù|穿短裤去行吗？|Chuān duǎnkù qù xíng ma?|Is it OK to go in shorts?
+大衣|dàyī|你的大衣挂这儿吧。|Nǐ de dàyī guà zhèr ba.|You can hang your coat here.
+袜子|wàzi|我想买两双袜子。|Wǒ xiǎng mǎi liǎng shuāng wàzi.|I’d like two pairs of socks.
+运动鞋|yùndòngxié|这双运动鞋有白色的吗？|Zhè shuāng yùndòngxié yǒu báisè de ma?|Do these trainers come in white?
+靴子|xuēzi|这双靴子防水吗？|Zhè shuāng xuēzi fángshuǐ ma?|Are these boots waterproof?
+鸭舌帽|yāshémào|我戴这顶鸭舌帽好看吗？|Wǒ dài zhè dǐng yāshémào hǎokàn ma?|Does this cap look good on me?
+围巾|wéijīn|你的围巾掉了！|Nǐ de wéijīn diào le!|You dropped your scarf!
+手套|shǒutào|我丢了一只手套。|Wǒ diū le yì zhī shǒutào.|I lost one glove.
+皮带|pídài|这条皮带有点长。|Zhè tiáo pídài yǒudiǎn cháng.|This belt is a bit long.
+#bag|包里有什么|带了 (dài le) means you brought it along. 忘带了 (wàng dài le) is the quick reply when you left it at home.
+双肩包|shuāngjiānbāo|双肩包要寄存吗？|Shuāngjiānbāo yào jìcún ma?|Do I need to check my backpack in?
+钱包|qiánbāo|你看到我的钱包了吗？|Nǐ kàndào wǒ de qiánbāo le ma?|Have you seen my wallet?
+现金|xiànjīn|能付现金吗？|Néng fù xiànjīn ma?|Can I pay cash?
+银行卡|yínhángkǎ|这张银行卡能用吗？|Zhè zhāng yínhángkǎ néng yòng ma?|Can I use this bank card?
+手机|shǒujī|我手机快没电了。|Wǒ shǒujī kuài méi diàn le.|My phone’s about to die.
+充电器|chōngdiànqì|你带充电器了吗？|Nǐ dài chōngdiànqì le ma?|Did you bring a charger?
+入耳式耳机|rù’ěrshì ěrjī|我想买副入耳式耳机。|Wǒ xiǎng mǎi fù rù’ěrshì ěrjī.|I’d like to buy a pair of earbuds.
+相机|xiàngjī|今天忘带相机了。|Jīntiān wàng dài xiàngjī le.|I forgot to bring my camera today.
+雨伞|yǔsǎn|咱们合撑一把雨伞吧。|Zánmen héchēng yì bǎ yǔsǎn ba.|Let’s share an umbrella.
+墨镜|mòjìng|我的墨镜在包里。|Wǒ de mòjìng zài bāo li.|My sunglasses are in my bag.
+水瓶|shuǐpíng|这是你的水瓶吗？|Zhè shì nǐ de shuǐpíng ma?|Is this your water bottle?
+手表|shǒubiǎo|我没戴手表。|Wǒ méi dài shǒubiǎo.|I’m not wearing a watch.
+护照|hùzhào|需要看护照吗？|Xūyào kàn hùzhào ma?|Do you need to see my passport?
+票|piào|票我已经买好了。|Piào wǒ yǐjīng mǎi hǎo le.|I’ve already got the tickets.
+地图|dìtú|咱们看一下地图吧。|Zánmen kàn yíxià dìtú ba.|Let’s check the map.
+纸巾|zhǐjīn|能给我张纸巾吗？|Néng gěi wǒ zhāng zhǐjīn ma?|Could I have a tissue?
+#street|在街上|Point to a landmark and add 门口 (ménkǒu) for its entrance. 我在便利店门口 (wǒ zài biànlìdiàn ménkǒu) puts you right outside the shop.
+斑马线|bānmǎxiàn|从那边的斑马线过吧。|Cóng nàbiān de bānmǎxiàn guò ba.|Let’s use the crossing over there.
+红绿灯|hónglǜdēng|过了红绿灯往右拐。|Guò le hónglǜdēng wǎng yòu guǎi.|Turn right after the traffic lights.
+公交车站|gōngjiāochē zhàn|请问，公交车站怎么走？|Qǐngwèn, gōngjiāochē zhàn zěnme zǒu?|Excuse me, how do I get to the bus stop?
+桥|qiáo|我们在桥那头等你。|Wǒmen zài qiáo nà tóu děng nǐ.|We’ll wait at the other end of the bridge.
+楼梯|lóutī|走楼梯上去吧。|Zǒu lóutī shàngqu ba.|Let’s take the stairs up.
+电梯|diàntī|请问，电梯在哪边？|Qǐngwèn, diàntī zài nǎbiān?|Excuse me, which way is the lift?
+自动扶梯|zìdòng fútī|那边有自动扶梯。|Nàbiān yǒu zìdòng fútī.|There’s an escalator over there.
+长椅|chángyǐ|去长椅那儿坐坐吧。|Qù chángyǐ nàr zuòzuo ba.|Let’s sit on that bench for a bit.
+路灯|lùdēng|我在路灯下面。|Wǒ zài lùdēng xiàmian.|I’m under the street lamp.
+邮筒|yóutǒng|附近有邮筒吗？|Fùjìn yǒu yóutǒng ma?|Is there a postbox nearby?
+垃圾桶|lājītǒng|垃圾桶在门口。|Lājītǒng zài ménkǒu.|The bin is by the entrance.
+取款机|qǔkuǎnjī|最近的取款机在哪儿？|Zuì jìn de qǔkuǎnjī zài nǎr?|Where’s the nearest cash machine?
+药店|yàodiàn|对面那家药店还开着吗？|Duìmiàn nà jiā yàodiàn hái kāi zhe ma?|Is the pharmacy across the road still open?
+便利店|biànlìdiàn|我们在便利店门口见吧。|Wǒmen zài biànlìdiàn ménkǒu jiàn ba.|Let’s meet outside the convenience store.
+医院|yīyuàn|这趟车到医院吗？|Zhè tàng chē dào yīyuàn ma?|Does this bus go to the hospital?
+派出所|pàichūsuǒ|请问，派出所离这儿远吗？|Qǐngwèn, pàichūsuǒ lí zhèr yuǎn ma?|Excuse me, is the police station far from here?
+#travel|怎么去|For a ride, start with 坐 (zuò) and the vehicle. If you’re on two wheels, switch to 骑 (qí).
+自行车|zìxíngchē|我骑自行车上班。|Wǒ qí zìxíngchē shàngbān.|I cycle to work.
+摩托车|mótuōchē|你会骑摩托车吗？|Nǐ huì qí mótuōchē ma?|Can you ride a motorbike?
+汽车|qìchē|这辆汽车能坐几个人？|Zhè liàng qìchē néng zuò jǐ ge rén?|How many people can fit in this car?
+出租车|chūzūchē|我们叫辆出租车吧。|Wǒmen jiào liàng chūzūchē ba.|Let’s call a taxi.
+公交车|gōngjiāochē|坐几路公交车？|Zuò jǐ lù gōngjiāochē?|Which bus number do we take?
+有轨电车|yǒuguǐ diànchē|去松江坐有轨电车吧。|Qù Sōngjiāng zuò yǒuguǐ diànchē ba.|Let’s go to Songjiang for a tram ride.
+地铁|dìtiě|坐地铁去更快。|Zuò dìtiě qù gèng kuài.|It’s quicker by metro.
+高铁|gāotiě|你几点的高铁？|Nǐ jǐ diǎn de gāotiě?|What time is your high-speed train?
+飞机|fēijī|我的飞机晚点了。|Wǒ de fēijī wǎndiǎn le.|My flight’s delayed.
+直升机|zhíshēngjī|你听到直升机的声音了吗？|Nǐ tīngdào zhíshēngjī de shēngyīn le ma?|Did you hear the helicopter?
+船|chuán|坐船过江要多久？|Zuò chuán guò jiāng yào duōjiǔ?|How long is the boat ride across the river?
+卡车|kǎchē|门口停了辆卡车。|Ménkǒu tíng le liàng kǎchē.|There’s a lorry parked outside.
+轮椅|lúnyǐ|坐轮椅能进去吗？|Zuò lúnyǐ néng jìnqu ma?|Can you get in with a wheelchair?
+行李箱|xínglixiāng|行李箱可以放这儿吗？|Xínglixiāng kěyǐ fàng zhèr ma?|Can I put my suitcase here?
+安全带|ānquándài|安全带怎么解开？|Ānquándài zěnme jiěkāi?|How do I undo the seat belt?
+头盔|tóukuī|有多余的头盔吗？|Yǒu duōyú de tóukuī ma?|Do you have a spare helmet?
+#weather|天气和季节|For weather that’s just changed, try 下雨了 (xià yǔ le) when you feel the first drops. When it clears, say 雨停了 (yǔ tíng le).
+太阳|tàiyáng|太阳出来了。|Tàiyáng chūlái le.|The sun’s come out.
+云|yún|那朵云像只兔子。|Nà duǒ yún xiàng zhī tùzi.|That cloud looks like a rabbit.
+雨|yǔ|外面下雨了吗？|Wàimian xià yǔ le ma?|Has it started raining outside?
+雪|xuě|上海今年会下雪吗？|Shànghǎi jīnnián huì xià xuě ma?|Will it snow in Shanghai this year?
+风|fēng|江边风真大！|Jiāngbiān fēng zhēn dà!|It’s so windy by the river!
+闪电|shǎndiàn|刚才那道闪电你看到了吗？|Gāngcái nà dào shǎndiàn nǐ kàndào le ma?|Did you see that flash of lightning?
+雾|wù|早上有雾。|Zǎoshang yǒu wù.|It’s foggy in the morning.
+彩虹|cǎihóng|快看，有彩虹！|Kuài kàn, yǒu cǎihóng!|Look, a rainbow!
+月亮|yuèliang|今晚月亮真圆。|Jīnwǎn yuèliang zhēn yuán.|The moon is so round tonight.
+星星|xīngxing|这里看得见星星吗？|Zhèlǐ kàn de jiàn xīngxing ma?|Can you see the stars from here?
+春天|chūntiān|春天去公园看花吧。|Chūntiān qù gōngyuán kàn huā ba.|Let’s go to the park to see the flowers in spring.
+夏天|xiàtiān|上海的夏天又热又潮。|Shànghǎi de xiàtiān yòu rè yòu cháo.|Shanghai summers are hot and humid.
+秋天|qiūtiān|我最喜欢秋天。|Wǒ zuì xǐhuan qiūtiān.|Autumn’s my favourite season.
+冬天|dōngtiān|你们那儿冬天冷吗？|Nǐmen nàr dōngtiān lěng ma?|Are winters cold where you live?
+热|rè|太热了，找个凉快的地方吧。|Tài rè le, zhǎo ge liángkuai de dìfang ba.|It’s too hot. Let’s find somewhere cool.
+冷|lěng|你冷不冷？|Nǐ lěng bu lěng?|Are you cold?
+#health|在药店|Start with 从昨天开始 (cóng zuótiān kāishǐ) for “since yesterday”, then describe how you’ve been feeling.
+体温计|tǐwēnjì|你们有体温计吗？|Nǐmen yǒu tǐwēnjì ma?|Do you have thermometers?
+创可贴|chuāngkětiē|我想买一盒创可贴。|Wǒ xiǎng mǎi yì hé chuāngkětiē.|I’d like a box of plasters.
+绷带|bēngdài|有宽一点的绷带吗？|Yǒu kuān yìdiǎn de bēngdài ma?|Do you have a wider bandage?
+药片|yàopiàn|这种药片我咽不下去。|Zhè zhǒng yàopiàn wǒ yàn bu xiàqu.|I can’t swallow these tablets.
+眼药水|yǎnyàoshuǐ|这瓶眼药水怎么用？|Zhè píng yǎnyàoshuǐ zěnme yòng?|How do I use these eye drops?
+止咳糖浆|zhǐké tángjiāng|这种止咳糖浆会让人犯困吗？|Zhè zhǒng zhǐké tángjiāng huì ràng rén fànkùn ma?|Does this cough syrup make you drowsy?
+药膏|yàogāo|我想问一下这支药膏怎么用。|Wǒ xiǎng wèn yíxià zhè zhī yàogāo zěnme yòng.|I’d like to ask how to use this ointment.
+口罩|kǒuzhào|一包有几个口罩？|Yì bāo yǒu jǐ ge kǒuzhào?|How many masks are in a pack?
+拐杖|guǎizhàng|这里能租拐杖吗？|Zhèlǐ néng zū guǎizhàng ma?|Can I rent crutches here?
+听诊器|tīngzhěnqì|医生拿出了听诊器。|Yīshēng náchū le tīngzhěnqì.|The doctor took out a stethoscope.
+头疼|tóuténg|我从昨天开始就头疼。|Wǒ cóng zuótiān kāishǐ jiù tóuténg.|I’ve had a headache since yesterday.
+牙疼|yáténg|我牙疼了一晚上。|Wǒ yáténg le yì wǎnshang.|I had toothache all night.
+咳嗽|késou|我一躺下就咳嗽。|Wǒ yì tǎngxià jiù késou.|I cough as soon as I lie down.
+流鼻涕|liú bítì|我一直流鼻涕。|Wǒ yìzhí liú bítì.|My nose keeps running.
+发烧|fāshāo|我昨晚发烧了。|Wǒ zuówǎn fāshāo le.|I had a fever last night.
+喉咙疼|hóulong téng|今天一早起来就喉咙疼。|Jīntiān yì zǎo qǐlái jiù hóulong téng.|I woke up with a sore throat this morning.
+#desk|书桌上|Try 能借我…吗 (néng jiè wǒ…ma) to borrow something. A pen takes 支 (zhī), a pair of scissors takes 把 (bǎ).
+笔记本电脑|bǐjìběn diànnǎo|明天要带笔记本电脑吗？|Míngtiān yào dài bǐjìběn diànnǎo ma?|Do I need to bring my laptop tomorrow?
+键盘|jiànpán|键盘上这个键坏了。|Jiànpán shang zhège jiàn huài le.|This key on the keyboard is broken.
+鼠标|shǔbiāo|我的鼠标没电了。|Wǒ de shǔbiāo méi diàn le.|My mouse has run out of battery.
+打印机|dǎyìnjī|打印机没纸了。|Dǎyìnjī méi zhǐ le.|The printer’s out of paper.
+头戴式耳机|tóudàishì ěrjī|我更喜欢头戴式耳机。|Wǒ gèng xǐhuan tóudàishì ěrjī.|I prefer over-ear headphones.
+笔记本|bǐjìběn|我把地址记在笔记本上了。|Wǒ bǎ dìzhǐ jì zài bǐjìběn shang le.|I wrote the address in my notebook.
+笔|bǐ|能借我支笔吗？|Néng jiè wǒ zhī bǐ ma?|Can I borrow a pen?
+铅笔|qiānbǐ|用铅笔写可以吗？|Yòng qiānbǐ xiě kěyǐ ma?|Can I write in pencil?
+橡皮|xiàngpí|你有橡皮吗？|Nǐ yǒu xiàngpí ma?|Have you got an eraser?
+剪刀|jiǎndāo|能借我把剪刀吗？|Néng jiè wǒ bǎ jiǎndāo ma?|Can I borrow some scissors?
+尺子|chǐzi|用尺子量一下吧。|Yòng chǐzi liáng yíxià ba.|Let’s measure it with a ruler.
+胶水|jiāoshuǐ|这里要涂胶水吗？|Zhèlǐ yào tú jiāoshuǐ ma?|Do I put glue here?
+订书机|dìngshūjī|订书机在抽屉里。|Dìngshūjī zài chōuti li.|The stapler’s in the drawer.
+回形针|huíxíngzhēn|给我两个回形针吧。|Gěi wǒ liǎng ge huíxíngzhēn ba.|Could I have two paper clips?
+日历|rìlì|我在日历上圈了一下。|Wǒ zài rìlì shang quān le yíxià.|I circled it on the calendar.
+书|shū|这本书能借我看看吗？|Zhè běn shū néng jiè wǒ kànkan ma?|Could I borrow this book to read?
+#shop|买菜|When shopping together, 还缺什么 (hái quē shénme) means “What else do we need?” Reply with 还缺 (hái quē) and the missing item.
+鸡蛋|jīdàn|家里还有几个鸡蛋？|Jiā li hái yǒu jǐ ge jīdàn?|How many eggs do we have left at home?
+面包|miànbāo|明天早上吃面包吧。|Míngtiān zǎoshang chī miànbāo ba.|Let’s have bread for breakfast tomorrow.
+奶酪|nǎilào|你喜欢哪种奶酪？|Nǐ xǐhuan nǎ zhǒng nǎilào?|Which kind of cheese do you like?
+黄油|huángyóu|还缺一块黄油。|Hái quē yí kuài huángyóu.|We still need a block of butter.
+酸奶|suānnǎi|有原味酸奶吗？|Yǒu yuánwèi suānnǎi ma?|Do you have plain yoghurt?
+豆腐|dòufu|买嫩豆腐还是老豆腐？|Mǎi nèn dòufu háishi lǎo dòufu?|Shall we get soft tofu or firm tofu?
+鸡肉|jīròu|这个三明治里有鸡肉吗？|Zhège sānmíngzhì li yǒu jīròu ma?|Is there chicken in this sandwich?
+牛肉|niúròu|我要半斤牛肉。|Wǒ yào bàn jīn niúròu.|I’ll take 250 grams of beef.
+鱼|yú|这条鱼刺多吗？|Zhè tiáo yú cì duō ma?|Does this fish have a lot of bones?
+虾|xiā|我对虾过敏。|Wǒ duì xiā guòmǐn.|I’m allergic to prawns.
+大米|dàmǐ|这袋大米有五公斤。|Zhè dài dàmǐ yǒu wǔ gōngjīn.|This bag of rice weighs five kilos.
+面粉|miànfěn|面粉在哪个货架上？|Miànfěn zài nǎ ge huòjià shang?|Which shelf is the flour on?
+盐|yán|还缺一包盐。|Hái quē yì bāo yán.|We still need a packet of salt.
+糖|táng|我喝咖啡不加糖。|Wǒ hē kāfēi bù jiā táng.|I take my coffee without sugar.
+食用油|shíyòngyóu|食用油有小瓶的吗？|Shíyòngyóu yǒu xiǎo píng de ma?|Does the cooking oil come in a small bottle?
+蜂蜜|fēngmì|柠檬水里加点蜂蜜吧。|Níngméng shuǐ li jiā diǎn fēngmì ba.|Let’s add a little honey to the lemon water.
+#hobby|空闲时间|Invite someone along with 周末一起…吧 (zhōumò yìqǐ…ba). Drop in an activity to suggest something to do together this weekend.
+看书|kàn shū|我喜欢在地铁上看书。|Wǒ xǐhuan zài dìtiě shang kàn shū.|I like reading on the metro.
+画画|huàhuà|你什么时候开始学画画的？|Nǐ shénme shíhou kāishǐ xué huàhuà de?|When did you start learning to draw?
+拍照|pāizhào|这条小路很适合拍照。|Zhè tiáo xiǎolù hěn shìhé pāizhào.|This little lane is great for photos.
+做饭|zuò fàn|平时谁做饭？|Píngshí shéi zuò fàn?|Who usually does the cooking?
+跳舞|tiào wǔ|你会跳舞吗？|Nǐ huì tiào wǔ ma?|Can you dance?
+唱歌|chàng gē|晚上一起去唱歌吧。|Wǎnshang yìqǐ qù chàng gē ba.|Let’s go out for karaoke tonight.
+弹吉他|tán jítā|我最近在学弹吉他。|Wǒ zuìjìn zài xué tán jítā.|I’ve been learning to play the guitar lately.
+弹钢琴|tán gāngqín|你每天都弹钢琴吗？|Nǐ měitiān dōu tán gāngqín ma?|Do you play the piano every day?
+跑步|pǎo bù|我早上去江边跑步。|Wǒ zǎoshang qù jiāngbiān pǎo bù.|I go running by the river in the morning.
+游泳|yóuyǒng|附近有地方游泳吗？|Fùjìn yǒu dìfang yóuyǒng ma?|Is there anywhere to swim nearby?
+骑车|qí chē|周末一起去骑车吧。|Zhōumò yìqǐ qù qí chē ba.|Let’s go cycling together this weekend.
+徒步|túbù|你们去哪儿徒步？|Nǐmen qù nǎr túbù?|Where are you going hiking?
+踢足球|tī zúqiú|我周六跟同事踢足球。|Wǒ zhōuliù gēn tóngshì tī zúqiú.|I’m playing football with colleagues on Saturday.
+打网球|dǎ wǎngqiú|下班后一起打网球吧。|Xiàbān hòu yìqǐ dǎ wǎngqiú ba.|Let’s play tennis after work.
+钓鱼|diào yú|这里可以钓鱼吗？|Zhèlǐ kěyǐ diào yú ma?|Is fishing allowed here?
+露营|lùyíng|下次露营算我一个！|Xià cì lùyíng suàn wǒ yí ge!|Count me in for the next camping trip!
+#pets|动物|For pets, 养 (yǎng) means to keep or raise. Asking 你养猫吗 (nǐ yǎng māo ma) is a natural way to ask if someone has a cat.
+狗|gǒu|我能摸摸你的狗吗？|Wǒ néng mōmo nǐ de gǒu ma?|May I pet your dog?
+猫|māo|你家养了几只猫？|Nǐ jiā yǎng le jǐ zhī māo?|How many cats do you have at home?
+兔子|tùzi|这只兔子叫什么名字？|Zhè zhī tùzi jiào shénme míngzi?|What’s this rabbit called?
+仓鼠|cāngshǔ|我的仓鼠晚上特别活泼。|Wǒ de cāngshǔ wǎnshang tèbié huópo.|My hamster is really active at night.
+金鱼|jīnyú|今天谁喂金鱼？|Jīntiān shéi wèi jīnyú?|Who’s feeding the goldfish today?
+乌龟|wūguī|石头上有只乌龟。|Shítou shang yǒu zhī wūguī.|There’s a turtle on the rock.
+鹦鹉|yīngwǔ|你家鹦鹉会说话吗？|Nǐ jiā yīngwǔ huì shuōhuà ma?|Can your parrot talk?
+马|mǎ|你骑过马吗？|Nǐ qí guo mǎ ma?|Have you ever ridden a horse?
+牛|niú|那边有几头牛。|Nàbiān yǒu jǐ tóu niú.|There are a few cows over there.
+猪|zhū|那几头猪都睡着了。|Nà jǐ tóu zhū dōu shuìzháo le.|Those pigs are all asleep.
+绵羊|miányáng|你看，绵羊在吃草。|Nǐ kàn, miányáng zài chī cǎo.|Look, the sheep are grazing.
+山羊|shānyáng|那只山羊有胡子！|Nà zhī shānyáng yǒu húzi!|That goat’s got a beard!
+鸭子|yāzi|鸭子游过来了。|Yāzi yóu guòlái le.|The ducks are swimming over.
+母鸡|mǔjī|这只母鸡今天下蛋了吗？|Zhè zhī mǔjī jīntiān xià dàn le ma?|Has this hen laid an egg today?
+松鼠|sōngshǔ|树上那只松鼠呢？|Shù shang nà zhī sōngshǔ ne?|Where did that squirrel in the tree go?
+鸽子|gēzi|广场上有好多鸽子。|Guǎngchǎng shang yǒu hǎo duō gēzi.|There are so many pigeons in the square.
+#park|逛公园|Arrange to meet by a landmark with 在…旁边见 (zài…pángbiān jiàn). Try it with the fountain or the big tree by the gate.
+树|shù|在那棵大树旁边见吧。|Zài nà kē dà shù pángbiān jiàn ba.|Let’s meet by that big tree.
+花|huā|这是什么花？|Zhè shì shénme huā?|What kind of flower is this?
+叶子|yèzi|叶子都黄了。|Yèzi dōu huáng le.|The leaves have all turned yellow.
+草|cǎo|刚下过雨，草还是湿的。|Gāng xià guo yǔ, cǎo háishi shī de.|It just rained. The grass is still wet.
+池塘|chítáng|池塘里有鱼吗？|Chítáng li yǒu yú ma?|Are there fish in the pond?
+河|hé|沿着河走走吧。|Yánzhe hé zǒuzou ba.|Let’s take a walk along the river.
+山|shān|那座山叫什么？|Nà zuò shān jiào shénme?|What’s that mountain called?
+小路|xiǎolù|这条小路通到哪儿？|Zhè tiáo xiǎolù tōng dào nǎr?|Where does this path lead?
+喷泉|pēnquán|我在喷泉旁边等你。|Wǒ zài pēnquán pángbiān děng nǐ.|I’ll wait for you by the fountain.
+儿童游乐区|értóng yóulèqū|请问，儿童游乐区在哪边？|Qǐngwèn, értóng yóulèqū zài nǎbiān?|Excuse me, which way is the playground?
+滑梯|huátī|孩子们在排队玩滑梯。|Háizimen zài páiduì wán huátī.|The kids are queuing for the slide.
+秋千|qiūqiān|你想荡秋千吗？|Nǐ xiǎng dàng qiūqiān ma?|Would you like a go on the swing?
+风筝|fēngzheng|今天适合放风筝。|Jīntiān shìhé fàng fēngzheng.|It’s a good day to fly a kite.
+球|qiú|能把球扔过来吗？|Néng bǎ qiú rēng guòlái ma?|Could you throw the ball over here?
+蝴蝶|húdié|有只蝴蝶停在你肩膀上了。|Yǒu zhī húdié tíng zài nǐ jiānbǎng shang le.|A butterfly’s landed on your shoulder.
+蜜蜂|mìfēng|花丛里有好多蜜蜂。|Huācóng li yǒu hǎo duō mìfēng.|There are lots of bees among the flowers.
+#local-zh|上海味道|Order 小笼包 (xiǎolóngbāo) by the basket. Ask 一笼几个 (yì lóng jǐ ge) to find out how many dumplings you’ll share.
+小笼包|xiǎolóngbāo|来一笼鲜肉小笼包。|Lái yì lóng xiānròu xiǎolóngbāo.|One basket of pork soup dumplings, please.
+生煎|shēngjiān|生煎一份几个？|Shēngjiān yí fèn jǐ ge?|How many pan-fried buns come in a portion?
+葱油饼|cōngyóubǐng|这家的葱油饼特别脆。|Zhè jiā de cōngyóubǐng tèbié cuì.|The scallion pancakes here are especially crisp.
+豆浆|dòujiāng|你喝甜豆浆还是咸豆浆？|Nǐ hē tián dòujiāng háishi xián dòujiāng?|Do you like your soy milk sweet or savoury?
+油条|yóutiáo|再来两根油条。|Zài lái liǎng gēn yóutiáo.|And two fried dough sticks, please.
+馄饨|húntun|我要一碗小馄饨。|Wǒ yào yì wǎn xiǎo húntun.|I’ll have a bowl of the little wontons.
+葱油拌面|cōngyóu bànmiàn|葱油拌面能加个蛋吗？|Cōngyóu bànmiàn néng jiā ge dàn ma?|Can I add an egg to the scallion oil noodles?
+红烧肉|hóngshāoròu|红烧肉配米饭最好吃。|Hóngshāoròu pèi mǐfàn zuì hǎochī.|Braised pork belly tastes best with rice.

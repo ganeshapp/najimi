@@ -54,8 +54,22 @@ class Explore extends StatefulWidget {
 class _ExploreState extends State<Explore> {
   String query = '';
   int filter = 0;
+  bool initialized = false;
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (initialized) return;
+    initialized = true;
+    if (widget.lesson == null &&
+        !widget.savedFirst &&
+        app(context).browsingPictures) {
+      filter = 3;
+    }
+  }
+
   late bool saved = widget.savedFirst;
   bool allLevels = false;
+  bool pictureSaved = false;
   final searchCache = <RowData, String>{};
   @override
   Widget build(BuildContext c) {
@@ -69,6 +83,11 @@ class _ExploreState extends State<Explore> {
             ? lib.all.where((unit) => unit.code == code)
             : lib.course;
     final grammar = filter == 2;
+    final pictures = filter == 3;
+    final general = l == null && !widget.savedFirst;
+    final bookmarked = pictures ? pictureSaved : saved;
+    final short =
+        MediaQuery.sizeOf(c).height - MediaQuery.viewInsetsOf(c).bottom < 510;
     final q = normalized(query);
     bool match(RowData r) =>
         q.isEmpty ||
@@ -85,18 +104,19 @@ class _ExploreState extends State<Explore> {
           japanese: code == "ja",
         );
     final data = <Entry>[
-      for (final unit in scope)
-        for (final r in grammar ? unit.grammar : unit.references)
-          if ((!saved || lib.saved.contains(refKey(unit, r))) &&
-              (grammar ||
-                  filter == 0 && r['kind'] == 'sentence' ||
-                  filter == 1 && r['kind'] == 'word') &&
-              match(r))
-            (unit, r),
+      if (!pictures)
+        for (final unit in scope)
+          for (final r in grammar ? unit.grammar : unit.references)
+            if ((!saved || lib.saved.contains(refKey(unit, r))) &&
+                (grammar ||
+                    filter == 0 && r['kind'] == 'sentence' ||
+                    filter == 1 && r['kind'] == 'word') &&
+                match(r))
+              (unit, r),
     ];
     final results = Column(
       children: [
-        if (l == null && !widget.savedFirst) topTitle(c, 'Explore'),
+        if (general) short ? const SizedBox.shrink() : topTitle(c, 'Explore'),
         Padding(
           padding: side,
           child: Row(
@@ -110,150 +130,172 @@ class _ExploreState extends State<Explore> {
                 }, (v) => setState(() => query = v)),
               ),
               IconButton(
-                tooltip: saved ? 'Show all' : 'Show saved only',
-                isSelected: saved,
+                tooltip: bookmarked ? 'Show all' : 'Show saved only',
+                isSelected: bookmarked,
                 icon: const Icon(Icons.bookmark_border_rounded),
                 selectedIcon: const Icon(Icons.bookmark_rounded, color: clay),
-                onPressed: () => setState(() => saved = !saved),
+                onPressed:
+                    () => setState(() {
+                      if (pictures) {
+                        pictureSaved = !pictureSaved;
+                      } else {
+                        saved = !saved;
+                      }
+                    }),
               ),
             ],
           ),
         ),
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 6, 0, 0),
-          child: SingleChildScrollView(
-            scrollDirection: Axis.horizontal,
+        if (general)
+          _ExploreTabs(
+            filter,
+            (i) => setState(() {
+              lib.browsingPictures = i == 3;
+              filter = i;
+            }),
+          )
+        else
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 6, 0, 0),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: choices(
+                ['Sentences', 'Words', 'Grammar'],
+                filter,
+                (i) => setState(() => filter = i),
+              ),
+            ),
+          ),
+        if (pictures)
+          Expanded(child: PictureShelf(query: query, saved: pictureSaved))
+        else ...[
+          Padding(
+            padding: side,
             child: Row(
               children: [
-                for (final (i, tab)
-                    in ['Sentences', 'Words', 'Grammar'].indexed)
-                  Padding(
-                    padding: const EdgeInsets.only(right: 6),
-                    child: ChoiceChip(
-                      label: Text(tab),
-                      selected: i == filter,
-                      onSelected: (_) => setState(() => filter = i),
+                Expanded(
+                  child: SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: Row(
+                      children: [
+                        if (code == 'ko' && l == null) ...[
+                          FilterChip(
+                            label: const Text('All levels'),
+                            showCheckmark: true,
+                            selected: allLevels,
+                            onSelected: (v) => setState(() => allLevels = v),
+                          ),
+                          spacer,
+                        ],
+                        Text(
+                          '${data.length} ${saved ? "saved" : "results"}',
+                          style: style(13, 700, dim),
+                        ),
+                      ],
                     ),
                   ),
-                if (code == 'ko' && l == null)
-                  FilterChip(
-                    label: const Text('All levels'),
-                    showCheckmark: true,
-                    selected: allLevels,
-                    onSelected: (on) => setState(() => allLevels = on),
+                ),
+                if (data.isNotEmpty && !grammar)
+                  TextButton.icon(
+                    icon: const Icon(Icons.style_outlined, size: 18),
+                    label: const Text('Swipe cards'),
+                    onPressed: () => go(c, Deck(data, review: false)),
                   ),
+                IconButton(
+                  tooltip: 'Reading settings',
+                  onPressed: () => readingSettings(c, track),
+                  icon: const Icon(Icons.tune_rounded),
+                ),
               ],
             ),
           ),
-        ),
-        Padding(
-          padding: side,
-          child: Row(
-            children: [
-              Expanded(
-                child: Text(
-                  '${data.length} ${saved ? "saved" : "results"}',
-                  style: style(13, 700, dim),
-                ),
-              ),
-              if (data.isNotEmpty && !grammar)
-                TextButton.icon(
-                  icon: const Icon(Icons.style_outlined, size: 18),
-                  label: const Text('Swipe cards'),
-                  onPressed: () => go(c, Deck(data, review: false)),
-                ),
-              IconButton(
-                tooltip: 'Reading settings',
-                onPressed: () => readingSettings(c, track),
-                icon: const Icon(Icons.tune_rounded),
-              ),
-            ],
-          ),
-        ),
-        Expanded(
-          child:
-              data.isEmpty
-                  ? ListView(
-                    children: [
-                      empty(
-                        saved
-                            ? Icons.bookmark_border_rounded
-                            : Icons.search_off_rounded,
-                        saved ? 'No saved matches' : 'No matches',
-                        saved
-                            ? 'Tap the bookmark on a line to keep it here. Try another tab or show all.'
-                            : 'Try a shorter search or another tab.',
-                      ),
-                    ],
-                  )
-                  : ListView.separated(
-                    key: ValueKey('$q$filter$saved$allLevels'),
-                    padding: const EdgeInsets.fromLTRB(20, 0, 20, 26),
-                    keyboardDismissBehavior:
-                        ScrollViewKeyboardDismissBehavior.onDrag,
-                    itemCount: data.length,
-                    separatorBuilder: (_, _) => gap,
-                    itemBuilder: (c, i) {
-                      final (unit, r) = data[i];
-                      final first = i == 0 || data[i - 1].$1.id != unit.id;
-                      final scene =
-                          unit.grammar
-                              .where(
-                                (g) =>
-                                    (g['examples'] as List).firstOrNull ==
-                                    r['id'],
-                              )
-                              .firstOrNull;
-                      return Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          if (l == null && first)
-                            InkWell(
-                              onTap: () => openLesson(c, unit),
-                              child: Padding(
-                                padding: const EdgeInsets.symmetric(
-                                  vertical: 10,
-                                ),
-                                child: Row(
-                                  children: [
-                                    Expanded(
-                                      child: label(
-                                        '${allLevels ? "L${level(unit.track)}  ·  " : ""}${two(unit.number)}  ·  ${unit.title}',
+          Expanded(
+            child:
+                data.isEmpty
+                    ? ListView(
+                      children: [
+                        empty(
+                          saved
+                              ? Icons.bookmark_border_rounded
+                              : Icons.search_off_rounded,
+                          saved ? 'No saved matches' : 'No matches',
+                          saved
+                              ? 'Tap the bookmark on a line to keep it here. Try another tab or show all.'
+                              : 'Try a shorter search or another tab.',
+                        ),
+                      ],
+                    )
+                    : ListView.separated(
+                      key: ValueKey('$q$filter$saved$allLevels'),
+                      padding: const EdgeInsets.fromLTRB(20, 0, 20, 26),
+                      keyboardDismissBehavior:
+                          ScrollViewKeyboardDismissBehavior.onDrag,
+                      itemCount: data.length,
+                      separatorBuilder: (_, _) => gap,
+                      itemBuilder: (c, i) {
+                        final (unit, r) = data[i];
+                        final first = i == 0 || data[i - 1].$1.id != unit.id;
+                        final scene =
+                            unit.grammar
+                                .where(
+                                  (g) =>
+                                      (g['examples'] as List).firstOrNull ==
+                                      r['id'],
+                                )
+                                .firstOrNull;
+                        return Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            if (l == null && first)
+                              InkWell(
+                                onTap: () => openLesson(c, unit),
+                                child: Padding(
+                                  padding: const EdgeInsets.symmetric(
+                                    vertical: 10,
+                                  ),
+                                  child: Row(
+                                    children: [
+                                      Expanded(
+                                        child: label(
+                                          '${allLevels ? "L${level(unit.track)}  ·  " : ""}${two(unit.number)}  ·  ${unit.title}',
+                                        ),
                                       ),
-                                    ),
-                                    const Icon(
-                                      Icons.chevron_right_rounded,
-                                      size: 18,
-                                      color: clay,
-                                    ),
-                                  ],
+                                      const Icon(
+                                        Icons.chevron_right_rounded,
+                                        size: 18,
+                                        color: clay,
+                                      ),
+                                    ],
+                                  ),
                                 ),
                               ),
-                            ),
-                          if (!grammar &&
-                              query.isEmpty &&
-                              !saved &&
-                              scene != null &&
-                              unit.track != 'ko1')
-                            Padding(
-                              padding: const EdgeInsets.symmetric(vertical: 8),
-                              child: Text(
-                                scene['title'],
-                                style: style(16, 800),
+                            if (!grammar &&
+                                query.isEmpty &&
+                                !saved &&
+                                scene != null &&
+                                unit.track != 'ko1')
+                              Padding(
+                                padding: const EdgeInsets.symmetric(
+                                  vertical: 8,
+                                ),
+                                child: Text(
+                                  scene['title'],
+                                  style: style(16, 800),
+                                ),
                               ),
-                            ),
-                          if (grammar)
-                            GrammarCard(unit, r)
-                          else
-                            ReferenceCard(unit, r),
-                        ],
-                      );
-                    },
-                  ),
-        ),
+                            if (grammar)
+                              GrammarCard(unit, r)
+                            else
+                              ReferenceCard(unit, r),
+                          ],
+                        );
+                      },
+                    ),
+          ),
+        ],
       ],
     );
-    if (l == null && !widget.savedFirst) return results;
+    if (general) return results;
     return Scaffold(
       appBar: AppBar(title: Text(l?.title ?? 'Saved lines')),
       body: centered(results),

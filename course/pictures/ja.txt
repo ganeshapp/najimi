@@ -1,0 +1,315 @@
+#cafe|カフェで|At the counter, add ひとつお願いします to order one. If they ask 店内ですか, they want to know if you’re staying.
+アメリカーノ|amerikāno|アメリカーノをひとつお願いします。|Amerikāno o hitotsu onegaishimasu.|One Americano, please.|あめりかーの
+バニララテ|banira rate|バニララテは甘いですか？|Banira rate wa amai desu ka?|Is the vanilla latte sweet?|ばにららて
+オレンジジュース|orenji jūsu|オレンジジュースもありますか？|Orenji jūsu mo arimasu ka?|Do you have orange juice too?|おれんじじゅーす
+いちごシェイク|ichigo sheiku|いちごシェイクはまだありますか？|Ichigo sheiku wa mada arimasu ka?|Do you still have strawberry milkshakes?|いちごしぇいく
+緑茶|ryokucha|温かい緑茶をください。|Atatakai ryokucha o kudasai.|Hot green tea, please.|りょくちゃ
+アイスコーヒー|aisu kōhī|アイスコーヒー、氷少なめでお願いします。|Aisu kōhī, kōri sukuname de onegaishimasu.|An iced coffee with less ice, please.|あいすこーひー
+ホットチョコレート|hotto chokorēto|私はホットチョコレートにします。|Watashi wa hotto chokorēto ni shimasu.|I’ll go for the hot chocolate.|ほっとちょこれーと
+牛乳|gyūnyū|牛乳は入ってますか？|Gyūnyū wa haittemasu ka?|Does this have milk in it?|ぎゅうにゅう
+クッキー|kukkī|このクッキーもひとつお願いします。|Kono kukkī mo hitotsu onegaishimasu.|One of these cookies too, please.|くっきー
+サンドイッチ|sandoitchi|サンドイッチは持ち帰れますか？|Sandoitchi wa mochikaeremasu ka?|Can I get the sandwich to go?|さんどいっち
+クロワッサン|kurowassan|クロワッサンを温めてもらえますか？|Kurowassan o atatamete moraemasu ka?|Could you warm up the croissant?|くろわっさん
+カットケーキ|katto kēki|このカットケーキ、半分ずつにする？|Kono katto kēki, hanbun zutsu ni suru?|Shall we split this slice of cake?|かっとけーき
+マフィン|mafin|今日のマフィンはどんな味ですか？|Kyō no mafin wa donna aji desu ka?|What does today’s muffin taste like?|まふぃん
+アイスクリーム|aisu kurīmu|アイスクリームをのせてもらえますか？|Aisu kurīmu o nosete moraemasu ka?|Could you put ice cream on top?|あいすくりーむ
+ストロー|sutorō|ストローはいりません。|Sutorō wa irimasen.|I don’t need a straw.|すとろー
+持ち帰り用のカップ|mochikaeriyō no kappu|持ち帰り用のカップにできますか？|Mochikaeriyō no kappu ni dekimasu ka?|Could I get it in a takeaway cup?|もちかえりようのかっぷ
+#body|体の名前|Both 脚 and 足 sound like ashi. Point to the spot and add ここが痛いです to say it hurts here.
+頭|atama|朝から頭が痛いです。|Asa kara atama ga itai desu.|My head’s been hurting since this morning.|あたま
+髪|kami|髪、少し切った？|Kami, sukoshi kitta?|Did you get a little trim?|かみ
+目|me|目に何か入った。|Me ni nanika haitta.|I’ve got something in my eye.|め
+耳|mimi|右の耳が痛いです。|Migi no mimi ga itai desu.|My right ear hurts.|みみ
+鼻|hana|鼻が詰まってます。|Hana ga tsumattemasu.|My nose is blocked.|はな
+口|kuchi|口を開けると痛いです。|Kuchi o akeru to itai desu.|It hurts when I open my mouth.|くち
+首|kubi|首を動かすと痛いです。|Kubi o ugokasu to itai desu.|It hurts when I move my neck.|くび
+肩|kata|肩がこってます。|Kata ga kottemasu.|My shoulders are stiff.|かた
+胸|mune|胸のこの辺が痛いです。|Mune no kono hen ga itai desu.|My chest hurts around here.|むね
+お腹|onaka|お腹がすいたね。|Onaka ga suita ne.|Getting hungry, aren’t we?|おなか
+腕|ude|左の腕が上がりません。|Hidari no ude ga agarimasen.|I can’t lift my left arm.|うで
+手|te|手、冷たいね。|Te, tsumetai ne.|Your hands are cold!|て
+指|yubi|紙で指を切っちゃった。|Kami de yubi o kicchatta.|I got a paper cut on my finger.|ゆび
+脚|ashi|あの人、脚が長いね。|Ano hito, ashi ga nagai ne.|Look how long their legs are.|あし
+膝|hiza|階段を下りると膝が痛いです。|Kaidan o oriru to hiza ga itai desu.|My knees hurt going down stairs.|ひざ
+足|ashi|足のサイズは何センチですか？|Ashi no saizu wa nan senchi desu ka?|What’s your foot size in centimetres?|あし
+#fruit|果物屋さん|If you’re buying fruit for tonight, ask 今日が食べごろですか to check if it’s ripe enough to eat today.
+りんご|ringo|りんごを二つください。|Ringo o futatsu kudasai.|Two apples, please.|りんご
+梨|nashi|この梨、今日が食べごろですか？|Kono nashi, kyō ga tabegoro desu ka?|Is this pear ready to eat today?|なし
+オレンジ|orenji|オレンジは一個いくらですか？|Orenji wa ikko ikura desu ka?|How much is one orange?|おれんじ
+レモン|remon|レモンを少し絞ってもいい？|Remon o sukoshi shibotte mo ii?|Can I squeeze a bit of lemon on it?|れもん
+バナナ|banana|朝はバナナを一本食べます。|Asa wa banana o ippon tabemasu.|I have a banana in the morning.|ばなな
+ぶどう|budō|このぶどう、皮ごと食べられますか？|Kono budō, kawagoto taberaremasu ka?|Can you eat these grapes with the skin on?|ぶどう
+すいか|suika|すいか、冷やしておいたよ。|Suika, hiyashite oita yo.|I chilled the watermelon for us.|すいか
+いちご|ichigo|いちごを一パックください。|Ichigo o hitopakku kudasai.|One punnet of strawberries, please.|いちご
+桃|momo|桃のいい香りがする。|Momo no ii kaori ga suru.|The peaches smell lovely.|もも
+さくらんぼ|sakuranbo|さくらんぼ、もう一個いい？|Sakuranbo, mō ikko ii?|Can I have one more cherry?|さくらんぼ
+パイナップル|painappuru|カットしたパイナップルはありますか？|Katto shita painappuru wa arimasu ka?|Do you have cut pineapple?|ぱいなっぷる
+マンゴー|mangō|このマンゴー、もう食べられる？|Kono mangō, mō taberareru?|Is this mango ready to eat yet?|まんごー
+キウイ|kiui|キウイを半分に切ろうか？|Kiui o hanbun ni kirō ka?|Shall I cut the kiwi in half?|きうい
+アボカド|abokado|このアボカド、まだ硬いね。|Kono abokado, mada katai ne.|This avocado’s still hard.|あぼかど
+ブルーベリー|burūberī|ヨーグルトにブルーベリーを入れます。|Yōguruto ni burūberī o iremasu.|I put blueberries in my yoghurt.|ぶるーべりー
+柿|kaki|秋になると柿が食べたくなる。|Aki ni naru to kaki ga tabetaku naru.|I crave persimmons when autumn comes.|かき
+#veg|八百屋さん|At a greengrocer’s, listen for 一本 for one long vegetable and 一玉 for a whole head of cabbage.
+にんじん|ninjin|にんじん、あと何本ある？|Ninjin, ato nanbon aru?|How many carrots do we have left?|にんじん
+じゃがいも|jagaimo|じゃがいもは皮をむく？|Jagaimo wa kawa o muku?|Should I peel the potatoes?|じゃがいも
+玉ねぎ|tamanegi|玉ねぎを半分使います。|Tamanegi o hanbun tsukaimasu.|I’ll use half an onion.|たまねぎ
+にんにく|ninniku|にんにくは抜きでお願いします。|Ninniku wa nuki de onegaishimasu.|No garlic, please.|にんにく
+トマト|tomato|トマトを薄く切ってくれる？|Tomato o usuku kitte kureru?|Could you slice the tomato thinly?|とまと
+きゅうり|kyūri|きゅうりを一本ください。|Kyūri o ippon kudasai.|One cucumber, please.|きゅうり
+なす|nasu|なす、焼いてみようか？|Nasu, yaite miyō ka?|Shall we try grilling the aubergine?|なす
+きのこ|kinoko|きのこは何がおすすめですか？|Kinoko wa nani ga osusume desu ka?|Which mushrooms do you recommend?|きのこ
+ブロッコリー|burokkorī|ブロッコリー、もうゆでた？|Burokkorī, mō yudeta?|Have you boiled the broccoli yet?|ぶろっこりー
+キャベツ|kyabetsu|キャベツ一玉は多いね。|Kyabetsu hitotama wa ōi ne.|A whole cabbage is a lot for us.|きゃべつ
+レタス|retasu|レタスを洗ってくれる？|Retasu o aratte kureru?|Could you wash the lettuce?|れたす
+とうもろこし|tōmorokoshi|とうもろこしを二本ください。|Tōmorokoshi o nihon kudasai.|Two ears of sweetcorn, please.|とうもろこし
+ラディッシュ|radisshu|サラダにラディッシュを入れよう。|Sarada ni radisshu o ireyō.|Let’s put radishes in the salad.|らでぃっしゅ
+唐辛子|tōgarashi|この唐辛子、辛いですか？|Kono tōgarashi, karai desu ka?|Is this chilli hot?|とうがらし
+かぼちゃ|kabocha|かぼちゃのスープを作ろう。|Kabocha no sūpu o tsukurō.|Let’s make pumpkin soup.|かぼちゃ
+ねぎ|negi|ねぎを多めにしてください。|Negi o ōme ni shite kudasai.|Extra spring onion, please.|ねぎ
+#kitchen|台所|At a friend’s place, try 借りてもいいですか to ask if you can use something, even when it stays in the kitchen.
+冷蔵庫|reizōko|牛乳は冷蔵庫にあるよ。|Gyūnyū wa reizōko ni aru yo.|The milk’s in the fridge.|れいぞうこ
+電子レンジ|denshi renji|電子レンジを借りてもいいですか？|Denshi renji o karite mo ii desu ka?|Could I use your microwave?|でんしれんじ
+炊飯器|suihanki|炊飯器のスイッチ、入れた？|Suihanki no suitchi, ireta?|Did you turn on the rice cooker?|すいはんき
+やかん|yakan|やかんでお湯を沸かします。|Yakan de oyu o wakashimasu.|I boil water in the kettle.|やかん
+フライパン|furaipan|大きいフライパンはどこ？|Ōkii furaipan wa doko?|Where’s the big frying pan?|ふらいぱん
+片手鍋|katatenabe|片手鍋で牛乳を温めます。|Katatenabe de gyūnyū o atatamemasu.|I warm the milk in a saucepan.|かたてなべ
+包丁|hōchō|この包丁、よく切れるね。|Kono hōchō, yoku kireru ne.|This kitchen knife is really sharp.|ほうちょう
+まな板|manaita|まな板を洗っておくね。|Manaita o aratte oku ne.|I’ll wash the chopping board for us.|まないた
+お皿|osara|小さいお皿を二枚ください。|Chiisai osara o nimai kudasai.|Two small plates, please.|おさら
+お椀|owan|お椀にお味噌汁をよそって。|Owan ni omisoshiru o yosotte.|Ladle the miso soup into the bowls, please.|おわん
+お箸|ohashi|お箸をもう一膳ください。|Ohashi o mō ichizen kudasai.|Another pair of chopsticks, please.|おはし
+スプーン|supūn|スプーンもお願いします。|Supūn mo onegaishimasu.|A spoon too, please.|すぷーん
+フォーク|fōku|フォークはありますか？|Fōku wa arimasu ka?|Do you have a fork?|ふぉーく
+グラス|gurasu|グラスを冷やしておこう。|Gurasu o hiyashite okō.|Let’s chill the glasses first.|ぐらす
+マグカップ|magu kappu|このマグカップ、使ってもいい？|Kono magu kappu, tsukatte mo ii?|Can I use this mug?|まぐかっぷ
+エプロン|epuron|エプロンを貸そうか？|Epuron o kasō ka?|Would you like to borrow an apron?|えぷろん
+#home|家の中|Try テーブルの上 for on the table. Keep の and change 上 to 下 to look underneath instead.
+ソファ|sofa|ソファで寝ちゃった。|Sofa de nechatta.|I fell asleep on the sofa.|そふぁ
+ひじ掛け椅子|hijikake isu|窓際にひじ掛け椅子を置こう。|Madogiwa ni hijikake isu o okō.|Let’s put an armchair by the window.|ひじかけいす
+ランプ|ranpu|ランプをつけてくれる？|Ranpu o tsukete kureru?|Could you turn on the lamp?|らんぷ
+テレビ|terebi|テレビの音、少し下げて。|Terebi no oto, sukoshi sagete.|Turn the TV down a bit, please.|てれび
+ベッド|beddo|ベッドの下を見た？|Beddo no shita o mita?|Did you look under the bed?|べっど
+枕|makura|もう少し低い枕はありますか？|Mō sukoshi hikui makura wa arimasu ka?|Do you have a thinner pillow?|まくら
+毛布|mōfu|毛布をもう一枚お願いします。|Mōfu o mō ichimai onegaishimasu.|Another blanket, please.|もうふ
+洋服だんす|yōfukudansu|コートは洋服だんすの中だよ。|Kōto wa yōfukudansu no naka da yo.|Your coat’s in the wardrobe.|ようふくだんす
+窓|mado|窓を開けてもいいですか？|Mado o akete mo ii desu ka?|May I open the window?|まど
+カーテン|kāten|カーテンを閉めようか？|Kāten o shimeyō ka?|Shall I close the curtains?|かーてん
+ドア|doa|ドアが開きません。|Doa ga akimasen.|The door won’t open.|どあ
+鍵|kagi|家の鍵、見なかった？|Ie no kagi, minakatta?|Have you seen my house keys?|かぎ
+テーブル|tēburu|鍵はテーブルの上にあるよ。|Kagi wa tēburu no ue ni aru yo.|The keys are on the table.|てーぶる
+椅子|isu|椅子をもう一脚持ってくるね。|Isu o mō ikkyaku motte kuru ne.|I’ll get another chair.|いす
+本棚|hondana|辞書は本棚に戻したよ。|Jisho wa hondana ni modoshita yo.|I put the dictionary back on the bookshelf.|ほんだな
+時計|tokei|この時計、五分進んでる。|Kono tokei, gofun susunderu.|This clock’s five minutes fast.|とけい
+#bath|洗面所と掃除|In a shared bathroom, 先にどうぞ means the other person can go ahead and use it first.
+歯ブラシ|haburashi|歯ブラシを忘れました。|Haburashi o wasuremashita.|I forgot my toothbrush.|はぶらし
+歯磨き粉|hamigakiko|歯磨き粉、もうないよ。|Hamigakiko, mō nai yo.|We’re out of toothpaste.|はみがきこ
+石けん|sekken|石けんで手を洗おう。|Sekken de te o araō.|Let’s wash our hands with soap.|せっけん
+シャンプー|shanpū|このシャンプー、いい匂い。|Kono shanpū, ii nioi.|This shampoo smells good.|しゃんぷー
+タオル|taoru|タオルを一枚借りてもいいですか？|Taoru o ichimai karite mo ii desu ka?|Could I borrow a towel?|たおる
+くし|kushi|くしで髪をとかします。|Kushi de kami o tokashimasu.|I comb my hair.|くし
+ドライヤー|doraiyā|ドライヤーはどこですか？|Doraiyā wa doko desu ka?|Where’s the hair dryer?|どらいやー
+鏡|kagami|鏡が曇ってる。|Kagami ga kumotteru.|The mirror’s steamed up.|かがみ
+シャワー|shawā|先にシャワーを浴びてもいい？|Saki ni shawā o abite mo ii?|Can I take a shower first?|しゃわー
+浴槽|yokusō|浴槽にお湯をためます。|Yokusō ni oyu o tamemasu.|I’ll fill the bathtub with hot water.|よくそう
+トイレ|toire|トイレを借りてもいいですか？|Toire o karite mo ii desu ka?|May I use your toilet?|といれ
+トイレットペーパー|toiretto pēpā|トイレットペーパーを買ってきて。|Toiretto pēpā o katte kite.|Pick up some toilet paper, please.|といれっとぺーぱー
+洗濯機|sentakuki|今、洗濯機を回してもいい？|Ima, sentakuki o mawashite mo ii?|Is it okay to run the washing machine now?|せんたくき
+洗濯かご|sentaku kago|靴下は洗濯かごに入れてね。|Kutsushita wa sentaku kago ni irete ne.|Put your socks in the laundry basket, please.|せんたくかご
+ほうき|hōki|ほうきで玄関を掃きます。|Hōki de genkan o hakimasu.|I sweep the entrance with a broom.|ほうき
+掃除機|sōjiki|掃除機は明日かけるね。|Sōjiki wa ashita kakeru ne.|I’ll vacuum tomorrow.|そうじき
+#wear|服と小物|You’ll hear 着る for tops and coats, はく for trousers and shoes, and かぶる for hats.
+Tシャツ|tī shatsu|このTシャツ、他の色もありますか？|Kono tī shatsu, hoka no iro mo arimasu ka?|Does this T-shirt come in other colours?|てぃーしゃつ
+シャツ|shatsu|白いシャツを着ていきます。|Shiroi shatsu o kite ikimasu.|I’ll wear a white shirt when I go.|しゃつ
+セーター|sētā|そのセーター、暖かそうだね。|Sono sētā, atatakasō da ne.|That jumper looks warm.|せーたー
+ジャケット|jaketto|このジャケット、試着できますか？|Kono jaketto, shichaku dekimasu ka?|Can I try on this jacket?|じゃけっと
+ワンピース|wanpīsu|そのワンピース、似合うね。|Sono wanpīsu, niau ne.|That dress suits you.|わんぴーす
+スカート|sukāto|もう少し長いスカートはありますか？|Mō sukoshi nagai sukāto wa arimasu ka?|Do you have a slightly longer skirt?|すかーと
+ジーンズ|jīnzu|今日はジーンズをはいていくよ。|Kyō wa jīnzu o haite iku yo.|I’ll wear jeans today.|じーんず
+短パン|tanpan|短パンでもいい？|Tanpan demo ii?|Are shorts okay?|たんぱん
+コート|kōto|コートを着ていったほうがいい？|Kōto o kite itta hō ga ii?|Should I wear a coat?|こーと
+靴下|kutsushita|靴下が片方ない。|Kutsushita ga katahō nai.|One of my socks is missing.|くつした
+スニーカー|sunīkā|歩きやすいスニーカーを探してます。|Arukiyasui sunīkā o sagashitemasu.|I’m looking for comfortable trainers for walking.|すにーかー
+ブーツ|būtsu|このブーツ、少しきついです。|Kono būtsu, sukoshi kitsui desu.|These boots are a little tight.|ぶーつ
+キャップ|kyappu|青いキャップをかぶってます。|Aoi kyappu o kabuttemasu.|I’m wearing a blue cap.|きゃっぷ
+マフラー|mafurā|マフラーを巻いていこう。|Mafurā o maite ikō.|I’ll put on a scarf before I go.|まふらー
+手袋|tebukuro|手袋、持ってきた？|Tebukuro, motte kita?|Did you bring your gloves?|てぶくろ
+ベルト|beruto|ベルトを少し緩めたい。|Beruto o sukoshi yurumetai.|I want to loosen my belt a bit.|べると
+#bag|かばんの中|At lost property, give the item, colour and place. 黒い財布を電車に忘れました means you left a black wallet on the train.
+リュック|ryukku|リュックに入れておくね。|Ryukku ni irete oku ne.|I’ll pop it in my backpack.|りゅっく
+財布|saifu|黒い財布を電車に忘れました。|Kuroi saifu o densha ni wasuremashita.|I left a black wallet on the train.|さいふ
+現金|genkin|現金しか使えませんか？|Genkin shika tsukaemasen ka?|Is it cash only?|げんきん
+キャッシュカード|kyasshu kādo|キャッシュカードでお金を下ろします。|Kyasshu kādo de okane o oroshimasu.|I’ll withdraw some cash with my bank card.|きゃっしゅかーど
+スマホ|sumaho|スマホの電池が切れそう。|Sumaho no denchi ga kiresō.|My phone’s about to die.|すまほ
+充電器|jūdenki|充電器を借りてもいい？|Jūdenki o karite mo ii?|Can I borrow your charger?|じゅうでんき
+イヤホン|iyahon|イヤホンが片方見つからない。|Iyahon ga katahō mitsukaranai.|I can’t find one of my earbuds.|いやほん
+カメラ|kamera|カメラを持っていこうか？|Kamera o motte ikō ka?|Shall I bring my camera?|かめら
+傘|kasa|傘、明日返すね。|Kasa, ashita kaesu ne.|I’ll return your umbrella tomorrow.|かさ
+サングラス|sangurasu|サングラス、車に置いてきた。|Sangurasu, kuruma ni oite kita.|I left my sunglasses in the car.|さんぐらす
+水筒|suitō|水筒にお茶を入れたよ。|Suitō ni ocha o ireta yo.|I put tea in the water bottle.|すいとう
+腕時計|udedokei|腕時計の電池を替えたいです。|Udedokei no denchi o kaetai desu.|I’d like to get my watch battery changed.|うでどけい
+パスポート|pasupōto|パスポートを見せてください。|Pasupōto o misete kudasai.|Please show me your passport.|ぱすぽーと
+切符|kippu|切符はどこで買えますか？|Kippu wa doko de kaemasu ka?|Where can I buy a ticket?|きっぷ
+地図|chizu|地図で教えてもらえますか？|Chizu de oshiete moraemasu ka?|Could you show me on the map?|ちず
+ティッシュ|tisshu|ティッシュ、一枚もらってもいい？|Tisshu, ichimai moratte mo ii?|Can I have a tissue?|てぃっしゅ
+#street|街を歩く|When someone says 次の信号を右です, use the next set of lights as your cue to turn right.
+横断歩道|ōdan hodō|あの横断歩道を渡りましょう。|Ano ōdan hodō o watarimashō.|Let’s use that pedestrian crossing.|おうだんほどう
+信号|shingō|次の信号を右です。|Tsugi no shingō o migi desu.|Turn right at the next lights.|しんごう
+バス停|basutei|駅行きのバス停はどこですか？|Ekiyuki no basutei wa doko desu ka?|Where’s the bus stop for the station?|ばすてい
+橋|hashi|橋を渡ってすぐです。|Hashi o watatte sugu desu.|It’s just over the bridge.|はし
+階段|kaidan|階段を下りてください。|Kaidan o orite kudasai.|Please go down the stairs.|かいだん
+エレベーター|erebētā|この出口にエレベーターはありますか？|Kono deguchi ni erebētā wa arimasu ka?|Is there a lift at this exit?|えれべーたー
+エスカレーター|esukarētā|エスカレーターで上がりましょう。|Esukarētā de agarimashō.|Let’s take the escalator up.|えすかれーたー
+ベンチ|benchi|あのベンチで休もう。|Ano benchi de yasumō.|Let’s take a break on that bench.|べんち
+街灯|gaitō|街灯の下で待ってるね。|Gaitō no shita de matteru ne.|I’ll wait under the street lamp.|がいとう
+ポスト|posuto|近くにポストはありますか？|Chikaku ni posuto wa arimasu ka?|Is there a postbox nearby?|ぽすと
+ごみ箱|gomibako|ごみ箱が見つからないね。|Gomibako ga mitsukaranai ne.|We can’t find a bin, can we?|ごみばこ
+ATM|ē tī emu|このATMは何時まで使えますか？|Kono ē tī emu wa nanji made tsukaemasu ka?|How late can I use this ATM?|えーてぃーえむ
+薬局|yakkyoku|まだ開いてる薬局はありますか？|Mada aiteru yakkyoku wa arimasu ka?|Is there a pharmacy that’s still open?|やっきょく
+コンビニ|konbini|コンビニの前で会おう。|Konbini no mae de aō.|Let’s meet outside the convenience store.|こんびに
+病院|byōin|病院は駅の向かいです。|Byōin wa eki no mukai desu.|The hospital is opposite the station.|びょういん
+警察署|keisatsusho|警察署までの道を教えてください。|Keisatsusho made no michi o oshiete kudasai.|Could you tell me how to get to the police station?|けいさつしょ
+#travel|乗り物と旅|Use で to say how you get there, as in バスで行きます. To say you’re getting on, try バスに乗ります.
+自転車|jitensha|駅まで自転車で行きます。|Eki made jitensha de ikimasu.|I cycle to the station.|じてんしゃ
+バイク|baiku|バイクはどこに停められますか？|Baiku wa doko ni tomeraremasu ka?|Where can I park my motorbike?|ばいく
+車|kuruma|車で迎えに行くよ。|Kuruma de mukae ni iku yo.|I’ll come and pick you up by car.|くるま
+タクシー|takushī|タクシーを呼んでもらえますか？|Takushī o yonde moraemasu ka?|Could you call me a taxi?|たくしー
+バス|basu|このバスは新宿に行きますか？|Kono basu wa Shinjuku ni ikimasu ka?|Does this bus go to Shinjuku?|ばす
+路面電車|romen densha|路面電車に乗ってみたい。|Romen densha ni notte mitai.|I’d love to ride a tram.|ろめんでんしゃ
+地下鉄|chikatetsu|地下鉄のほうが早いよ。|Chikatetsu no hō ga hayai yo.|It’s quicker on the underground.|ちかてつ
+新幹線|shinkansen|京都まで新幹線で行きます。|Kyōto made shinkansen de ikimasu.|I’m taking the bullet train to Kyoto.|しんかんせん
+飛行機|hikōki|飛行機に間に合うかな？|Hikōki ni maniau kana?|Think we’ll make our flight?|ひこうき
+ヘリコプター|herikoputā|ヘリコプターの音がする。|Herikoputā no oto ga suru.|I can hear a helicopter.|へりこぷたー
+船|fune|島まで船で行けますか？|Shima made fune de ikemasu ka?|Can we get to the island by boat?|ふね
+トラック|torakku|引っ越しのトラックが来たよ。|Hikkoshi no torakku ga kita yo.|The moving lorry’s here.|とらっく
+車椅子|kurumaisu|車椅子で通れますか？|Kurumaisu de tōremasu ka?|Can I get through in a wheelchair?|くるまいす
+スーツケース|sūtsu kēsu|スーツケースを預けたいです。|Sūtsu kēsu o azuketai desu.|I’d like to leave my suitcase here.|すーつけーす
+シートベルト|shīto beruto|シートベルトを締めてください。|Shīto beruto o shimete kudasai.|Please fasten your seat belt.|しーとべると
+ヘルメット|herumetto|ヘルメットも借りられますか？|Herumetto mo kariraremasu ka?|Can I rent a helmet too?|へるめっと
+#weather|天気と季節|暑いですね is an easy summer greeting in Tokyo. Echoing そうですね is enough to join in.
+太陽|taiyō|やっと太陽が出たね。|Yatto taiyō ga deta ne.|The sun’s finally come out.|たいよう
+雲|kumo|あの雲、猫みたい。|Ano kumo, neko mitai.|That cloud looks like a cat.|くも
+雨|ame|雨が降ってきたよ。|Ame ga futte kita yo.|It’s started raining.|あめ
+雪|yuki|明日は雪が降るみたい。|Ashita wa yuki ga furu mitai.|It looks like it’ll snow tomorrow.|ゆき
+風|kaze|今日は風が強いですね。|Kyō wa kaze ga tsuyoi desu ne.|It’s windy today, isn’t it?|かぜ
+稲妻|inazuma|今の稲妻、見た？|Ima no inazuma, mita?|Did you see that flash of lightning?|いなずま
+霧|kiri|霧で何も見えない。|Kiri de nani mo mienai.|I can’t see anything in the fog.|きり
+虹|niji|見て、虹が出てる！|Mite, niji ga deteru!|Look, there’s a rainbow!|にじ
+月|tsuki|今夜は月が明るいね。|Kon’ya wa tsuki ga akarui ne.|The moon’s bright tonight.|つき
+星|hoshi|ここから星がよく見えるよ。|Koko kara hoshi ga yoku mieru yo.|You get a great view of the stars from here.|ほし
+春|haru|春になったら、お花見に行こう。|Haru ni nattara, ohanami ni ikō.|Let’s go see the cherry blossoms in spring.|はる
+夏|natsu|夏はよく海に行きます。|Natsu wa yoku umi ni ikimasu.|I often go to the seaside in summer.|なつ
+秋|aki|もう秋ですね。|Mō aki desu ne.|It’s autumn already, isn’t it?|あき
+冬|fuyu|東京の冬は乾燥しますね。|Tōkyō no fuyu wa kansō shimasu ne.|Tokyo winters are dry, aren’t they?|ふゆ
+暑い|atsui|今日も暑いですね。|Kyō mo atsui desu ne.|Another hot day, isn’t it?|あつい
+寒い|samui|外は寒いよ。|Soto wa samui yo.|It’s cold outside.|さむい
+#health|薬局で|If someone asks いつからですか, they’re asking when it started. 昨日からです means since yesterday.
+体温計|taionkei|体温計はありますか？|Taionkei wa arimasu ka?|Do you have a thermometer?|たいおんけい
+絆創膏|bansōkō|絆創膏を一枚もらえますか？|Bansōkō o ichimai moraemasu ka?|Could I have a plaster?|ばんそうこう
+包帯|hōtai|包帯はどこにありますか？|Hōtai wa doko ni arimasu ka?|Where can I find bandages?|ほうたい
+錠剤|jōzai|錠剤は飲みにくいです。|Jōzai wa nominikui desu.|I find tablets hard to swallow.|じょうざい
+目薬|megusuri|目薬を探しています。|Megusuri o sagashite imasu.|I’m looking for eye drops.|めぐすり
+咳止めシロップ|sekidome shiroppu|咳止めシロップはありますか？|Sekidome shiroppu wa arimasu ka?|Do you have cough syrup?|せきどめしろっぷ
+軟膏|nankō|この軟膏はどう使いますか？|Kono nankō wa dō tsukaimasu ka?|How do I use this ointment?|なんこう
+マスク|masuku|小さめのマスクはありますか？|Chiisame no masuku wa arimasu ka?|Do you have smaller face masks?|ますく
+松葉杖|matsubazue|今は松葉杖を使っています。|Ima wa matsubazue o tsukatte imasu.|I’m using crutches at the moment.|まつばづえ
+聴診器|chōshinki|聴診器を当てますね。|Chōshinki o atemasu ne.|I’m going to listen with my stethoscope now.|ちょうしんき
+頭痛|zutsū|昨日から頭痛がします。|Kinō kara zutsū ga shimasu.|I’ve had a headache since yesterday.|ずつう
+歯の痛み|ha no itami|歯の痛みで眠れません。|Ha no itami de nemuremasen.|I can’t sleep because of a toothache.|はのいたみ
+咳|seki|咳が止まりません。|Seki ga tomarimasen.|I can’t stop coughing.|せき
+鼻水|hanamizu|朝から鼻水が出ます。|Asa kara hanamizu ga demasu.|I’ve had a runny nose since this morning.|はなみず
+熱|netsu|熱はありません。|Netsu wa arimasen.|I don’t have a fever.|ねつ
+喉の痛み|nodo no itami|喉の痛みが続いています。|Nodo no itami ga tsuzuite imasu.|My sore throat hasn’t gone away.|のどのいたみ
+#desk|机の上|A quick ちょっと貸してくれる？ works with friends. With a colleague you barely know, try お借りしてもいいですか？
+ノートパソコン|nōto pasokon|ノートパソコンを持っていきます。|Nōto pasokon o motte ikimasu.|I’ll bring my laptop.|のーとぱそこん
+キーボード|kībōdo|このキーボード、打ちやすいね。|Kono kībōdo, uchiyasui ne.|This keyboard’s easy to type on.|きーぼーど
+マウス|mausu|マウスが動きません。|Mausu ga ugokimasen.|My mouse isn’t working.|まうす
+プリンター|purintā|プリンターを使ってもいいですか？|Purintā o tsukatte mo ii desu ka?|Could I use the printer?|ぷりんたー
+ヘッドホン|heddohon|ヘッドホンで音楽を聴きます。|Heddohon de ongaku o kikimasu.|I listen to music on headphones.|へっどほん
+ノート|nōto|ノートに書いておくね。|Nōto ni kaite oku ne.|I’ll jot it down in my notebook.|のーと
+ペン|pen|ペンをお借りしてもいいですか？|Pen o okari shite mo ii desu ka?|May I borrow a pen?|ぺん
+鉛筆|enpitsu|鉛筆で書いてもいいですか？|Enpitsu de kaite mo ii desu ka?|Can I write in pencil?|えんぴつ
+消しゴム|keshigomu|消しゴム、ちょっと貸してくれる？|Keshigomu, chotto kashite kureru?|Can I borrow your eraser for a moment?|けしごむ
+はさみ|hasami|はさみは引き出しにあるよ。|Hasami wa hikidashi ni aru yo.|The scissors are in the drawer.|はさみ
+定規|jōgi|定規で線を引きます。|Jōgi de sen o hikimasu.|I draw a line with a ruler.|じょうぎ
+のり|nori|のりで写真を貼ろう。|Nori de shashin o harō.|Let’s stick the photos on with glue.|のり
+ホチキス|hochikisu|ホチキスで留めてください。|Hochikisu de tomete kudasai.|Please staple these together.|ほちきす
+クリップ|kurippu|クリップを一つもらえますか？|Kurippu o hitotsu moraemasu ka?|Could I have a paper clip?|くりっぷ
+カレンダー|karendā|カレンダーに印をつけたよ。|Karendā ni shirushi o tsuketa yo.|I marked it on the calendar.|かれんだー
+本|hon|この本、もう読んだ？|Kono hon, mō yonda?|Have you read this book yet?|ほん
+#shop|スーパーで|Look for お米 for uncooked rice. In a lunch order, ご飯 usually means the cooked rice on your plate.
+卵|tamago|卵を一パック買ってきて。|Tamago o hitopakku katte kite.|Pick up a carton of eggs, please.|たまご
+パン|pan|朝はパンを食べます。|Asa wa pan o tabemasu.|I have bread for breakfast.|ぱん
+チーズ|chīzu|チーズはどこにありますか？|Chīzu wa doko ni arimasu ka?|Where can I find the cheese?|ちーず
+バター|batā|無塩バターはありますか？|Muen batā wa arimasu ka?|Do you have unsalted butter?|ばたー
+ヨーグルト|yōguruto|砂糖の入ってないヨーグルトはありますか？|Satō no haittenai yōguruto wa arimasu ka?|Do you have yoghurt without added sugar?|よーぐると
+豆腐|tōfu|豆腐を一丁買おう。|Tōfu o itchō kaō.|Let’s buy a block of tofu.|とうふ
+鶏肉|toriniku|今日は鶏肉が安いよ。|Kyō wa toriniku ga yasui yo.|Chicken’s cheap today.|とりにく
+牛肉|gyūniku|牛肉を二百グラムください。|Gyūniku o nihyaku guramu kudasai.|Two hundred grams of beef, please.|ぎゅうにく
+魚|sakana|この魚、焼いて食べる？|Kono sakana, yaite taberu?|Shall we grill this fish?|さかな
+えび|ebi|これにえびは入ってますか？|Kore ni ebi wa haittemasu ka?|Are there prawns in this?|えび
+お米|okome|お米、まだ家にある？|Okome, mada ie ni aru?|Do we still have rice at home?|おこめ
+小麦粉|komugiko|小麦粉を買い忘れた。|Komugiko o kaiwasureta.|I forgot to buy flour.|こむぎこ
+塩|shio|塩を取ってくれる？|Shio o totte kureru?|Could you pass the salt?|しお
+砂糖|satō|砂糖は入れますか？|Satō wa iremasu ka?|Would you like sugar in it?|さとう
+油|abura|フライパンに油をひきます。|Furaipan ni abura o hikimasu.|I’ll coat the pan with cooking oil.|あぶら
+はちみつ|hachimitsu|紅茶にはちみつを入れます。|Kōcha ni hachimitsu o iremasu.|I put honey in my tea.|はちみつ
+#hobby|休みの日|With a new acquaintance, 今度一緒にどうですか is a low-pressure way to suggest doing it together sometime.
+読書|dokusho|趣味は読書です。|Shumi wa dokusho desu.|My hobby is reading.|どくしょ
+絵を描く|e o kaku|絵を描くのが好きです。|E o kaku no ga suki desu.|I like drawing.|えをかく
+写真を撮る|shashin o toru|街で写真を撮るのが好きです。|Machi de shashin o toru no ga suki desu.|I like taking photos around town.|しゃしんをとる
+料理|ryōri|最近、料理を始めました。|Saikin, ryōri o hajimemashita.|I’ve taken up cooking recently.|りょうり
+ダンス|dansu|ダンスを習っています。|Dansu o naratte imasu.|I’m taking dance lessons.|だんす
+歌う|utau|カラオケで何を歌う？|Karaoke de nani o utau?|What do you sing at karaoke?|うたう
+ギターを弾く|gitā o hiku|ギターを弾くのは久しぶりです。|Gitā o hiku no wa hisashiburi desu.|It’s been a while since I played guitar.|ぎたーをひく
+ピアノを弾く|piano o hiku|家でよくピアノを弾くよ。|Ie de yoku piano o hiku yo.|I often play the piano at home.|ぴあのをひく
+ランニング|ranningu|毎朝ランニングをしています。|Maiasa ranningu o shite imasu.|I go running every morning.|らんにんぐ
+水泳|suiei|水泳は得意ですか？|Suiei wa tokui desu ka?|Are you good at swimming?|すいえい
+サイクリング|saikuringu|川沿いをサイクリングしませんか？|Kawazoi o saikuringu shimasen ka?|Would you like to cycle along the river?|さいくりんぐ
+ハイキング|haikingu|日曜にハイキングに行かない？|Nichiyō ni haikingu ni ikanai?|Want to go hiking on Sunday?|はいきんぐ
+サッカー|sakkā|週末は友達とサッカーをします。|Shūmatsu wa tomodachi to sakkā o shimasu.|I play football with friends at weekends.|さっかー
+テニス|tenisu|今度一緒にテニスをしませんか？|Kondo issho ni tenisu o shimasen ka?|Would you like to play tennis together sometime?|てにす
+釣り|tsuri|釣りに行ったことある？|Tsuri ni itta koto aru?|Have you ever been fishing?|つり
+キャンプ|kyanpu|今年はキャンプに行きたいな。|Kotoshi wa kyanpu ni ikitai na.|I’d love to go camping this year.|きゃんぷ
+#pets|動物たち|For pets, 飼ってる？ asks whether someone keeps one. Before touching a dog, ask the owner なでてもいいですか？
+犬|inu|犬を飼ってる？|Inu o katteru?|Do you have a dog?|いぬ
+猫|neko|うちには猫が二匹います。|Uchi ni wa neko ga nihiki imasu.|We have two cats at home.|ねこ
+うさぎ|usagi|あのうさぎ、耳が長いね。|Ano usagi, mimi ga nagai ne.|That rabbit has such long ears.|うさぎ
+ハムスター|hamusutā|ハムスターに名前をつけた？|Hamusutā ni namae o tsuketa?|Have you named the hamster?|はむすたー
+金魚|kingyo|金魚に餌をあげた？|Kingyo ni esa o ageta?|Did you feed the goldfish?|きんぎょ
+亀|kame|池に亀がいるよ。|Ike ni kame ga iru yo.|There’s a turtle in the pond.|かめ
+オウム|ōmu|このオウム、しゃべるの？|Kono ōmu, shaberu no?|Can this parrot talk?|おうむ
+馬|uma|馬に乗ったことある？|Uma ni notta koto aru?|Have you ever ridden a horse?|うま
+牛|ushi|牧場で牛を見たよ。|Bokujō de ushi o mita yo.|I saw cows at the farm.|うし
+豚|buta|あの豚、寝てるね。|Ano buta, neteru ne.|That pig’s asleep.|ぶた
+羊|hitsuji|羊が草を食べてる。|Hitsuji ga kusa o tabeteru.|The sheep are eating grass.|ひつじ
+やぎ|yagi|やぎに餌をあげてもいいですか？|Yagi ni esa o agete mo ii desu ka?|May I feed the goats?|やぎ
+アヒル|ahiru|アヒルが泳いでるよ。|Ahiru ga oyoideru yo.|Look, the ducks are swimming.|あひる
+めんどり|mendori|めんどりが卵を産んだよ。|Mendori ga tamago o unda yo.|The hen laid an egg.|めんどり
+リス|risu|今、リスが木に登ったよ。|Ima, risu ga ki ni nobotta yo.|A squirrel just climbed the tree.|りす
+鳩|hato|駅前に鳩がたくさんいる。|Ekimae ni hato ga takusan iru.|There are lots of pigeons outside the station.|はと
+#park|公園で|Try のそばで after a landmark to choose where to meet. 噴水のそばで means by the fountain.
+木|ki|あの木の下で待ってるね。|Ano ki no shita de matteru ne.|I’ll wait under that tree.|き
+花|hana|この花、何ていうの？|Kono hana, nan te iu no?|What’s this flower called?|はな
+葉っぱ|happa|葉っぱが赤くなってきた。|Happa ga akaku natte kita.|The leaves are starting to turn red.|はっぱ
+芝生|shibafu|芝生に座ってもいいですか？|Shibafu ni suwatte mo ii desu ka?|Is it okay to sit on the grass?|しばふ
+池|ike|池の周りを一周しよう。|Ike no mawari o isshū shiyō.|Let’s walk once around the pond.|いけ
+川|kawa|川のそばでお昼にしよう。|Kawa no soba de ohiru ni shiyō.|Let’s have lunch by the river.|かわ
+山|yama|向こうに山が見えるよ。|Mukō ni yama ga mieru yo.|You can see a mountain over there.|やま
+小道|komichi|この小道を通ってみよう。|Kono komichi o tōtte miyō.|Let’s try taking this path.|こみち
+噴水|funsui|噴水のそばで会おう。|Funsui no soba de aō.|Let’s meet by the fountain.|ふんすい
+遊び場|asobiba|子どもの遊び場はどこですか？|Kodomo no asobiba wa doko desu ka?|Where’s the children’s play area?|あそびば
+滑り台|suberidai|大きな滑り台があるよ。|Ōkina suberidai ga aru yo.|There’s a big slide!|すべりだい
+ブランコ|buranko|ブランコ、空いたよ。|Buranko, aita yo.|The swing’s free now.|ぶらんこ
+凧|tako|凧を揚げてもいいですか？|Tako o agete mo ii desu ka?|May I fly a kite here?|たこ
+ボール|bōru|ボールを取ってくれる？|Bōru o totte kureru?|Could you get the ball?|ぼーる
+ちょうちょ|chōcho|ちょうちょが花にとまった。|Chōcho ga hana ni tomatta.|A butterfly landed on the flower.|ちょうちょ
+蜂|hachi|あそこに蜂がいるよ。|Asoko ni hachi ga iru yo.|There’s a bee over there.|はち
+#local-ja|東京で何食べる？|At a yakitori counter, 塩 means salt and たれ means sauce. You can order one skewer of each with 一本ずつ.
+おにぎり|onigiri|鮭のおにぎりを一つください。|Sake no onigiri o hitotsu kudasai.|One salmon rice ball, please.|おにぎり
+ラーメン|rāmen|ここのラーメン、並ぶ価値あるよ。|Koko no rāmen, narabu kachi aru yo.|The ramen here is worth queuing for.|らーめん
+お寿司|osushi|お寿司を食べに行かない？|Osushi o tabe ni ikanai?|Fancy going out for sushi?|おすし
+天ぷら|tenpura|天ぷらは塩で食べるのが好きです。|Tenpura wa shio de taberu no ga suki desu.|I like my tempura with salt.|てんぷら
+たこ焼き|takoyaki|たこ焼き、六個入りをください。|Takoyaki, rokko iri o kudasai.|A box of six octopus balls, please.|たこやき
+焼き鳥|yakitori|焼き鳥は塩とたれ、一本ずつお願いします。|Yakitori wa shio to tare, ippon zutsu onegaishimasu.|Two chicken skewers, one with salt and one with sauce, please.|やきとり
+味噌汁|misoshiru|味噌汁もついてますか？|Misoshiru mo tsuitemasu ka?|Does it come with miso soup too?|みそしる
+たい焼き|taiyaki|焼きたてのたい焼き、半分こしよう。|Yakitate no taiyaki, hanbunko shiyō.|Let’s share a freshly made fish-shaped cake.|たいやき
