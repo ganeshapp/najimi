@@ -1,11 +1,12 @@
 """Build a signed-in-app index and the public, human-readable lesson list."""
 
 import json, random
-from voices import ROOT, WORK, ADVANCED, CURRENT, READINGS
+from voices import ROOT, WORK, ADVANCED, CURRENT, READINGS, SECOND
 import sys
-from pack import archive_name, read, write, PACKS, validate_archive
+from pack import archive_name, read, write, PACKS, validate_archive, sha, dump, source_hashes
 from catalog import info
-from master import direct
+from master import direct, timing
+from script import compose
 
 
 def practice(c):
@@ -52,7 +53,7 @@ def practice(c):
                     dict(label="One clue", text=clue),
                     dict(
                         label="Start with",
-                        text=(r["ko"].split()[0] if t == "es1" else r["ko"][:2]) + "…",
+                        text=(r["ko"].split()[0] if t.startswith("es") else r["ko"][:2]) + "…",
                     ),
                 ],
             )
@@ -67,7 +68,17 @@ def unit(t, n):
     p = data["pack"]
     c = p["course"]
     validate_archive(p, PACKS / archive_name(lid))
-    current = info(t, n, direct(t, n)[0])[1]
+    if "sourceHashes" in data:
+        actual = source_hashes(t, n)
+        assert not actual or actual == data["sourceHashes"], "Changed takes " + lid
+    if "performance" in data:
+        ev = compose(t, n, data["timing"]["edition"])
+        assert all(e["key"] in data["frames"] for e in ev), "Changed voice or script " + lid
+        timing(ev, recorded=data["frames"])
+        _, current, audio = info(t, n, ev)
+        assert data["performance"] == sha(dump([ev, audio])), "Stale audio " + lid
+    else:
+        current = info(t, n, direct(t, n)[0])[1]
     assert c == current, "Stale recording " + lid
     return dict(
         c,
@@ -109,7 +120,9 @@ def publish(lessons):
         "",
         "*A little more at home, every day.*",
         "",
-        "Eight courses, 240 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.",
+        "Eleven courses, 330 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.",
+        "",
+        "Use Najimi 1.6 or later for Level 2 in Tokyo, Shanghai and Madrid. Each story continues from Level 1, with earlier phrases woven into new conversations.",
         "",
         "Shanghai Level 1 has new Mandarin voices and more space between speakers. Use Najimi 1.3 or later for these ZIPs. [First-edition audio for older versions](https://github.com/ganeshapp/najimi-assets/releases/tag/najimi-v1).",
         "",
@@ -118,8 +131,11 @@ def publish(lessons):
     ]
     for t, title in [
         ("zh1", "Shanghai · Mandarin 1"),
+        ("zh2", "Shanghai · Mandarin 2 · A map of our own"),
         ("es1", "Madrid · Spanish 1"),
+        ("es2", "Madrid · Spanish 2 · Radio Delicias"),
         ("ja1", "Tokyo · Japanese 1"),
+        ("ja2", "Tokyo · Japanese 2 · Room at the table"),
         ("ko1", "Seoul · Korean 1"),
         ("ko2", "Busan · Korean 2"),
         ("ko3", "Busan · Korean 3 · Neighbourhood life"),
@@ -168,10 +184,15 @@ def main():
     # original studio takes have been removed from this machine.
     index = ROOT / "assets/course.json"
     prior = read(index)
-    assert [l["id"] for l in prior] == [
+    original = [
         f"{t}-{n:02}" for t in ("zh1", "v3", "ko2", *ADVANCED, *CURRENT) for n in range(1, 31)
     ]
-    tracks = ("zh1",) if "--mandarin" in sys.argv else CURRENT
+    added = [f"{t}-{n:02}" for t in SECOND for n in range(1, 31)]
+    assert [l["id"] for l in prior] in (original, original + added)
+    second = "--second" in sys.argv
+    tracks = () if second else ("zh1",) if "--mandarin" in sys.argv else CURRENT
+    if second:
+        prior = prior[:len(original)]
     lessons = []
     for old in prior:
         if old["track"] not in tracks:
@@ -191,6 +212,8 @@ def main():
             ]
             updated["previousChapterMs"] = clocks
         lessons.append(updated)
+    if second:
+        lessons.extend(unit(t, n) for t in SECOND for n in range(1, 31))
     seen = set()
     for c in lessons:
         assert c["id"] not in seen and set(c["previous"]) <= seen, c["id"]
@@ -200,7 +223,7 @@ def main():
         for r in c["references"]:
             assert r["audio"] in c["files"]
             assert c["track"] not in READINGS or r.get("py"), r
-    assert len(seen) == 240
+    assert len(seen) == 330
     publish(lessons)
     write(index, [compact(l) for l in lessons])
     print(

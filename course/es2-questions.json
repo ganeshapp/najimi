@@ -1,0 +1,662 @@
+{
+  "01": [
+    {
+      "id": "s04",
+      "question": "Clara looks apologetic. What is Leo doing with his first two words?",
+      "choices": [
+        "Reassuring her that the wait was short",
+        "Asking where she's going",
+        "Saying he's about to leave"
+      ],
+      "why": "Qué va pushes back against the idea that he's been waiting ages. The five minutes explain why."
+    },
+    {
+      "id": "s14",
+      "question": "What can you safely say about Clara's piano playing from this line alone?",
+      "choices": [
+        "She used to play regularly",
+        "She played once on Sunday",
+        "She's just started learning"
+      ],
+      "why": "Antes tocaba sets up an old habit. We still need another question to find out whether she carries on."
+    }
+  ],
+  "02": [
+    {
+      "id": "s05",
+      "question": "How many different messages has Clara seen after trying both gates?",
+      "choices": [
+        "One, shown at both gates",
+        "Two different explanations",
+        "None at the second gate"
+      ],
+      "why": "Lo mismo tells us the second gate repeats the first one's message."
+    },
+    {
+      "id": "s14",
+      "question": "Where should Dani imagine Clara at this instant?",
+      "choices": [
+        "On the platform",
+        "Leaving the station",
+        "Already in the carriage"
+      ],
+      "why": "Acabo de llegar marks a fresh arrival. Al andén gives the destination."
+    }
+  ],
+  "03": [
+    {
+      "id": "s09",
+      "question": "Which movement should a repairer watch closely?",
+      "choices": [
+        "Raising the blind",
+        "Lowering the blind",
+        "Opening the window"
+      ],
+      "why": "Bajar, baja concedes that downward movement works. Subirla identifies the trouble."
+    },
+    {
+      "id": "s14",
+      "question": "Clara asks if her landlord minds her sending a video. What should she do after his reply?",
+      "choices": [
+        "Send the video",
+        "Avoid sending anything",
+        "Ask someone else first"
+      ],
+      "why": "The question was whether he minds. No, para nada gives her the go-ahead."
+    }
+  ],
+  "04": [
+    {
+      "id": "s06",
+      "question": "The repairer suggests a quarter to twelve. Can Clara rely on Leo then?",
+      "choices": [
+        "No, it's past the limit he gave",
+        "Yes, he offered the entire morning",
+        "Yes, he offered to start at half eleven"
+      ],
+      "why": "Hasta makes half past eleven the end of his availability."
+    },
+    {
+      "id": "s17",
+      "question": "Which update would be enough for Clara?",
+      "choices": [
+        "A brief text",
+        "A call followed by a text",
+        "A voice call only"
+      ],
+      "why": "Con un mensaje me vale makes the smaller favour sufficient."
+    }
+  ],
+  "05": [
+    {
+      "id": "s05",
+      "question": "What slipped Dani's mind?",
+      "choices": [
+        "Checking the pockets",
+        "Lending the shirt",
+        "Turning the machine on"
+      ],
+      "why": "Mirar los bolsillos supplies the forgotten task after se me ha olvidado."
+    },
+    {
+      "id": "s17",
+      "question": "Dani rings Leo. Who gets the shirt on Friday if Leo agrees?",
+      "choices": [
+        "Dani, the person asking",
+        "Leo, the person being asked",
+        "Vera, who read the label"
+      ],
+      "why": "Me marks Dani as the recipient. The ending of prestas puts the lending in Leo's hands."
+    }
+  ],
+  "06": [
+    {
+      "id": "s04",
+      "question": "Which cooking method has Vera settled on?",
+      "choices": [
+        "Baking",
+        "Frying",
+        "Using a hotplate"
+      ],
+      "why": "Prefiero marks her own choice. Al horno places the fish in the oven."
+    },
+    {
+      "id": "s16",
+      "question": "What should Leo add to the shopping basket?",
+      "choices": [
+        "Oil",
+        "Two lemons",
+        "A second sack of potatoes"
+      ],
+      "why": "Quedan dos means the lemons are already there. Lo que falta points to the oil."
+    }
+  ],
+  "07": [
+    {
+      "id": "s02",
+      "question": "Dani asks about walnuts. Has Vera definitely put them in the sauce?",
+      "choices": [
+        "No, she was planning to",
+        "Yes, just a few",
+        "Yes, a whole packet"
+      ],
+      "why": "Pensaba describes an intention. The action of adding them is still ahead."
+    },
+    {
+      "id": "s13",
+      "question": "What should a host offer Clara as she holds out her empty plate?",
+      "choices": [
+        "A second helping",
+        "A repeat of the last sentence",
+        "A written recipe"
+      ],
+      "why": "At the table repetir can mean having some more of the same dish."
+    }
+  ],
+  "08": [
+    {
+      "id": "s09",
+      "question": "What needs correcting?",
+      "choices": [
+        "The same item has been included twice",
+        "Two bottles of oil are missing",
+        "Someone has paid too little"
+      ],
+      "why": "He contado describes Leo's own calculation. Dos veces is the clue to the error."
+    },
+    {
+      "id": "s16",
+      "question": "Clara offers to pay her share. What is Vera proposing instead?",
+      "choices": [
+        "Clara can treat everyone next time",
+        "Clara should invite another guest tonight",
+        "Everyone pays for themselves next time"
+      ],
+      "why": "Invitas tú gives Clara the next turn to pay. The speakers are settling a shared expense."
+    }
+  ],
+  "09": [
+    {
+      "id": "s08",
+      "question": "When did Clara realise there was a problem?",
+      "choices": [
+        "Only when the clerk pointed it out",
+        "Before she left home",
+        "When she made the photocopy"
+      ],
+      "why": "No me había dado cuenta takes us back before this conversation. She was unaware then."
+    },
+    {
+      "id": "s11",
+      "question": "Clara has handed over her rental agreement. What should she expect back?",
+      "choices": [
+        "The original",
+        "Only the photocopy",
+        "A different rental agreement"
+      ],
+      "why": "Lo points to el original. Una copia is the new copy the clerk will make."
+    }
+  ],
+  "10": [
+    {
+      "id": "s02",
+      "question": "Leo asks if Vera can swim. What does she tell him?",
+      "choices": [
+        "She can swim but tires quickly",
+        "She has never learnt to swim",
+        "She swims for hours with ease"
+      ],
+      "why": "Sí answers the question about knowing how. Me canso enseguida describes her stamina."
+    },
+    {
+      "id": "s14",
+      "question": "What information does Vera ask for when she hears a place is free?",
+      "choices": [
+        "The course start date",
+        "The number of people in the queue",
+        "The cost of a single swim"
+      ],
+      "why": "Cuándo empieza asks when the course begins. She already knows a place is free."
+    }
+  ],
+  "11": [
+    {
+      "id": "s05",
+      "question": "Vera forgot her swimming cap. What is she checking before she borrows one?",
+      "choices": [
+        "Whether Clara can spare a cap",
+        "Whether the cap is too big",
+        "Whether the pool sells caps"
+      ],
+      "why": "Te sobra asks about a spare. The number uno picks up one cap."
+    },
+    {
+      "id": "s15",
+      "question": "What does Clara want to know about the word she has learnt?",
+      "choices": [
+        "Whether it also works in a kitchen",
+        "Whether it names a different kitchen tool",
+        "Whether it has two spellings"
+      ],
+      "why": "Igual asks about using the word in the same way across two settings."
+    }
+  ],
+  "12": [
+    {
+      "id": "s02",
+      "question": "Which part of the call is Leo having trouble with?",
+      "choices": [
+        "The audio connection",
+        "The drawing on screen",
+        "The picture quality"
+      ],
+      "why": "Te veo bien rules out the picture. Se te corta el sonido describes an intermittent sound problem."
+    },
+    {
+      "id": "s15",
+      "question": "What should the team expect to see first?",
+      "choices": [
+        "A version they can comment on",
+        "A final file ready for printing",
+        "An invoice for the work"
+      ],
+      "why": "Un borrador is a draft. It leaves time to make changes."
+    }
+  ],
+  "13": [
+    {
+      "id": "s12",
+      "question": "Can Vera now plan to meet the train?",
+      "choices": [
+        "Yes, Bruno has agreed to cover",
+        "Only if the train is late",
+        "No, Bruno has refused"
+      ],
+      "why": "Cuenta conmigo commits Bruno to helping her."
+    },
+    {
+      "id": "s14",
+      "question": "Bruno says Vera opens on the fourteenth and he opens the following week. What needs correcting?",
+      "choices": [
+        "The two names are on the wrong dates",
+        "Both shifts have disappeared",
+        "Only one person is going on holiday"
+      ],
+      "why": "Al revés asks Bruno to reverse the order. The dates themselves can stay."
+    }
+  ],
+  "14": [
+    {
+      "id": "s04",
+      "question": "How does Clara feel about chatting to Vera alone?",
+      "choices": [
+        "She can manage it",
+        "She wants to avoid it",
+        "She needs an interpreter"
+      ],
+      "why": "Contigo means with you. Me apaño bien says Clara can handle that situation."
+    },
+    {
+      "id": "s17",
+      "question": "Who is Clara asking about moving outside?",
+      "choices": [
+        "Everyone at the table",
+        "Only Dani",
+        "Only Vera"
+      ],
+      "why": "Os is the familiar form for a group in Madrid. Clara has widened the conversation."
+    }
+  ],
+  "15": [
+    {
+      "id": "s04",
+      "question": "Dani said he couldn't make it on Friday. What was he turning down?",
+      "choices": [
+        "The rehearsal",
+        "The dinner",
+        "Both events"
+      ],
+      "why": "Me refería al ensayo narrows his earlier message to just the rehearsal."
+    },
+    {
+      "id": "s10",
+      "question": "What does Clara's choice of tense suggest?",
+      "choices": [
+        "She's explaining an earlier impression",
+        "She's telling Dani to get angry",
+        "She knows he's angry now"
+      ],
+      "why": "Creía que estabas places her interpretation in the past. Dani can now correct it."
+    }
+  ],
+  "16": [
+    {
+      "id": "s08",
+      "question": "Which visit does Vera's father single out?",
+      "choices": [
+        "One visit he made alone",
+        "His usual Saturday walk",
+        "A trip he still plans to take"
+      ],
+      "why": "Una vez fui frames one completed visit against the pattern of earlier weekends."
+    },
+    {
+      "id": "s18",
+      "question": "Which story would fit the radio programme Leo is describing?",
+      "choices": [
+        "Neighbours taking turns helping each other",
+        "A shop advertising a sale",
+        "A visitor listing Madrid landmarks"
+      ],
+      "why": "Se echan una mano puts the help between the neighbours. Each can be useful to the other."
+    }
+  ],
+  "17": [
+    {
+      "id": "s05",
+      "question": "When will the click disappear?",
+      "choices": [
+        "When Leo stops pedalling",
+        "When Dani gets off his own bike",
+        "When the bike is two days old"
+      ],
+      "why": "En cuanto paro ties the silence directly to Leo stopping."
+    },
+    {
+      "id": "s14",
+      "question": "If there's an extra cost, how has the mechanic offered to reach Leo?",
+      "choices": [
+        "By calling his mobile",
+        "By sending a letter",
+        "By calling him at work"
+      ],
+      "why": "Te llamo proposes a call. Al móvil identifies the phone."
+    }
+  ],
+  "18": [
+    {
+      "id": "s04",
+      "question": "Clara suggests the two o'clock train. What is Vera worried about?",
+      "choices": [
+        "She might not reach the train in time",
+        "The fare is too high",
+        "The seat is too narrow"
+      ],
+      "why": "Voy muy justa refers to the tight schedule. A later departure would give her more time."
+    },
+    {
+      "id": "s15",
+      "question": "Where should Vera go after hearing this?",
+      "choices": [
+        "Platform five",
+        "Platform three",
+        "The ticket office"
+      ],
+      "why": "Ya no rules out the original platform. The information after sino replaces it."
+    }
+  ],
+  "19": [
+    {
+      "id": "s10",
+      "question": "The receptionist checks the booking. Who takes responsibility for the mix-up?",
+      "choices": [
+        "The guesthouse",
+        "The two guests",
+        "The booking website"
+      ],
+      "why": "Nuestro puts the mistake on the receptionist's side."
+    },
+    {
+      "id": "s18",
+      "question": "Where will the two friends sleep?",
+      "choices": [
+        "Upstairs",
+        "On the ground floor",
+        "At another guesthouse"
+      ],
+      "why": "Nos quedamos con signals a decision. La de arriba means the room upstairs."
+    }
+  ],
+  "20": [
+    {
+      "id": "s04",
+      "question": "Clara offers to buy a visitor's ticket. Who would he like to operate the machine?",
+      "choices": [
+        "The man asking for advice",
+        "Clara",
+        "A station employee"
+      ],
+      "why": "Hacerlo yo keeps control in the hands of the person speaking. He's happy to hear instructions."
+    },
+    {
+      "id": "s17",
+      "question": "What result does Clara hope for?",
+      "choices": [
+        "The other person can do something new",
+        "Someone does all the work for them",
+        "The station sells hourly tickets"
+      ],
+      "why": "Aprenda makes learning the point of the hour. Her exchange at the machine gives one example."
+    }
+  ],
+  "21": [
+    {
+      "id": "s03",
+      "question": "What matters most to Dani in this reply?",
+      "choices": [
+        "Seeing someone in person",
+        "Getting a call immediately",
+        "Speaking to the receptionist again"
+      ],
+      "why": "Presencial is the condition Dani adds when he hears about a phone appointment."
+    },
+    {
+      "id": "s14",
+      "question": "When the doctor says this to Dani, whose turn is it to speak next?",
+      "choices": [
+        "Dani's",
+        "The doctor's",
+        "The receptionist's"
+      ],
+      "why": "Dígame hands the conversation back to Dani so he can check the arrangement."
+    }
+  ],
+  "22": [
+    {
+      "id": "s04",
+      "question": "Which glasses should the assistant adjust if she wants to stop the slipping?",
+      "choices": [
+        "The round ones",
+        "The square ones",
+        "Both pairs"
+      ],
+      "why": "Las redondas names the pair. Se me caen describes what happens to them."
+    },
+    {
+      "id": "s14",
+      "question": "Leo sends photos of two pairs of glasses. What is Vera commenting on?",
+      "choices": [
+        "How the frames look on Leo",
+        "How well he reads small print",
+        "The price of the lenses"
+      ],
+      "why": "Te favorecen describes a flattering effect on the person wearing them."
+    }
+  ],
+  "23": [
+    {
+      "id": "s05",
+      "question": "What can Clara conclude about the auditorium?",
+      "choices": [
+        "It's one possible place to look",
+        "Dani saw the wallet fall there",
+        "A staff member has already found it there"
+      ],
+      "why": "A lo mejor introduces a guess. The rest of the line describes what might have happened."
+    },
+    {
+      "id": "s14",
+      "question": "Clara is going to collect her wallet. What will satisfy the attendant?",
+      "choices": [
+        "A ticket on her phone",
+        "A new printed ticket",
+        "A receipt for the bottle of water"
+      ],
+      "why": "Con la entrada del móvil names the one item needed. Basta tells her that's enough."
+    }
+  ],
+  "24": [
+    {
+      "id": "s03",
+      "question": "If Leo wants to solve the problem, which sound should he investigate first?",
+      "choices": [
+        "Something other than the guitar",
+        "The guitar strings specifically",
+        "The sound of the doorbell"
+      ],
+      "why": "Apenas se oye tells Leo the guitar is barely audible. He still needs to find out what is loud."
+    },
+    {
+      "id": "s15",
+      "question": "Would a rehearsal ending at a quarter to nine meet Vera's condition?",
+      "choices": [
+        "Yes, it ends before nine",
+        "No, it has to start after nine",
+        "No, she won't accept any rehearsal"
+      ],
+      "why": "Siempre que introduces the condition. Antes de las nueve sets the deadline."
+    }
+  ],
+  "25": [
+    {
+      "id": "s10",
+      "question": "Clara proposes a board by the letter boxes. What is Tomás questioning?",
+      "choices": [
+        "The amount of space at that spot",
+        "The idea of sharing skills",
+        "The time allowed for help"
+      ],
+      "why": "Me gusta supports the idea. No cabe is about the physical fit of the board."
+    },
+    {
+      "id": "s16",
+      "question": "How long has Tomás actually committed to?",
+      "choices": [
+        "The first month",
+        "Every month from now on",
+        "Only the day of the meeting"
+      ],
+      "why": "El primer mes gives the limit of his offer before he says he'll take charge."
+    }
+  ],
+  "26": [
+    {
+      "id": "s01",
+      "question": "What is Clara establishing at the start?",
+      "choices": [
+        "A shared contact",
+        "That she's standing in for Leo on air",
+        "That she works for Leo"
+      ],
+      "why": "De parte de Leo explains who sent her. It doesn't make him her employer."
+    },
+    {
+      "id": "s16",
+      "question": "What is making Clara hesitate?",
+      "choices": [
+        "The frequency of the commitment",
+        "Speaking on radio even once",
+        "The length of the sewing lesson"
+      ],
+      "why": "Todas las semanas is the part she isn't sure she can promise."
+    }
+  ],
+  "27": [
+    {
+      "id": "s08",
+      "question": "Which photograph would fit the request?",
+      "choices": [
+        "A close-up of the hands",
+        "A portrait showing his face",
+        "A photograph of his smile"
+      ],
+      "why": "Que no se me viera la cara asks for his face to stay out of view."
+    },
+    {
+      "id": "s14",
+      "question": "Can Clara put the picture online as soon as she sends it to Tomás?",
+      "choices": [
+        "Only after he approves it",
+        "Yes, sending it is enough",
+        "Yes, once the programme begins"
+      ],
+      "why": "Hasta que me digas que sí sets an explicit condition. Showing it to him is only the first step."
+    }
+  ],
+  "28": [
+    {
+      "id": "s04",
+      "question": "What will cue Clara to begin her story?",
+      "choices": [
+        "A recording of scissors",
+        "A call from her neighbour",
+        "A question from a listener"
+      ],
+      "why": "En cuanto suenen las tijeras ties the start to the sound, even though the message to the neighbour comes first."
+    },
+    {
+      "id": "s12",
+      "question": "What if I have nothing broken to bring?",
+      "choices": [
+        "I can still go",
+        "I need to buy a sewing kit",
+        "I must bring a shirt"
+      ],
+      "why": "Si tenéis makes the invitation to bring an item conditional. It isn't a condition for attending."
+    }
+  ],
+  "29": [
+    {
+      "id": "s02",
+      "question": "Leo has checked the weather app. What is Clara basing her own prediction on?",
+      "choices": [
+        "What the sky looks like now",
+        "A football timetable",
+        "The radio programme"
+      ],
+      "why": "Parece que introduces her impression. Una buena here is a downpour, despite the word for good."
+    },
+    {
+      "id": "s10",
+      "question": "What could spoil the arrangement with Vera?",
+      "choices": [
+        "Leaving the room in a different state",
+        "Moving any boxes at all",
+        "Entering from the street behind"
+      ],
+      "why": "Como estaba means as it was. The issue is what the room looks like at the end."
+    }
+  ],
+  "30": [
+    {
+      "id": "s02",
+      "question": "What should Marisa change on her next attempt?",
+      "choices": [
+        "The length of thread she leaves",
+        "How thick the needle is",
+        "The size of the button"
+      ],
+      "why": "Un poco más de hilo means a little more thread. The suggestion is small enough to try immediately."
+    },
+    {
+      "id": "s16",
+      "question": "Leo thinks Thursday is another chance to sew. What does he find out?",
+      "choices": [
+        "Clara and Marisa will play the piano together",
+        "Marisa will teach Clara to sew",
+        "Clara is giving a concert for the neighbours"
+      ],
+      "why": "¡Qué va! dismisses the guess about sewing. A cuatro manos means two players sharing one piano."
+    }
+  ]
+}

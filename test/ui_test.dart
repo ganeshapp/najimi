@@ -6,6 +6,20 @@ import 'package:najimi/model.dart';
 import 'package:najimi/player.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+class _ReturningPlayer extends Player {
+  @override
+  Bookmark bookmark(Lesson lesson, [Mode selected = Mode.guided]) {
+    if (lesson.id == 'ja2-07' && selected == Mode.guided) {
+      return Bookmark(
+        positionMs: 1200000,
+        durationMs: lesson.durationMs,
+        lastPlayed: 123,
+      );
+    }
+    return super.bookmark(lesson, selected);
+  }
+}
+
 class _UpdatingPlayer extends Player {
   String? updated;
   @override
@@ -83,7 +97,8 @@ void main() {
   ) async {
     final lib = await launch(tester);
     await tap(tester, 'Mandarin 1');
-    await tap(tester, 'Seoul');
+    await tap(tester, 'Korean');
+    await tap(tester, 'First encounters');
     expect(lib.track, 'ko1');
     expect(lib.prefs.getString('track'), 'ko1');
     await tap(tester, 'Practise');
@@ -136,13 +151,14 @@ void main() {
     expect(find.byTooltip('Remove audio'), findsOneWidget);
   });
 
-  testWidgets('all eight courses are reachable on a narrow screen', (
+  testWidgets('all eleven courses are reachable on a narrow screen', (
     tester,
   ) async {
     final lib = await launch(tester, width: 340);
     for (final t in tracks) {
       await tester.tap(find.byType(CourseButton).hitTestable().first);
       await tester.pumpAndSettle();
+      await tap(tester, language(t));
       final choice = find.text(storyName(t)).last;
       await tester.ensureVisible(choice);
       await tester.pumpAndSettle();
@@ -205,16 +221,72 @@ void main() {
     },
   );
 
+  testWidgets(
+    'a Level 1 refresher leads back to the in-progress Level 2 lesson',
+    (tester) async {
+      final lib = await launch(tester, player: _ReturningPlayer());
+      lib.choose('ja1');
+      await tester.pumpAndSettle();
+      final old = lib.course.last;
+      final current = lib.byId['ja2-07']!;
+      openLesson(tester.element(find.byType(Home)), old);
+      await tester.pumpAndSettle();
+      final next = find.text(storyName('ja2'));
+      await tester.scrollUntilVisible(
+        next,
+        240,
+        scrollable:
+            find
+                .descendant(
+                  of: find.byType(LessonPage),
+                  matching: find.byType(Scrollable),
+                )
+                .first,
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(next);
+      await tester.pumpAndSettle();
+      expect(lib.next.id, current.id);
+      expect(find.text(current.title), findsOneWidget);
+      expect(lib.player.bookmark(current).positionMs, 1200000);
+    },
+  );
+
+  for (final second in ['zh2', 'ja2', 'es2']) {
+    testWidgets('search both levels from $second without moving the bookmark', (
+      tester,
+    ) async {
+      final lib = await launch(tester, width: 340);
+      final first = '${languageCode(second)}1';
+      lib.choose(second);
+      await tester.pumpAndSettle();
+      final current = lib.next;
+      final line = lib.byId[lessonId(first, 1)]!.byId['s01']!;
+      await tap(tester, 'Explore');
+      final filter = find.widgetWithText(FilterChip, 'All levels');
+      expect(filter, findsOneWidget);
+      await tester.tap(filter);
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextField), line['ko']);
+      await tester.pumpAndSettle();
+      expect(find.textContaining('L1  ·  01'), findsOneWidget);
+      expect(find.text(line['ko']), findsWidgets);
+      expect(lib.next.id, current.id);
+      expect(lib.prefs.getString('track'), second);
+    });
+  }
+
   testWidgets('rōmaji and pinyin have separate switches across the app', (
     tester,
   ) async {
     final lib = await launch(tester, width: 340);
     await tap(tester, 'Mandarin 1');
-    await tap(tester, 'Tokyo');
+    await tap(tester, 'Japanese');
+    await tap(tester, storyName('ja1'));
     expect(lib.track, 'ja1');
     expect(lib.showReading(lib.next), isTrue);
     await tap(tester, 'Explore');
-    expect(find.text('All levels'), findsNothing);
+    expect(find.text('All levels'), findsOneWidget);
     expect(find.text('Konnichiwa.'), findsWidgets);
     await tester.tap(find.byTooltip('Reading settings').hitTestable().first);
     await tester.pumpAndSettle();
@@ -247,7 +319,7 @@ void main() {
       lib.choose('es1');
       await tester.pumpAndSettle();
       expect(find.text('Español or English'), findsOneWidget);
-      expect(find.text('All levels'), findsNothing);
+      expect(find.text('All levels'), findsOneWidget);
       expect(find.text('Hola, soy Vera.'), findsWidgets);
       expect(lib.saved, contains('ja1-01/s01'));
       expect(lib.showReading(lib.next), isFalse);

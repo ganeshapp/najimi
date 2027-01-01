@@ -79,7 +79,9 @@ class Library extends ChangeNotifier {
   }
 
   List<Lesson> get course => courses[track]!;
-  Lesson get next {
+  Lesson get next => nextFor(track);
+  Lesson nextFor(String target) {
+    final course = courses[target]!;
     final unfinished =
         course.where((l) => !player.bookmark(l).completed).toList();
     if (unfinished.isEmpty) return course.last;

@@ -1,0 +1,662 @@
+{
+  "01": [
+    {
+      "id": "s09",
+      "question": "Should you use six as the confirmed floor for a delivery?",
+      "choices": [
+        "No, it was his first guess",
+        "Yes, she just confirmed it",
+        "Only if the lift works"
+      ],
+      "why": "以为 introduces an assumption that now looks wrong."
+    },
+    {
+      "id": "s16",
+      "question": "What does the timing allow her to do?",
+      "choices": [
+        "Join the short walk before lunch",
+        "Stay with them all afternoon",
+        "Meet her sister right now"
+      ],
+      "why": "来得及 says there's time, and 才 pushes the visit back to noon."
+    }
+  ],
+  "02": [
+    {
+      "id": "s02",
+      "question": "What should you leave in place?",
+      "choices": [
+        "One box by the window",
+        "All of the cardboard",
+        "Only the empty boxes"
+      ],
+      "why": "除了 sets one box aside before the speaker deals with the others."
+    },
+    {
+      "id": "s15",
+      "question": "What information would answer his question?",
+      "choices": [
+        "The collection time",
+        "The weight of the chair",
+        "The collection fee"
+      ],
+      "why": "Here 收 means collect. 几点 asks for a time."
+    }
+  ],
+  "03": [
+    {
+      "id": "s02",
+      "question": "You haven't ordered yet. What should you do?",
+      "choices": [
+        "Join the other queue",
+        "Collect your order here",
+        "Wait for a number here"
+      ],
+      "why": "取餐 is for collection. 点单 is what you need to do first."
+    },
+    {
+      "id": "s10",
+      "question": "What should the stallholder understand?",
+      "choices": [
+        "The wait is too long",
+        "The customer can wait a bit longer",
+        "The customer has already paid"
+      ],
+      "why": "等不了 describes a limit on the customer's patience or time."
+    }
+  ],
+  "04": [
+    {
+      "id": "s09",
+      "question": "What can the mechanic avoid doing?",
+      "choices": [
+        "Replacing the wheel",
+        "Tightening the screw",
+        "Checking the price"
+      ],
+      "why": "用不着 waves away the proposed replacement. 拧紧 gives the smaller fix."
+    },
+    {
+      "id": "s15",
+      "question": "The mechanic finds a sixty yuan repair. What should he do?",
+      "choices": [
+        "Pause and contact the owner",
+        "Go ahead at sixty",
+        "Charge only fifty"
+      ],
+      "why": "超过五十 puts sixty beyond the agreed limit."
+    }
+  ],
+  "05": [
+    {
+      "id": "s04",
+      "question": "What would you mention about the pain?",
+      "choices": [
+        "Turning makes it worse",
+        "It stops with movement",
+        "It only hurts at night"
+      ],
+      "why": "一转 gives the trigger and 更疼 tells you the change."
+    },
+    {
+      "id": "s17",
+      "question": "Who is handling the drawings?",
+      "choices": [
+        "The person taking leave",
+        "The colleague covering the meeting",
+        "The client"
+      ],
+      "why": "自己 keeps this task with the speaker despite the earlier handover."
+    }
+  ],
+  "06": [
+    {
+      "id": "s05",
+      "question": "What choice does the speaker need to make?",
+      "choices": [
+        "Whose name to put on the invoice",
+        "Whether to pay by phone",
+        "Where to collect the receipt"
+      ],
+      "why": "个人 and 公司 contrast an individual with a company."
+    },
+    {
+      "id": "s16",
+      "question": "What can the customer expect now?",
+      "choices": [
+        "An immediate correction",
+        "A refund next week",
+        "A request for identification"
+      ],
+      "why": "现在就 makes the timing immediate. 改 is the correction."
+    }
+  ],
+  "07": [
+    {
+      "id": "s08",
+      "question": "What should you specify next?",
+      "choices": [
+        "Who will read the message",
+        "How long the message is",
+        "Which day you'll send it"
+      ],
+      "why": "写给谁 asks about the recipient."
+    },
+    {
+      "id": "s12",
+      "question": "What's the advice about praise?",
+      "choices": [
+        "Name one detail",
+        "Keep it to a single word",
+        "Switch to a local expression"
+      ],
+      "why": "加一个细节 makes the praise more specific."
+    }
+  ],
+  "08": [
+    {
+      "id": "s06",
+      "question": "Have they agreed to draw the entire area?",
+      "choices": [
+        "No, they'll see how the trial goes",
+        "Yes, starting tomorrow",
+        "No, the whole idea is off"
+      ],
+      "why": "先试一试 leaves the next decision open."
+    },
+    {
+      "id": "s18",
+      "question": "When will the other photos be done?",
+      "choices": [
+        "At the weekend",
+        "Before breakfast",
+        "By Friday morning"
+      ],
+      "why": "剩下的 refers to everything apart from the first promised image."
+    }
+  ],
+  "09": [
+    {
+      "id": "s04",
+      "question": "Where should the photographer point the camera?",
+      "choices": [
+        "Away from the man's face",
+        "Straight at the man's face",
+        "Towards the man's friends"
+      ],
+      "why": "最好别 signals a preference against including the face."
+    },
+    {
+      "id": "s12",
+      "question": "What will the photographer do next?",
+      "choices": [
+        "Take another picture",
+        "Enlarge the printed photo",
+        "Get the first shot printed"
+      ],
+      "why": "重 is read chóng in 重拍. It means to do the action again."
+    }
+  ],
+  "10": [
+    {
+      "id": "s11",
+      "question": "What distinction matters to her?",
+      "choices": [
+        "Holding a button versus tapping it",
+        "Left versus right",
+        "Blue versus green"
+      ],
+      "why": "一直按着 asks about continuous pressure."
+    },
+    {
+      "id": "s15",
+      "question": "What does she want to do with the machine?",
+      "choices": [
+        "Return it now",
+        "Keep using it",
+        "Lend it to a third neighbour"
+      ],
+      "why": "还给你 is a handover back to the original owner."
+    }
+  ],
+  "11": [
+    {
+      "id": "s10",
+      "question": "What should the tailor leave alone?",
+      "choices": [
+        "The length",
+        "The spare button",
+        "The opening hours"
+      ],
+      "why": "正合适 expresses a perfect fit. 不用动 confirms no adjustment is needed."
+    },
+    {
+      "id": "s15",
+      "question": "When might you miss the shop?",
+      "choices": [
+        "Eight in the evening",
+        "Six in the evening",
+        "Just before seven"
+      ],
+      "why": "只开到七点 gives the latest time it'll be open."
+    }
+  ],
+  "12": [
+    {
+      "id": "s03",
+      "question": "What went wrong?",
+      "choices": [
+        "Red ink arrived instead of blue",
+        "Blue arrived instead of red",
+        "A bottle was missing"
+      ],
+      "why": "明明 marks the original choice. 却 introduces the surprising delivery."
+    },
+    {
+      "id": "s08",
+      "question": "What outcome does she prefer?",
+      "choices": [
+        "Money back",
+        "A different colour by post",
+        "A store voucher"
+      ],
+      "why": "退款 means the money should come back."
+    }
+  ],
+  "13": [
+    {
+      "id": "s03",
+      "question": "What's the new starting time?",
+      "choices": [
+        "Four",
+        "Two",
+        "Six"
+      ],
+      "why": "两小时 measures the change. 四点 is the new starting time."
+    },
+    {
+      "id": "s15",
+      "question": "Has she already told the others he's out?",
+      "choices": [
+        "No, she nearly did",
+        "Yes, hours ago",
+        "Yes, but only one of them"
+      ],
+      "why": "差点 means the action came close without actually happening."
+    }
+  ],
+  "14": [
+    {
+      "id": "s06",
+      "question": "What kind of feedback would suit him?",
+      "choices": [
+        "One important correction",
+        "A list of every error",
+        "Only written corrections"
+      ],
+      "why": "挑 asks her to select. 最重要的 narrows that down to the most important one."
+    },
+    {
+      "id": "s15",
+      "question": "Before offering a translation, what should you try?",
+      "choices": [
+        "Work out her intended meaning",
+        "Change the subject",
+        "Interrupt at the first hesitation"
+      ],
+      "why": "先 gives guessing priority."
+    }
+  ],
+  "15": [
+    {
+      "id": "s09",
+      "question": "What is the speaker wondering about?",
+      "choices": [
+        "Whether living here feels unfamiliar",
+        "Whether the house has been sold",
+        "Whether breakfast costs too much"
+      ],
+      "why": "住不惯 is about getting used to living in a place."
+    },
+    {
+      "id": "s15",
+      "question": "Why is the breakfast invitation easy for her to keep?",
+      "choices": [
+        "She'll already be up to shop",
+        "Her father is buying breakfast",
+        "The market opens at noon"
+      ],
+      "why": "正好 links an existing errand with the new plan."
+    }
+  ],
+  "16": [
+    {
+      "id": "s07",
+      "question": "Would turning off the speaker help?",
+      "choices": [
+        "It's already off",
+        "Yes, it's at full volume",
+        "Yes, he just turned it on"
+      ],
+      "why": "早就 means the action was completed well before now."
+    },
+    {
+      "id": "s14",
+      "question": "What has your neighbour promised?",
+      "choices": [
+        "To try to be quieter",
+        "To leave the building",
+        "To stop reading at night"
+      ],
+      "why": "尽量 promises effort rather than a guaranteed result."
+    }
+  ],
+  "17": [
+    {
+      "id": "s03",
+      "question": "What does Dad need to know before booking a hotel?",
+      "choices": [
+        "Whether the flat has room",
+        "Whether the hotel is open",
+        "Whether breakfast is included"
+      ],
+      "why": "住得下 asks about space for people to stay."
+    },
+    {
+      "id": "s12",
+      "question": "What time is the train due?",
+      "choices": [
+        "Six fifteen",
+        "Six forty-five",
+        "Five forty-five"
+      ],
+      "why": "一刻 adds fifteen minutes to six."
+    }
+  ],
+  "18": [
+    {
+      "id": "s09",
+      "question": "Does Dad need directions?",
+      "choices": [
+        "No, he's protesting about the bill",
+        "Yes, to the till",
+        "Yes, to the restaurant"
+      ],
+      "why": "哪有…的 is a reaction to the idea that his son should pay."
+    },
+    {
+      "id": "s11",
+      "question": "What has Dad agreed to cover?",
+      "choices": [
+        "Lunch",
+        "Both meals",
+        "Only his noodles"
+      ],
+      "why": "归我 takes responsibility for the meal he names."
+    }
+  ],
+  "19": [
+    {
+      "id": "s02",
+      "question": "What is Dad confirming before he objects?",
+      "choices": [
+        "The route is shorter",
+        "The stairs are closed",
+        "The path is smooth"
+      ],
+      "why": "近是近 concedes the distance before 不过 introduces the drawback."
+    },
+    {
+      "id": "s15",
+      "question": "What would be a good response to Dad's joke?",
+      "choices": [
+        "Let's sit down for a bit",
+        "I'll chase the river",
+        "Let's hurry to catch the bus"
+      ],
+      "why": "急什么 gently challenges the rush."
+    }
+  ],
+  "20": [
+    {
+      "id": "s06",
+      "question": "Which item would suit the longer journey?",
+      "choices": [
+        "The biscuits",
+        "The fresh pastries",
+        "Both keep equally long"
+      ],
+      "why": "耐放 describes an item that keeps well."
+    },
+    {
+      "id": "s13",
+      "question": "What is Dad offering his son?",
+      "choices": [
+        "A chance to head home now",
+        "A gift for Mum",
+        "A seat on the train"
+      ],
+      "why": "送到这儿 sets a courteous end to seeing somebody off."
+    }
+  ],
+  "21": [
+    {
+      "id": "s10",
+      "question": "She pays on Monday and swims on Friday. When does her pass begin?",
+      "choices": [
+        "Friday",
+        "Monday",
+        "The following month"
+      ],
+      "why": "第一次来游 makes the first swim the starting point."
+    },
+    {
+      "id": "s15",
+      "question": "What is she agreeing to?",
+      "choices": [
+        "A single trial visit",
+        "Ten visits in advance",
+        "A regular Wednesday class"
+      ],
+      "why": "先试试 leaves the longer commitment undecided."
+    }
+  ],
+  "22": [
+    {
+      "id": "s05",
+      "question": "What has the visitor already done?",
+      "choices": [
+        "Tried both possible numbers",
+        "Tried only six",
+        "Borrowed another wristband"
+      ],
+      "why": "两个都 covers both possibilities."
+    },
+    {
+      "id": "s16",
+      "question": "Does Lin Yue go home without her glasses?",
+      "choices": [
+        "No, she spots them in time",
+        "Yes, she leaves them in the bag",
+        "Yes, they fell into the pool"
+      ],
+      "why": "差点 means she came close to leaving them behind."
+    }
+  ],
+  "23": [
+    {
+      "id": "s05",
+      "question": "What does three hundred refer to?",
+      "choices": [
+        "The proposed monthly increase",
+        "The total monthly rent",
+        "A deposit for repairs"
+      ],
+      "why": "The amount after 涨 tells us how much the rent would go up."
+    },
+    {
+      "id": "s13",
+      "question": "What can Lin Xin do with the window?",
+      "choices": [
+        "Close it, but not tightly",
+        "Open it only from outside",
+        "Lock it completely"
+      ],
+      "why": "关不严 describes a gap after closing."
+    }
+  ],
+  "24": [
+    {
+      "id": "s04",
+      "question": "What do you know about her eating habits?",
+      "choices": [
+        "She's eating vegetarian these days",
+        "She avoids only cucumbers",
+        "She has always been vegetarian"
+      ],
+      "why": "最近 describes a recent stretch of time."
+    },
+    {
+      "id": "s10",
+      "question": "Why is the server unable to change the filling?",
+      "choices": [
+        "The buns have been made already",
+        "The filling has run out",
+        "The steamer is broken"
+      ],
+      "why": "包好了 means the wrapping is already complete."
+    }
+  ],
+  "25": [
+    {
+      "id": "s05",
+      "question": "What has become impossible?",
+      "choices": [
+        "Going over in the evening",
+        "Taking the train",
+        "Calling Wang Lei"
+      ],
+      "why": "去不了 is about being unable to go."
+    },
+    {
+      "id": "s14",
+      "question": "Why did Wang Lei give the cat food?",
+      "choices": [
+        "He assumed Xiao Zhang had left",
+        "The owner asked for an extra serving",
+        "He thought it was evening"
+      ],
+      "why": "以为 signals his belief at the time."
+    }
+  ],
+  "26": [
+    {
+      "id": "s03",
+      "question": "What's the plan for each sheet?",
+      "choices": [
+        "Print on one side and fold in half",
+        "Print on both sides and cut in half",
+        "Print on one side and roll it up"
+      ],
+      "why": "单面 tells you which side to print on and 对折 tells you how to fold it."
+    },
+    {
+      "id": "s18",
+      "question": "What is still undecided?",
+      "choices": [
+        "The number to print",
+        "The deposit rate",
+        "The colour of the river"
+      ],
+      "why": "数量定了 points to a decision the customer still has to make."
+    }
+  ],
+  "27": [
+    {
+      "id": "s05",
+      "question": "What does the caller believe he was told?",
+      "choices": [
+        "Turn at the pharmacy",
+        "Wait inside the pharmacy",
+        "Go straight past the pharmacy"
+      ],
+      "why": "不是说…吗 brings back an earlier instruction to check it."
+    },
+    {
+      "id": "s17",
+      "question": "Where would the other path bring you?",
+      "choices": [
+        "Back to the bus stop",
+        "Out onto a different bridge",
+        "To the pharmacy counter"
+      ],
+      "why": "又回到 gives the sense of ending up back where you started."
+    }
+  ],
+  "28": [
+    {
+      "id": "s06",
+      "question": "How many people does the owner allow?",
+      "choices": [
+        "At most eight in total",
+        "Eight guests plus the leaders",
+        "At least eight people"
+      ],
+      "why": "加起来 includes everyone and 别超过 sets an upper limit."
+    },
+    {
+      "id": "s10",
+      "question": "Can the visitors rearrange the tables?",
+      "choices": [
+        "Yes, if they leave a clear path",
+        "Yes, but only after eleven",
+        "No, the tables have to stay separate"
+      ],
+      "why": "只要…就行 sets the one condition for approval."
+    }
+  ],
+  "29": [
+    {
+      "id": "s04",
+      "question": "What is Xiao Zhang announcing?",
+      "choices": [
+        "The event is still on",
+        "The event is cancelled",
+        "Everyone must leave at once"
+      ],
+      "why": "照常进行 confirms the event will go ahead."
+    },
+    {
+      "id": "s12",
+      "question": "Why does she look for this first on an outing?",
+      "choices": [
+        "She's often out with a child",
+        "She's looking for an umbrella",
+        "She works in the garden"
+      ],
+      "why": "带孩子出门 means going out with a child."
+    }
+  ],
+  "30": [
+    {
+      "id": "s06",
+      "question": "How does he suggest an improvement?",
+      "choices": [
+        "He asks for slightly larger lettering",
+        "He asks for a larger stool",
+        "He wants them to remove his newspaper"
+      ],
+      "why": "字 is the topic and 大一点 is the suggested change."
+    },
+    {
+      "id": "s17",
+      "question": "What is Xiao Gu offering?",
+      "choices": [
+        "To lead a walk across the river",
+        "To wait on the bridge again",
+        "To draw another map by herself"
+      ],
+      "why": "换我带路 puts her in the lead for the next walk."
+    }
+  ]
+}

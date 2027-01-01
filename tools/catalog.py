@@ -2,7 +2,7 @@
 
 import json
 from mandarin import role_for_word
-from voices import ROOT, story, punct, say
+from voices import ROOT, story, punct, say, previous_track, reading_file, READINGS
 from script import study
 from master import ms
 
@@ -92,11 +92,11 @@ def info(track, n, events):
     reviews = [r for r in study(track, n) if "reviewLesson" in r]
     k = bridge["src"]
     if k < 0:
-        prev = "v3" if track == "ko2" else f"ko{int(track[-1])-1}"
+        prev = previous_track(track)
         bridge["reviewLesson"] = f"{prev}-{-k:02}"
     elif k:
         bridge["reviewLesson"] = f"{track}-{k:02}"
-    readings = {"zh1": "parts.json", "ja1": "ja1-parts.json"}.get(track)
+    readings = reading_file(track) if track in READINGS else None
     subpy = iter(
         json.loads((ROOT / "course" / readings).read_text())[f"{n:02}"] if readings else []
     )

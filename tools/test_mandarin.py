@@ -8,12 +8,21 @@ from voices import inventory, say
 
 
 class RecordingTests(unittest.TestCase):
+    def test_shared_cues_without_a_track(self):
+        self.assertEqual(say("host", "Your turn.")["lang"], "en")
+        self.assertEqual(say("f", "안녕하세요.")["lang"], "ko")
+
     def test_every_spoken_and_reference_line_has_a_recording(self):
-        takes = jobs()
+        for track in ('zh1', 'zh2'):
+            with self.subTest(track=track):
+                self.check_track(track)
+
+    def check_track(self, track):
+        takes = jobs(track)
         keys = {j["key"] + "-" + kind for j in takes for kind in j["targets"]}
         expected = set()
         for n in range(1, 31):
-            for entries in (inventory("zh1", n), compose("zh1", n, 15)):
+            for entries in (inventory(track, n), compose(track, n, 15)):
                 expected.update(e["key"] for e in entries if e["lang"] == "zh")
         self.assertEqual(keys, expected)
         self.assertTrue(all(j["py"] for j in takes))

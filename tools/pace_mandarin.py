@@ -89,8 +89,8 @@ def save(path, x):
     temp.replace(path)
 
 
-def prepare(job, force=False):
-    src = WORK / "takes" / (job["key"] + ".wav")
+def prepare(job, force=False, takes=WORK / "takes"):
+    src = takes / (job["key"] + ".wav")
     if not src.exists():
         return None
     pcm = read(src)

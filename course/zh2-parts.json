@@ -1,0 +1,182 @@
+{
+  "01": [
+    "Liáo guo?",
+    "Zài qún lǐ liáo guo?",
+    "Qiáotóu ba.",
+    "Zǒu dào qiáotóu ba."
+  ],
+  "02": [
+    "Huíshōuqū qù.",
+    "Fàng dào huíshōuqū qù.",
+    "Dā bǎ shǒu.",
+    "Wǒ lái dā bǎ shǒu."
+  ],
+  "03": [
+    "Jǐ ge rén?",
+    "Hái yǒu jǐ ge rén?",
+    "Shí fēnzhōng.",
+    "Zài děng shí fēnzhōng."
+  ],
+  "04": [
+    "Shāchē ma?",
+    "Tiáo yíxià shāchē ma?",
+    "Dǎ diànhuà.",
+    "Gěi wǒ dǎ diànhuà."
+  ],
+  "05": [
+    "Bàodào ma?",
+    "Hái yào bàodào ma?",
+    "Jìnqù.",
+    "Zài jìnqù."
+  ],
+  "06": [
+    "Kāi fāpiào.",
+    "Qǐng fàndiàn kāi fāpiào.",
+    "Shōudào?",
+    "Duōjiǔ néng shōudào?"
+  ],
+  "07": [
+    "Lìzi ma?",
+    "Jǔ ge lìzi ma?",
+    "Pǔtōng?",
+    "Tài pǔtōng?"
+  ],
+  "08": [
+    "Nà tiáo lòngtáng ba.",
+    "Huà hòumiàn nà tiáo lòngtáng ba.",
+    "Liáotiān.",
+    "Zài nàr liáotiān."
+  ],
+  "09": [
+    "Pāi zhāng zhào ma?",
+    "Wǒ pāi zhāng zhào ma?",
+    "Kànkan.",
+    "Gěi wǒ kànkan."
+  ],
+  "10": [
+    "Kèhù.",
+    "Jiàn kèhù.",
+    "Ná ba.",
+    "Zài ná ba."
+  ],
+  "11": [
+    "Yíyàng de ma?",
+    "Gēn zhè ge yíyàng de ma?",
+    "Lái qǔ.",
+    "Hòutiān lái qǔ."
+  ],
+  "12": [
+    "Yì píng?",
+    "Chóng fā yì píng?",
+    "Fā gěi wǒ.",
+    "Bǎ dānhào fā gěi wǒ."
+  ],
+  "13": [
+    "Lái bu jí.",
+    "Kěndìng lái bu jí.",
+    "Shūdiàn jiàn?",
+    "Qī diǎn shūdiàn jiàn?"
+  ],
+  "14": [
+    "Jiūzhèng ma?",
+    "Zài jiūzhèng ma?",
+    "Suǒ chē de.",
+    "Yònglái suǒ chē de."
+  ],
+  "15": [
+    "Zìjǐ tiāo.",
+    "Ràng wǒ zìjǐ tiāo.",
+    "Mǎi cài.",
+    "Zǎoqǐ qù mǎi cài."
+  ],
+  "16": [
+    "Jiājù.",
+    "Tuō jiājù.",
+    "Fā xiāoxi.",
+    "Gěi wǒ fā xiāoxi."
+  ],
+  "17": [
+    "Jiē nǐ.",
+    "Qù chēzhàn jiē nǐ.",
+    "Zhǎo wǒ.",
+    "Qù běibiān zhǎo wǒ."
+  ],
+  "18": [
+    "Liǎng ge wèizi.",
+    "Hái kōng zhe liǎng ge wèizi.",
+    "Nǐ xiǎoshíhou.",
+    "Xiǎngqǐ nǐ xiǎoshíhou."
+  ],
+  "19": [
+    "Wǔ fēnzhōng.",
+    "Duō zǒu wǔ fēnzhōng.",
+    "Jiā shàng.",
+    "Huíqù jiù jiā shàng."
+  ],
+  "20": [
+    "Dāngtiān chī.",
+    "Zuìhǎo dāngtiān chī.",
+    "Bào ge píng’ān.",
+    "Gěi wǒ bào ge píng’ān."
+  ],
+  "21": [
+    "Jǐ cì?",
+    "Néng yòng jǐ cì?",
+    "Duō jǐ.",
+    "Kànkan yǒu duō jǐ."
+  ],
+  "22": [
+    "Jìlù.",
+    "Chá yíxià jìlù.",
+    "Qǔ chūlái.",
+    "Bǎ dōngxi qǔ chūlái."
+  ],
+  "23": [
+    "Yì nián ba.",
+    "Zài zhù yì nián ba.",
+    "Hétong lǐ ma?",
+    "Xiě jìn hétong lǐ ma?"
+  ],
+  "24": [
+    "Fàng le shénme?",
+    "Cài bāozi lǐ fàng le shénme?",
+    "Èrshíbā.",
+    "Zhuǎn gěi nǐ èrshíbā."
+  ],
+  "25": [
+    "Pǎo yí tàng ma?",
+    "Tì wǒmen pǎo yí tàng ma?",
+    "Méndiàn xiàmian.",
+    "Fàng zài méndiàn xiàmian."
+  ],
+  "26": [
+    "Diànnǎo shàng.",
+    "Zhè tái diànnǎo shàng.",
+    "Shìshi ma?",
+    "Huàn chéng báizhǐ shìshi ma?"
+  ],
+  "27": [
+    "Hóng de.",
+    "Lángān shì hóng de.",
+    "Nǎr?",
+    "Tōng dào nǎr?"
+  ],
+  "28": [
+    "Pīn qǐlái ma?",
+    "Bǎ zhuōzi pīn qǐlái ma?",
+    "Lǐng dìtú.",
+    "Qù shūdiàn lǐng dìtú."
+  ],
+  "29": [
+    "Yǒudiǎn jǐnzhāng.",
+    "Wǒ yǒudiǎn jǐnzhāng.",
+    "Děng.",
+    "Zài yóutǒng pángbiān děng."
+  ],
+  "30": [
+    "Rèn chūlái le?",
+    "Yìyǎn jiù rèn chūlái le?",
+    "Huíjiā.",
+    "Jí zhe huíjiā."
+  ]
+}

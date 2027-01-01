@@ -4,26 +4,29 @@
 
 Learn Mandarin, Spanish, Japanese and Korean through conversations with the same people over time. Follow a commute, make a plan, change it, and get to know a neighbourhood well enough that “the usual place” means something.
 
-[Install the Android app](https://github.com/ganeshapp/najimi/releases/latest) · [Browse all 240 lessons](https://github.com/ganeshapp/najimi-assets)
+[Install the Android app](https://github.com/ganeshapp/najimi/releases/latest) · [Browse all 330 lessons](https://github.com/ganeshapp/najimi-assets)
 
-## Eight courses
+## Eleven courses
 
 | Course | First meeting | Where it goes |
 | --- | --- | --- |
 | Shanghai · Mandarin 1 | Introduce yourself by the office window near Jing’an Temple. | Get around Changning, share a meal, handle a move and welcome the next neighbour. |
+| Shanghai · Mandarin 2 | Meet Xiao Gu under the bakery awning. | Design a neighbourhood map, ask to use a photograph and negotiate a change of plans. |
 | Madrid · Spanish 1 | Meet Vera at the front door in Delicias. | Navigate the Metro, make friends, plan a surprise and show a newcomer the neighbourhood. |
+| Madrid · Spanish 2 | Join the regulars on the green bench in Delicias. | Swap shifts, settle shared bills and get a neighbourhood story on the radio. |
 | Tokyo · Japanese 1 | Meet Ken by the lift in Kōenji. | Take a local train, return a borrowed umbrella and put on a small exhibition at a record shop. |
+| Tokyo · Japanese 2 | Catch the last song at the exhibition in Kōenji. | Deal with a lost card, navigate a salon appointment and bring friends and neighbours together for supper. |
 | Seoul · Korean 1 | Order coffee for two. | Find a home, make plans and organise a farewell for Jisoo. |
 | Busan · Korean 2 | Jisoo calls after her move. | Pass on news, read the mood, soften a refusal and plan a visit. |
 | Busan · Korean 3 | Sora comes to visit with the map Minsu brought home. | Sort out a delivery, join a game, get to know neighbours and organise a photo walk. |
 | Jeonju · Korean 4 | Sora’s aunt shows Jisoo around her guesthouse. | Interpret a hesitant answer, negotiate a change, untangle crossed messages and help guests feel at home. |
 | Seoul · Korean 5 | Minsu is waiting at the station with an umbrella Jisoo left behind. | Pick up on teasing, repair a misunderstanding, tell stories together and welcome a newcomer. |
 
-Each course contains thirty 30-minute lessons. That’s 120 hours across the library. **Today** opens in Shanghai on first use. Tap the language at the top to switch courses. Your place in each one stays on this phone. At the end of a Korean course you can jump straight to the next level. You can also start at any level from the course menu.
+Each course contains thirty 30-minute lessons. That’s 165 hours across the library. **Today** opens in Shanghai on first use. Tap the language at the top to switch courses. Your place in each one stays on this phone. The course menu groups levels by language. At the end of a course you can jump to the next level when one is available. You can also start at any level from the course menu.
 
 - **Listen** to a whole exchange, learn it in pieces, then speak in the pauses before the other person answers. Earlier phrases return in later lessons, even across level changes. Each new course picks up a thread from the one before.
 - **Take a role** for just the conversational practice or choose **Review** to answer from memory. All three modes have their own bookmarks. The player resumes with a two-second lead-in.
-- **Explore** sentences, words and grammar without downloading audio. Search in English or the local script. Type Spanish without accents, use Mandarin pinyin with or without tones, or enter Japanese rōmaji with or without macrons. Choose **All levels** in Korean to include the other four courses. Tap a line for its notes, related clips and recording position.
+- **Explore** sentences, words and grammar without downloading audio. Search in English or the local script. Type Spanish without accents, use Mandarin pinyin with or without tones, or enter Japanese rōmaji with or without macrons. Choose **All levels** to search across courses in the same language. Tap a line for its notes, related clips and recording position.
 - **Pictures** in Explore works offline, even before your first lesson download. Korean has 1,000 illustrated entries in 63 collections and 14 interactive scenes. Mandarin, Spanish and Japanese each have 296 entries in 19 collections and eight interactive scenes.
 - In Korean, tap **Browse** to jump to a topic, from taking the subway to getting a haircut. Search in English, Hangul or romanization. You can even type just the initial consonants, such as ㅈㅎㅊㅇ for 지하철역. All five Korean levels share your picture bookmarks and practice history.
 - Tap the dots in a scene to name what you see. Open any picture for a sentence, swipe to nearby words and save favourites in **You → Saved pictures**. Tap **Swap the word** to change a sentence one word at a time. Switch off labels for recall or try **Find it** for a short matching round.
@@ -51,7 +54,9 @@ Open **Explore → Pictures → Browse → Health → Your body**. Tap the shoul
 
 Choose the regular APK for a modern 64-bit ARM phone. The arm32 download is for older 32-bit ARM devices. The application ID is `in.gapp.najimi`. Updates use the same local development signing identity.
 
-Already learning Mandarin? Version 1.3 brings a new cast to all 30 Shanghai lessons. Install the APK over the previous version and choose **Update & play** on the lesson you want. The app maps your place to the corresponding part of the chapter and keeps saved lines. It removes the old recording once the new one is verified. Other courses keep their existing downloads.
+Upgrading from 1.5? Install 1.6 over the existing app. Your earlier downloads, saved lines and progress stay on the device. Tap the current course, choose Japanese, Mandarin or Spanish and select **Level 2**. You can follow a link from the final lesson of Level 1 back to the place you reached in Level 2.
+
+If you still have the original Mandarin recordings from before version 1.3, you can update any of the 30 Shanghai Level 1 lessons. Install the APK over the previous version and choose **Update & play** on the lesson you want. The app maps your place to the corresponding part of the chapter and keeps saved lines. It removes the old recording once the new one is verified. Other courses keep their existing downloads.
 
 Tap **Download & play** to keep a lesson offline. The recording includes the speaking pauses, chapter markers and both short modes. The player supports background playback, media controls, five-second skips, line replay and variable speed.
 

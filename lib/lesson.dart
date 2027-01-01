@@ -579,7 +579,7 @@ class _LessonState extends State<LessonPage> {
 }
 
 Widget nextCourse(BuildContext context, Library lib, String t) {
-  final upcoming = lib.courses[t]!.first;
+  final upcoming = lib.nextFor(t);
   return panel(
     tap: () {
       lib.choose(t);

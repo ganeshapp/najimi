@@ -1,0 +1,662 @@
+{
+  "01": [
+    {
+      "id": "s08",
+      "question": "What would be a useful response to Hana here?",
+      "choices": [
+        "Explain who Ken is",
+        "Point to the exit",
+        "Repeat the opening hours"
+      ],
+      "why": "The little って picks up a name she doesn't recognise."
+    },
+    {
+      "id": "s14",
+      "question": "When can Hana expect Maya to leave?",
+      "choices": [
+        "Once the tidying is done",
+        "As soon as the music starts",
+        "Before anyone packs up"
+      ],
+      "why": "片付けてから puts tidying ahead of going home."
+    }
+  ],
+  "02": [
+    {
+      "id": "s04",
+      "question": "Which carton would suit Maya?",
+      "choices": [
+        "The smaller of the two",
+        "Two large cartons",
+        "Whichever one is opened"
+      ],
+      "why": "ほう picks out one side of a comparison."
+    },
+    {
+      "id": "s14",
+      "question": "What should the cashier do?",
+      "choices": [
+        "Ring up two purchases",
+        "Put everything on one receipt",
+        "Ask for smaller change"
+      ],
+      "why": "別々に separates the payments."
+    }
+  ],
+  "03": [
+    {
+      "id": "s10",
+      "question": "What can Hana leave to Maya?",
+      "choices": [
+        "Laying out the dishes",
+        "Finding a missing spoon",
+        "Washing up afterwards"
+      ],
+      "why": "出しておきます promises preparation before the meal."
+    },
+    {
+      "id": "s18",
+      "question": "What has Hana worked out?",
+      "choices": [
+        "The two boxes were labelled the wrong way round",
+        "The spoons aren't hers",
+        "The books were given away"
+      ],
+      "why": "逆 explains both unexpected discoveries."
+    }
+  ],
+  "04": [
+    {
+      "id": "s08",
+      "question": "What kind of answer does the driver need?",
+      "choices": [
+        "A convenient part of the day",
+        "A type of parcel",
+        "A mobile number"
+      ],
+      "why": "時間帯 means a window of time."
+    },
+    {
+      "id": "s15",
+      "question": "Which number should be written down?",
+      "choices": [
+        "Three oh two",
+        "Four oh two",
+        "Three oh four"
+      ],
+      "why": "The number after ではなくて replaces the first one."
+    }
+  ],
+  "05": [
+    {
+      "id": "s04",
+      "question": "What makes the grey sky puzzling?",
+      "choices": [
+        "Maya expected a blue one",
+        "Maya can't open the file",
+        "Ren wanted rain"
+      ],
+      "why": "青いはず expresses an expectation that the screen contradicts."
+    },
+    {
+      "id": "s10",
+      "question": "What has Ren just offered Maya?",
+      "choices": [
+        "Some extra time",
+        "An earlier appointment",
+        "A different job"
+      ],
+      "why": "お昼までで大丈夫 sets a comfortable limit."
+    }
+  ],
+  "06": [
+    {
+      "id": "s06",
+      "question": "Where did this passenger get his information?",
+      "choices": [
+        "He heard an announcement",
+        "He drives the yellow train",
+        "He was on the delayed service"
+      ],
+      "why": "って言ってました tells you he's reporting what someone said."
+    },
+    {
+      "id": "s16",
+      "question": "What is Emi proposing?",
+      "choices": [
+        "A later screening",
+        "A different station",
+        "A film another day"
+      ],
+      "why": "次の回 is the next showing."
+    }
+  ],
+  "07": [
+    {
+      "id": "s08",
+      "question": "How much hair should come off?",
+      "choices": [
+        "Two centimetres at the back",
+        "All but two centimetres",
+        "Two centimetres all over"
+      ],
+      "why": "後ろ limits the cut to the back and だけ limits the amount."
+    },
+    {
+      "id": "s13",
+      "question": "Why does Maya open with a small apology?",
+      "choices": [
+        "She wants to change a previous instruction",
+        "She can't pay",
+        "She's late for the appointment"
+      ],
+      "why": "やっぱり marks a change of mind here."
+    }
+  ],
+  "08": [
+    {
+      "id": "s04",
+      "question": "How should Emi treat this information?",
+      "choices": [
+        "As a lead worth checking",
+        "As a definite sighting",
+        "As a reason to cancel the haircut"
+      ],
+      "why": "ような気がする leaves room for a mistaken memory."
+    },
+    {
+      "id": "s16",
+      "question": "What separate decision is the agent asking about?",
+      "choices": [
+        "Issuing a replacement",
+        "Looking under a chair",
+        "Changing the card colour"
+      ],
+      "why": "再発行 means issuing something again."
+    }
+  ],
+  "09": [
+    {
+      "id": "s05",
+      "question": "Which sum is in the purse?",
+      "choices": [
+        "Three hundred yen",
+        "Two hundred yen",
+        "Five hundred yen"
+      ],
+      "why": "しかない marks the amount actually available."
+    },
+    {
+      "id": "s11",
+      "question": "What is Emi letting Maya know?",
+      "choices": [
+        "Repayment can wait until they meet",
+        "She wants the money tomorrow morning",
+        "Maya can keep the money"
+      ],
+      "why": "会ったときでいい leaves the loan in place until they meet."
+    }
+  ],
+  "10": [
+    {
+      "id": "s05",
+      "question": "What does Maya want to keep about the fit?",
+      "choices": [
+        "Everything except the sleeves",
+        "The length of the sleeves only",
+        "Nothing at all"
+      ],
+      "why": "以外 sets the sleeves to one side."
+    },
+    {
+      "id": "s14",
+      "question": "What is the assistant able to do?",
+      "choices": [
+        "Order the shirt from elsewhere",
+        "Alter the sleeves herself",
+        "Deliver it to Maya's home"
+      ],
+      "why": "ほかの店から gives the source of the replacement."
+    }
+  ],
+  "11": [
+    {
+      "id": "s05",
+      "question": "What would make the leak visible?",
+      "choices": [
+        "Running water",
+        "Opening the cupboard alone",
+        "Waiting until it rains"
+      ],
+      "why": "水を出すと names the trigger."
+    },
+    {
+      "id": "s12",
+      "question": "Which visit fits Maya's schedule?",
+      "choices": [
+        "Half past one in the afternoon",
+        "Ten in the morning",
+        "Half past twelve at lunchtime"
+      ],
+      "why": "一時以降 includes one and later."
+    }
+  ],
+  "12": [
+    {
+      "id": "s05",
+      "question": "How sure is Ken about the source?",
+      "choices": [
+        "He has a guess",
+        "He watched it happen",
+        "He's sure it came from outside"
+      ],
+      "why": "ような compares the noise to something familiar."
+    },
+    {
+      "id": "s11",
+      "question": "What change is Ken hoping for?",
+      "choices": [
+        "Less noise late at night",
+        "No more drawing at all",
+        "A later bedtime for himself"
+      ],
+      "why": "遅い時間だけ narrows the request to late hours."
+    }
+  ],
+  "13": [
+    {
+      "id": "s08",
+      "question": "What should Maya budget for?",
+      "choices": [
+        "A towel charge on top of admission",
+        "A free towel with her ticket",
+        "Buying a basket"
+      ],
+      "why": "別 separates the towel fee from the entry price."
+    },
+    {
+      "id": "s15",
+      "question": "What should stay out of the bathwater?",
+      "choices": [
+        "The towel",
+        "The wooden bench only",
+        "Maya herself"
+      ],
+      "why": "入れない means not putting the towel in. The people can get in."
+    }
+  ],
+  "14": [
+    {
+      "id": "s04",
+      "question": "What pattern has Maya noticed?",
+      "choices": [
+        "It happens each spring",
+        "It only happened once",
+        "It started in winter"
+      ],
+      "why": "たびに tells you the change comes round again."
+    },
+    {
+      "id": "s11",
+      "question": "Which part of the form is Maya asking about?",
+      "choices": [
+        "How to write the year",
+        "Where to sign",
+        "Whether she can skip the address"
+      ],
+      "why": "西暦 distinguishes a calendar year from an era year."
+    }
+  ],
+  "15": [
+    {
+      "id": "s03",
+      "question": "What has Maya forgotten?",
+      "choices": [
+        "To bring something she owns",
+        "Where she lives",
+        "To buy a new book"
+      ],
+      "why": "持ってくるの is the action that slipped her mind."
+    },
+    {
+      "id": "s12",
+      "question": "How often does Maya drive for her job?",
+      "choices": [
+        "Sometimes",
+        "Every single day",
+        "Only once in the past"
+      ],
+      "why": "運転することがあります describes something she does on occasion."
+    }
+  ],
+  "16": [
+    {
+      "id": "s06",
+      "question": "What does Maya offer to take over?",
+      "choices": [
+        "Ren's place at the meeting",
+        "The nursery pickup",
+        "All of Ren's work for the week"
+      ],
+      "why": "会議 names the event and 代わりに says she'll stand in."
+    },
+    {
+      "id": "s17",
+      "question": "What can Ren safely put off?",
+      "choices": [
+        "Reading the price list",
+        "Picking up his daughter",
+        "Attending today's meeting"
+      ],
+      "why": "見なくてもいい removes the need to look today."
+    }
+  ],
+  "17": [
+    {
+      "id": "s04",
+      "question": "What does ten yen refer to?",
+      "choices": [
+        "The difference for each individual sheet",
+        "The total for the order",
+        "The delivery charge"
+      ],
+      "why": "一枚につき sets a rate for one sheet."
+    },
+    {
+      "id": "s11",
+      "question": "What change would address Maya's concern?",
+      "choices": [
+        "Make the date easier to read",
+        "Remove the name of the market",
+        "Make the sky grey"
+      ],
+      "why": "読みにくい points to legibility even though she likes the look."
+    }
+  ],
+  "18": [
+    {
+      "id": "s10",
+      "question": "What would put Maya at ease?",
+      "choices": [
+        "Knowing the group can take it slowly",
+        "Buying a better camera",
+        "Leaving before sunrise"
+      ],
+      "why": "ついていけるかどうか is about matching the group's pace."
+    },
+    {
+      "id": "s17",
+      "question": "What is Emi doing here?",
+      "choices": [
+        "Choosing a backup plan",
+        "Giving up on meeting altogether",
+        "Confirming the forecast"
+      ],
+      "why": "雨なら introduces the condition for her suggestion."
+    }
+  ],
+  "19": [
+    {
+      "id": "s04",
+      "question": "Who should take the left path?",
+      "choices": [
+        "Someone who prefers an easier climb",
+        "Someone seeking the steepest climb",
+        "Someone looking for a different summit"
+      ],
+      "why": "楽 compares the effort needed on each path."
+    },
+    {
+      "id": "s11",
+      "question": "Where is Emi going?",
+      "choices": [
+        "To catch up with Ken briefly",
+        "Straight back down the mountain",
+        "To buy new shoes"
+      ],
+      "why": "言ってくる describes going to tell him something and coming back."
+    }
+  ],
+  "20": [
+    {
+      "id": "s07",
+      "question": "What makes the first cookbook impressive?",
+      "choices": [
+        "The number of recipes",
+        "Its low price",
+        "The size of its pages"
+      ],
+      "why": "百種類も draws attention to the large range."
+    },
+    {
+      "id": "s16",
+      "question": "What is Maya proposing?",
+      "choices": [
+        "Each person contributes a dish",
+        "One person cooks for everyone",
+        "Everyone orders a dish at a restaurant"
+      ],
+      "why": "ずつ divides the effort and 持ち寄る brings the results together."
+    }
+  ],
+  "21": [
+    {
+      "id": "s09",
+      "question": "How short does Ken think a story might be?",
+      "choices": [
+        "Short enough to read between stations",
+        "A whole day's reading",
+        "Two weeks of reading"
+      ],
+      "why": "一駅 gives the length of a single leg of the train ride."
+    },
+    {
+      "id": "s17",
+      "question": "What does Maya want to know?",
+      "choices": [
+        "The procedure when the building is shut",
+        "The location of a reading chair",
+        "The number of books she has borrowed"
+      ],
+      "why": "閉まっているとき sets the situation before the question."
+    }
+  ],
+  "22": [
+    {
+      "id": "s04",
+      "question": "Which of these dates fits the notice?",
+      "choices": [
+        "The first Saturday of a month",
+        "Every second Friday",
+        "Only the last day of the month"
+      ],
+      "why": "第一 and 第三 pick out the first and third Saturdays."
+    },
+    {
+      "id": "s14",
+      "question": "What would make sense as Sora's next line?",
+      "choices": [
+        "A description of what he does for work",
+        "A list of books he's borrowing",
+        "The price of a railway ticket"
+      ],
+      "why": "お仕事は asks about an occupation."
+    }
+  ],
+  "23": [
+    {
+      "id": "s10",
+      "question": "What can Maya plan on doing?",
+      "choices": [
+        "Bringing dishes made at home",
+        "Lighting a stove in the room",
+        "Cooking over a flame at the table"
+      ],
+      "why": "持ち込み is allowed here. 火 is the limit."
+    },
+    {
+      "id": "s15",
+      "question": "What has Hana realised they might have missed?",
+      "choices": [
+        "Time to clean up",
+        "An invitation for Ken",
+        "The cost of plates"
+      ],
+      "why": "含めて asks whether the time is already counted."
+    }
+  ],
+  "24": [
+    {
+      "id": "s05",
+      "question": "What still works on the call?",
+      "choices": [
+        "The sound",
+        "The moving picture only",
+        "Neither sound nor picture"
+      ],
+      "why": "声は聞こえる confirms the voice is coming through."
+    },
+    {
+      "id": "s11",
+      "question": "Whose writing is on the recipe?",
+      "choices": [
+        "Her mother's",
+        "Maya's own",
+        "A neighbour's"
+      ],
+      "why": "書いてくれた points to the person who did Maya a favour."
+    }
+  ],
+  "25": [
+    {
+      "id": "s04",
+      "question": "What is Sora correcting?",
+      "choices": [
+        "An allergy has been mistaken for a dislike",
+        "He meant a different kind of fruit",
+        "He forgot the date of the meal"
+      ],
+      "why": "というより replaces the initial assumption with a more precise explanation."
+    },
+    {
+      "id": "s15",
+      "question": "Why does he start with yes?",
+      "choices": [
+        "He agrees the last line is missing",
+        "He's accepting the snack",
+        "He can now see everything"
+      ],
+      "why": "はい confirms the negative question he has just heard."
+    }
+  ],
+  "26": [
+    {
+      "id": "s04",
+      "question": "What is Maya offering?",
+      "choices": [
+        "To pay now and collect everyone's share later",
+        "To treat the whole group",
+        "To buy only her own drink"
+      ],
+      "why": "立て替える leaves a balance to settle."
+    },
+    {
+      "id": "s18",
+      "question": "Which part is still missing?",
+      "choices": [
+        "The alert",
+        "The transfer",
+        "The person's name"
+      ],
+      "why": "通知 is the alert. 入ってる confirms the money is there."
+    }
+  ],
+  "27": [
+    {
+      "id": "s03",
+      "question": "How certain does Yu sound?",
+      "choices": [
+        "He has good reason to think he's there",
+        "He knows it's a different address",
+        "He has no idea which address to try"
+      ],
+      "why": "はず is his expectation. The trailing けど leaves a doubt."
+    },
+    {
+      "id": "s12",
+      "question": "What's happened to the landmark?",
+      "choices": [
+        "It's just coming into view",
+        "It's disappeared behind him",
+        "He's looking at it on a map"
+      ],
+      "why": "見えてきました marks a change in what he can see."
+    }
+  ],
+  "28": [
+    {
+      "id": "s12",
+      "question": "What did Hana do with the sugar?",
+      "choices": [
+        "Used a little less",
+        "Added extra at the end",
+        "Left it out entirely"
+      ],
+      "why": "少し減らした is a small reduction."
+    },
+    {
+      "id": "s18",
+      "question": "Why can Emi fit in a pudding?",
+      "choices": [
+        "She's joking that sweets go into a different stomach",
+        "She skipped the soup",
+        "She wants to save it for tomorrow"
+      ],
+      "why": "別腹 is the playful exception to being full."
+    }
+  ],
+  "29": [
+    {
+      "id": "s10",
+      "question": "What is Maya doing with this question?",
+      "choices": [
+        "Trying to remember the bowl's earlier condition",
+        "Telling Ken he chipped it",
+        "Asking what the bowl costs"
+      ],
+      "why": "でしたっけ invites a memory check."
+    },
+    {
+      "id": "s14",
+      "question": "What does the manager want to know?",
+      "choices": [
+        "What seems to be wrong",
+        "Who deserves the blame",
+        "When Maya made the booking"
+      ],
+      "why": "どうされました is an invitation to explain."
+    }
+  ],
+  "30": [
+    {
+      "id": "s05",
+      "question": "What stage is the visit at?",
+      "choices": [
+        "It's arranged for next month",
+        "It's only a suggestion",
+        "It happened last month"
+      ],
+      "why": "ことになりました presents the visit as settled."
+    },
+    {
+      "id": "s13",
+      "question": "Who would like the photograph?",
+      "choices": [
+        "Hana's sister",
+        "Maya",
+        "A stranger from the street"
+      ],
+      "why": "姉 names the sister and たがってます reports her wish."
+    }
+  ]
+}

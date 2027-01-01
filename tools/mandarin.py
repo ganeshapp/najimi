@@ -23,6 +23,7 @@ def guide_pronunciation(t):
         "Jing'an": "Jing Ahn",
         "Changle": "Chahng Luh",
         "Xiao Zhang": "Shyao Jahng",
+        "Xiao Gu": "Shyao Goo",
         "Dongchang": "Dong Chahng",
         "Zhongshan": "Jong Shahn",
         "Xiangyang": "Shyang Yang",
@@ -33,7 +34,7 @@ def guide_pronunciation(t):
 
 
 def role_for_word(track, actor):
-    return "word-" + actor if track == "zh1" else "slow"
+    return "word-" + actor if track.startswith("zh") else "slow"
 
 
 def spec(actor, text):
@@ -66,10 +67,12 @@ def count(text):
     return len(re.findall("[一-鿿]", text))
 
 
-def jobs():
-    from voices import story, punct
+def jobs(track="zh1", numbers=range(1, 31)):
+    from voices import story, punct, ROOT, reading_file
+    from script import study
+    assert track in ("zh1", "zh2")
 
-    readings = json.loads((WORK.parents[1] / "course/parts.json").read_text())
+    readings = json.loads((ROOT / "course" / reading_file(track)).read_text())
     items = {}
 
     def add(actor, text, py, sid):
@@ -87,18 +90,23 @@ def jobs():
         if f"{n:02}-{sid}" not in job["refs"]:
             job["refs"].append(f"{n:02}-{sid}")
 
-    for n in range(1, 31):
-        _, acts, builds, bridge = story("zh1", n)
+    for n in numbers:
+        _, acts, builds, bridge = story(track, n)
         sub = iter(readings[f"{n:02}"])
         for r in [r for a in acts for r in a["rows"]] + [bridge]:
             sid, role = r["id"], r["voice"]
             for actor in [role, role.upper()]:
                 add(actor, r["ko"], r["py"], sid)
             if r is not bridge:
-                add(role_for_word("zh1", role), punct(r["word"]), r["wpy"], "w" + sid[1:])
+                add(role_for_word(track, role), punct(r["word"]), r["wpy"], "w" + sid[1:])
                 for j, (t, _) in enumerate(builds.get(sid, []), 1):
                     add(role.upper(), t, next(sub), f"{sid}-part-{j}")
         assert next(sub, None) is None
+        # Level 2 starts by recalling already familiar voices from Shanghai 1.
+        # Include the original actors for every review, even in a single-unit run.
+        if track == "zh2":
+            for r in study(track, n):
+                add(r["voice"], r["ko"], r["py"], r["id"])
     return list(items.values())
 
 

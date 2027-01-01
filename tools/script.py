@@ -5,6 +5,8 @@ from functools import lru_cache
 from mandarin import role_for_word
 from voices import (
     ADVANCED,
+    SECOND,
+    previous_track,
     BEGINNER,
     CURRENT,
     story,
@@ -30,8 +32,8 @@ def study(track, n, legacy=False):
             continue
         if k <= 0 and track in BEGINNER:
             continue
-        if track in (*ADVANCED, *CURRENT):
-            origin = track if k > 0 else f"ko{int(track[-1])-1}"
+        if track in (*ADVANCED, *CURRENT, *SECOND):
+            origin = track if k > 0 else previous_track(track)
             number = k if k > 0 else k + 30
             rows = [r for a in story(origin, number)[1] for r in a["rows"]]
             # Two durable expressions from contrasting scenes, revisited at
@@ -73,7 +75,7 @@ def study(track, n, legacy=False):
 
 def local(track, t):
     return t.replace(
-        "Korean", {"zh1": "Mandarin", "es1": "Spanish", "ja1": "Japanese"}.get(track, "Korean")
+        "Korean", {"zh": "Mandarin", "es": "Spanish", "ja": "Japanese"}.get(track[:2], "Korean")
     )
 
 
@@ -214,7 +216,7 @@ def compose(track, n, extra=0):
         events.append(e)
 
     def pick(pool, k=0):
-        if track in ADVANCED or (track in CURRENT and n > 2):
+        if track in (*ADVANCED, *SECOND) or (track in CURRENT and n > 2):
             if pool is CALL:
                 pool = QUICK
             elif pool is RESPOND:
@@ -240,7 +242,7 @@ def compose(track, n, extra=0):
             wait(r["ko"], "echo") if echo else gap,
             r,
             "!" if echo else "",
-            r.get("word", "") if slow and track != "zh1" else "",
+            r.get("word", "") if slow and not track.startswith("zh") else "",
         )
 
     def word(r, repeat=True):
@@ -272,7 +274,7 @@ def compose(track, n, extra=0):
     def conversation(rows):
         for i, r in enumerate(rows):
             gap = 0.46 if i % 2 == 0 else 0.66
-            if track == "zh1":
+            if track.startswith("zh"):
                 # Let the learner parse the question before the answer arrives.
                 gap = 0.76 if i % 2 == 0 else 0.94
                 if syllables(r["ko"]) >= 8 or "？" in r["ko"]:
@@ -303,7 +305,7 @@ def compose(track, n, extra=0):
         if j:
             conversation(rows)
         if j == 0 and (
-            track not in (*ADVANCED, *CURRENT) or n == 1 or (track in CURRENT and n <= 3)
+            track not in (*ADVANCED, *CURRENT, *SECOND) or n == 1 or (track in CURRENT and n <= 3)
         ):
             put("soft", INTRO[min(n - 1, 4)] if n <= 5 else pick(INTRO[2:]), 1.18)
         for i, r in enumerate(rows):
@@ -394,7 +396,7 @@ def compose(track, n, extra=0):
             put("cue", pick(CALL, j + 3))
             for i in [4, 0, 2]:
                 recall(rows[i], True)
-                events[-1]["gap"] = 0.86 if track == "zh1" else 0.55
+                events[-1]["gap"] = 0.86 if track.startswith("zh") else 0.55
                 ko(rows[i + 1], gap=1.42)
         if extra >= 6 + j:
             put("cue", pick(CALL, j + 2))
@@ -417,7 +419,7 @@ def compose(track, n, extra=0):
             for i, r in enumerate(a["rows"]):
                 if i % 2 == 0:
                     recall(r)
-                    events[-1]["gap"] = 0.86 if track == "zh1" else 0.55
+                    events[-1]["gap"] = 0.86 if track.startswith("zh") else 0.55
                 else:
                     ko(r, gap=1.36)
     chapter("recall", "Without a script")

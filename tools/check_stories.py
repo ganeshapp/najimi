@@ -2,7 +2,7 @@
 
 from collections import Counter
 import json
-from voices import BEGINNER, CURRENT, READINGS, ROOT, story, inventory
+from voices import BEGINNER, SECOND, READINGS, reading_file, ROOT, story, inventory
 from script import study, syllables
 
 
@@ -37,10 +37,11 @@ def check_unit(track, n, questions):
         assert all(
             r["reviewLesson"].startswith(track + "-") for r in earlier if "reviewLesson" in r
         )
+    if track in (*BEGINNER, *SECOND):
         assert all(bool(r["py"] and r["wpy"]) == (track in READINGS) for r in rows.values())
         assert bool(transfer["py"]) == (track in READINGS)
         if track in READINGS:
-            fname = "ja1-parts.json" if track == "ja1" else "parts.json"
+            fname = reading_file(track)
             parts = json.loads((ROOT / "course" / fname).read_text())[f"{n:02}"]
             assert len(parts) == 4 and all(parts), where
     assert len(questions) == 2 and len(set(q["id"] for q in questions)) == 2, where
@@ -54,11 +55,11 @@ def check_unit(track, n, questions):
 
 if __name__ == "__main__":
     titles = Counter()
-    for track in BEGINNER:
+    for track in (*BEGINNER, *SECOND):
         questions = json.loads((ROOT / "course" / f"{track}-questions.json").read_text())
         assert len(questions) == 30
         for n in range(1, 31):
             title = check_unit(track, n, questions[f"{n:02}"])
             titles[(track, title)] += 1
         print(track, "30 lessons, 540 dialogue turns and 60 questions checked")
-    assert len(titles) == 30 * len(BEGINNER), [t for t in titles if titles[t] > 1]
+    assert len(titles) == 30 * (len(BEGINNER) + len(SECOND)), [t for t in titles if titles[t] > 1]

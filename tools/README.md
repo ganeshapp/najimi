@@ -4,11 +4,11 @@ The Android app reads the checked-in `assets/course.json`. These tools are only 
 
 ## Writing a lesson
 
-Each UTF-8 lesson file in `course/es1`, `course/ja1`, `course/zh1` or `course/ko2` through `course/ko5` contains 25 pipe-separated rows. The first gives the title, outcome, opening listening question, answer and final invitation to improvise. Each of three scenes begins with a `#` row describing the situation, pattern, explanation, comprehension check, answer, speaking tip and two voices. Six turns follow each header.
+Each UTF-8 lesson file for Mandarin, Japanese, Spanish and Korean 2–5 in `course/` contains 25 pipe-separated rows. The first gives the title, outcome, opening listening question, answer and final invitation to improvise. Each of three scenes begins with a `#` row describing the situation, pattern, explanation, comprehension check, answer, speaking tip and two voices. Six turns follow each header.
 
-A turn contains the line, translation, speaking prompt, focus expression, gloss and coaching note. Mandarin adds sentence and expression readings in tone-marked pinyin. Japanese has the same two fields in Hepburn rōmaji. The two `+` rows build a longer turn from its ending. The `@` row asks the learner to use an earlier idea in a changed situation. Negative source IDs point to a lesson in the preceding Korean course. In metadata, `ko` is the line in the target language and `py` is its optional pronunciation guide. These field names preserve compatibility with the original recordings.
+A turn contains the line, translation, speaking prompt, focus expression, gloss and coaching note. Mandarin adds sentence and expression readings in tone-marked pinyin. Japanese has the same two fields in Hepburn rōmaji. The two `+` rows build a longer turn from its ending. The `@` row asks the learner to use an earlier idea in a changed situation. Negative source IDs point to a lesson in the preceding course in the same language. In metadata, `ko` is the line in the target language and `py` is its optional pronunciation guide. These field names preserve compatibility with the original recordings.
 
-`parts.json` and `ja1-parts.json` contain the four shorter readings per lesson for Mandarin and Japanese respectively, ordered by sentence ID. Each `*-questions.json` supplies two authored interpretation questions per lesson. The first choice is the intended answer, and the catalogue builder shuffles them. Two other prompts invite a spoken answer before comparison. `ko1.json.gz` preserves the original thirty Korean lesson indexes and exercises.
+`parts.json` (Mandarin 1) and `{track}-parts.json` (other Mandarin and Japanese courses) contain the four shorter readings per lesson, ordered by sentence ID. Each `*-questions.json` supplies two authored interpretation questions per lesson. The first choice is the intended answer, and the catalogue builder shuffles them. Two other prompts invite a spoken answer before comparison. `ko1.json.gz` preserves the original thirty Korean lesson indexes and exercises.
 
 ## Recording locally
 
@@ -28,13 +28,37 @@ python3 -u tools/batch.py --once
 python3 tools/course.py
 ```
 
-The guide changes from full instructions to short cues. Sentence models alternate natural and deliberate readings. Learners hear earlier material after 1, 3, 7, 14 and 25 lessons, with Korean reviews crossing levels. Timing comes from the actual takes. The director adds or drops whole optional exchanges, then adjusts the response pauses to reach 1,800 seconds.
+The guide changes from full instructions to short cues. Sentence models alternate natural and deliberate readings. Learners hear earlier material after 1, 3, 7, 14 and 25 lessons, with reviews crossing levels in every language. Timing comes from the actual takes. The director adds or drops whole optional exchanges, then adjusts the response pauses to reach 1,800 seconds.
 
 The recording workers reuse complete takes. To rebuild a changed unit, run `python3 tools/voices.py ja1-05` and `python3 tools/pack.py ja1-05`. Rebuild any later units that reuse changed lines as well. The script checks for stale metadata when compiling a complete catalogue. The existing Mandarin and five Korean courses remain in the checked-in index. Their URLs, hashes, reference keys and bookmark revisions are preserved.
 
 The catalogue stores the start time, speech end, role, reference ID and optional spoken text of each cue in a compact list. The Android app builds full caption maps for a lesson when first opened, resolving the chapter name and translation from the same notes used in Explore.
 
 Each ZIP contains `lesson.m4a`, `reference.json` and individual `reference/*.m4a` files. The packer decodes all audio, checks the length of the recording and silence inside response windows, and compares the ZIP members, sizes and hashes against the index.
+
+## Level 2 in Shanghai, Madrid and Tokyo
+
+The 90 new lessons have their own IDs, course artwork, questions and reference lists. They use the same review intervals from the start, including the previous course when a review crosses the level boundary. A Japanese counter or name in `course/ja2-readings.json` may be pronounced using kana while its caption retains the original writing.
+
+For Shanghai, use the voice and recogniser environment below. `artifacts/zh2` remains the original **second edition of Level 1**. `tools/shanghai.py` reads that model and can reuse matching original takes, but keeps all Level 2 decisions and recordings in `artifacts/shanghai2`. It compares pronunciation and speaking rate across candidates before preparing the three listening speeds. Review machine flags and listen for homographs and short, rushed answers. Spoken tone changes and unstressed syllables can confuse automatic transcription.
+
+```sh
+python3 tools/check_stories.py
+python3 tools/test_mandarin.py
+python3 tools/shanghai.py plan
+"$studio/python" tools/shanghai.py record
+"$studio/python" tools/tone_check.py --jobs artifacts/shanghai2/jobs.json --takes artifacts/shanghai2/takes --results artifacts/shanghai2/check --pitch
+python3 tools/shanghai.py pace
+for n in $(seq -w 1 30); do
+  python3 tools/voices.py "ja2-$n" "es2-$n" "zh2-$n"
+done
+python3 tools/batch.py --second --once
+python3 tools/course.py --second
+```
+
+Each pack also records the measured lengths and a fingerprint of the spoken lines, voice settings, pauses and reference takes in its local metadata. The index builder checks this fingerprint against the current script and checks the archive hash. The Shanghai 2 packer also saves raw take hashes when the studio takes are available. After replacing a take, run the pacing step again and rebuild every lesson using its key, including later reviews. It does not require retaining gigabytes of intermediate WAVs. The checked-in catalogue retains the original 240 lessons, including the first Shanghai course’s bookmark migration data.
+
+After reviewing the lessons, `tools/publish.py upload --second` uploads only the new packs to a draft release. Run `tools/publish.py publish --second` after all 90 are present. `tools/publish.py verify --second` checks the public release and samples downloads without authentication.
 
 ## Shanghai Mandarin
 

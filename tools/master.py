@@ -77,13 +77,15 @@ def mix(e):
     return a.tobytes()
 
 
-def timing(events, estimate=False):
+def timing(events, estimate=False, recorded=None):
     gaps = []
     lengths = []
     weights = []
     missing = set()
     for e in events:
-        if not estimate or (CLIPS / (e["key"] + ".wav")).is_file():
+        if recorded is not None:
+            length = recorded[e["key"]]
+        elif not estimate or (CLIPS / (e["key"] + ".wav")).is_file():
             length = frames(e["key"])
         else:
             length = round(

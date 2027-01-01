@@ -8,13 +8,14 @@ import sys
 import tempfile
 import zipfile
 import time
-from voices import WORK, ADVANCED, CURRENT
+from voices import WORK, ADVANCED, CURRENT, SECOND
 from catalog import info
-from master import direct, assemble, reference, mix, FF, GOAL, RATE, take
+from master import direct, assemble, reference, mix, FF, GOAL, RATE, take, frames
 import audioop
 
 TAGS = {
     "zh1": "shanghai-mandarin-1-v2",
+    **{k: "tokyo-shanghai-madrid-2-v1" for k in SECOND},
     **{k: "spanish-japanese-1-v1" for k in CURRENT},
     **{k: "korean-3-5-v1" for k in ADVANCED},
 }
@@ -93,7 +94,25 @@ def validate_archive(pack, archive):
         }
 
 
+def source_hashes(track, n):
+    # A Shanghai retake keeps the same voice/text key. Compare the raw audio
+    # as well so a changed line also invalidates every subsequent review.
+    if track != "zh2":
+        return {}
+    from shanghai import TAKES, plan
+
+    if not TAKES.exists():
+        return {}
+    return {
+        j["key"]: sha((TAKES / (j["key"] + ".wav")).read_bytes())
+        for j in plan([n])
+    }
+
+
 def pack(track, n):
+    frames.cache_clear()
+    take.cache_clear()
+    sources = source_hashes(track, n)
     lid = f"{track}-{n:02}"
     archive = PACKS / archive_name(lid)
     with tempfile.TemporaryDirectory(dir=WORK, prefix=lid + "-") as tmp:
@@ -145,6 +164,13 @@ def pack(track, n):
         )
         validate_archive(p, temp)
         unit = dict(outline=outline, pack=p, timing=report)
+        # Preserve the exact performance even after large scratch takes are cleared.
+        # A change of voice, timing or spoken lines invalidates this fingerprint.
+        unit["frames"] = {e["key"]: e["end"] - e["start"] for e in ev}
+        unit["performance"] = sha(dump([ev, audio]))
+        if sources:
+            assert sources == source_hashes(track, n), "Recording changed during mix " + lid
+            unit["sourceHashes"] = sources
         temp.replace(archive)
         write(PACKS / (lid + ".json"), unit)
         print(

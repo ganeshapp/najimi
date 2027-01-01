@@ -48,7 +48,9 @@ String speedText(double s) =>
     '${s.toStringAsFixed(2).replaceAll(RegExp(r"\.?0+$"), "")}×';
 String cityName(String t) => switch (t) {
   'zh1' => '上海',
-  'es1' => 'Delicias',
+  'zh2' => '长宁',
+  'es1' || 'es2' => 'Delicias',
+  'ja2' => '高円寺',
   'ja1' => '東京',
   'ko1' || 'ko5' => '서울',
   'ko4' => '전주',
@@ -58,6 +60,9 @@ String cityName(String t) => switch (t) {
 // fixed even when we reorder the courses in the picker.
 (String, double) _cover(String track) => switch (track) {
   'zh1' => ('cities', -1.0),
+  'zh2' => ('neighbours', -1.0),
+  'es2' => ('neighbours', 0.0),
+  'ja2' => ('neighbours', 1.0),
   'ko1' => ('cities', 0.0),
   'ko2' => ('cities', 1.0),
   'ko3' => ('korea', -1.0),
@@ -314,69 +319,119 @@ class CourseButton extends StatelessWidget {
 
 Future<void> chooseCourse(BuildContext c) async {
   final lib = app(c);
+  var code = languageCode(lib.track);
+  final languages = tracks.where((t) => level(t) == 1).toList();
   final t = await sheet<String>(
     c,
-    Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text('Choose a course', style: style(24, 800)),
-        gap,
-        for (final t in tracks)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: panel(
-              color: t == lib.track ? mint : cream,
-              radius: 18,
-              padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 12),
-              tap: () => Navigator.pop(c, t),
-              child: Row(
-                children: [
-                  SizedBox(
-                    width: 60,
-                    child: ClipRRect(
-                      borderRadius: BorderRadius.circular(13),
-                      child: City(t, ratio: 1),
-                    ),
-                  ),
-                  spacer,
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
+    StatefulBuilder(
+      builder:
+          (context, select) => Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('Choose a course', style: style(24, 800)),
+              gap,
+              LayoutBuilder(
+                builder:
+                    (_, box) => Wrap(
+                      spacing: 8,
+                      runSpacing: 6,
                       children: [
-                        Text(
-                          levelName(t),
-                          style: style(13, 800, t == lib.track ? teal : clay),
-                        ),
-                        Text(storyName(t), style: style(16, 800)),
-                        Row(
-                          children: [
-                            Flexible(
+                        for (final first in languages)
+                          SizedBox(
+                            width: (box.maxWidth - 8) / 2,
+                            child: OutlinedButton(
+                              style: OutlinedButton.styleFrom(
+                                backgroundColor:
+                                    languageCode(first) == code ? teal : cream,
+                                foregroundColor:
+                                    languageCode(first) == code
+                                        ? Colors.white
+                                        : teal,
+                                side: const BorderSide(color: line),
+                                minimumSize: const Size(0, 46),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 8,
+                                  vertical: 8,
+                                ),
+                                shape: rounded(16),
+                              ),
+                              onPressed:
+                                  () =>
+                                      select(() => code = languageCode(first)),
                               child: Text(
-                                location(t),
-                                style: style(12, 600, dim),
+                                language(first),
+                                textAlign: TextAlign.center,
                               ),
                             ),
-                            Text(
-                              '  ·  ${lib.done(t)} / ${lib.courses[t]!.length}',
-                              style: style(12, 600, dim),
-                            ),
-                          ],
+                          ),
+                      ],
+                    ),
+              ),
+              space,
+              for (final t in tracks.where((t) => languageCode(t) == code))
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: panel(
+                    color: t == lib.track ? mint : cream,
+                    radius: 18,
+                    padding: const EdgeInsets.symmetric(
+                      vertical: 10,
+                      horizontal: 12,
+                    ),
+                    tap: () => Navigator.pop(c, t),
+                    child: Row(
+                      children: [
+                        SizedBox(
+                          width: 60,
+                          child: ClipRRect(
+                            borderRadius: BorderRadius.circular(13),
+                            child: City(t, ratio: 1),
+                          ),
                         ),
+                        spacer,
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                levelName(t),
+                                style: style(
+                                  13,
+                                  800,
+                                  t == lib.track ? teal : clay,
+                                ),
+                              ),
+                              Text(storyName(t), style: style(16, 800)),
+                              Row(
+                                children: [
+                                  Flexible(
+                                    child: Text(
+                                      location(t),
+                                      style: style(12, 600, dim),
+                                    ),
+                                  ),
+                                  Text(
+                                    '  ·  ${lib.done(t)} / ${lib.courses[t]!.length}',
+                                    style: style(12, 600, dim),
+                                  ),
+                                ],
+                              ),
+                            ],
+                          ),
+                        ),
+                        if (t == lib.track)
+                          const Icon(Icons.check_circle_rounded, color: teal),
                       ],
                     ),
                   ),
-                  if (t == lib.track)
-                    const Icon(Icons.check_circle_rounded, color: teal),
-                ],
+                ),
+              gap,
+              Text(
+                'Your place in each course is saved on this phone.',
+                style: style(14, 500, dim),
               ),
-            ),
+            ],
           ),
-        gap,
-        Text(
-          'Your place in each course is saved on this phone.',
-          style: style(14, 500, dim),
-        ),
-      ],
     ),
   );
   if (t != null && c.mounted) lib.choose(t);

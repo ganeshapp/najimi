@@ -94,7 +94,7 @@ void main() {
   final byId = {for (final lesson in lessons) lesson.id: lesson};
 
   test('each city has a consecutive series of half-hour lessons', () {
-    expect(lessons, hasLength(240));
+    expect(lessons, hasLength(330));
     expect(byId, hasLength(lessons.length));
     for (final track in tracks) {
       const count = 30;
@@ -186,7 +186,7 @@ void main() {
           'ko',
           'en',
           'audio',
-          if (lesson.track == 'zh1' || lesson.track == 'ja1') 'py',
+          if (readingHelp(lesson.track) != null) 'py',
         ], where);
         expect(ref['audio'], 'reference/$key.m4a', reason: where);
         if (lesson.url.isNotEmpty) {
@@ -346,10 +346,17 @@ void main() {
     'new courses preserve the voices, chapter structure and reusable phrases',
     () {
       for (final l in lessons.where(
-        (l) => level(l.track) >= 3 || ['es1', 'ja1'].contains(l.track),
+        (l) =>
+            (level(l.track) >= 2 && l.track != 'ko2') ||
+            ['es1', 'ja1'].contains(l.track),
       )) {
         final where = l.id;
-        final tag = l.code == 'ko' ? 'korean-3-5-v1' : 'spanish-japanese-1-v1';
+        final tag =
+            l.code == 'ko'
+                ? 'korean-3-5-v1'
+                : level(l.track) == 2
+                ? 'tokyo-shanghai-madrid-2-v1'
+                : 'spanish-japanese-1-v1';
         expect(
           l.url,
           'https://github.com/ganeshapp/najimi-assets/releases/download/$tag/$where-r1.zip',
@@ -375,8 +382,11 @@ void main() {
             );
           }
         }
-        if (l.number == 1 && l.code == "ko") {
-          expect(l.previous, contains(lessonId('ko${level(l.track) - 1}', 30)));
+        if (l.number == 1 && level(l.track) > 1) {
+          expect(
+            l.previous,
+            contains(lessonId('${l.code}${level(l.track) - 1}', 30)),
+          );
         }
       }
     },
@@ -388,6 +398,9 @@ void main() {
       expect(
         lesson.nextLevel,
         <String, String>{
+          'zh1': 'zh2',
+          'ja1': 'ja2',
+          'es1': 'es2',
           'ko1': 'ko2',
           'ko2': 'ko3',
           'ko3': 'ko4',

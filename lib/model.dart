@@ -3,7 +3,19 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 typedef RowData = Map<String, dynamic>;
-const tracks = ['zh1', 'es1', 'ja1', 'ko1', 'ko2', 'ko3', 'ko4', 'ko5'];
+const tracks = [
+  'zh1',
+  'zh2',
+  'es1',
+  'es2',
+  'ja1',
+  'ja2',
+  'ko1',
+  'ko2',
+  'ko3',
+  'ko4',
+  'ko5',
+];
 String languageCode(String track) => track.substring(0, 2);
 String? nextTrack(String track) {
   final candidate = '${languageCode(track)}${level(track) + 1}';
@@ -20,6 +32,9 @@ String storyName(String t) => switch (t) {
   'zh1' => 'The usual place',
   'es1' => 'The green bench',
   'ja1' => 'One corner, two views',
+  'zh2' => 'A map of our own',
+  'es2' => 'Radio Delicias',
+  'ja2' => 'Room at the table',
   'ko1' => 'First encounters',
   'ko2' => 'A new home',
   'ko3' => 'Neighbourhood life',
@@ -35,9 +50,9 @@ String language(String track) => switch (languageCode(track)) {
   _ => throw ArgumentError.value(track),
 };
 String location(String track) => switch (track) {
-  'zh1' => 'Shanghai',
-  'es1' => 'Madrid',
-  'ja1' => 'Tokyo',
+  'zh1' || 'zh2' => 'Shanghai',
+  'es1' || 'es2' => 'Madrid',
+  'ja1' || 'ja2' => 'Tokyo',
   'ko1' || 'ko5' => 'Seoul',
   'ko2' || 'ko3' => 'Busan',
   'ko4' => 'Jeonju',

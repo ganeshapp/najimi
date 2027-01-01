@@ -174,33 +174,38 @@ class _ExploreState extends State<Explore> {
             child: Row(
               children: [
                 Expanded(
-                  child: SingleChildScrollView(
-                    scrollDirection: Axis.horizontal,
-                    child: Row(
-                      children: [
-                        if (code == 'ko' && l == null) ...[
-                          FilterChip(
-                            label: const Text('All levels'),
-                            showCheckmark: true,
-                            selected: allLevels,
-                            onSelected: (v) => setState(() => allLevels = v),
-                          ),
-                          spacer,
-                        ],
-                        Text(
-                          '${data.length} ${saved ? "saved" : "results"}',
-                          style: style(13, 700, dim),
+                  child: Wrap(
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    spacing: 8,
+                    children: [
+                      if (l == null)
+                        FilterChip(
+                          label: const Text('All levels'),
+                          showCheckmark: true,
+                          selected: allLevels,
+                          onSelected: (v) => setState(() => allLevels = v),
                         ),
-                      ],
-                    ),
+                      Text(
+                        '${data.length} ${saved ? "saved" : "results"}',
+                        style: style(13, 700, dim),
+                      ),
+                    ],
                   ),
                 ),
                 if (data.isNotEmpty && !grammar)
-                  TextButton.icon(
-                    icon: const Icon(Icons.style_outlined, size: 18),
-                    label: const Text('Swipe cards'),
-                    onPressed: () => go(c, Deck(data, review: false)),
-                  ),
+                  if (l == null && MediaQuery.sizeOf(c).width < 430 ||
+                      MediaQuery.textScalerOf(c).scale(14) > 17)
+                    IconButton(
+                      tooltip: 'Swipe cards',
+                      icon: const Icon(Icons.style_outlined),
+                      onPressed: () => go(c, Deck(data, review: false)),
+                    )
+                  else
+                    TextButton.icon(
+                      icon: const Icon(Icons.style_outlined, size: 18),
+                      label: const Text('Swipe cards'),
+                      onPressed: () => go(c, Deck(data, review: false)),
+                    ),
                 IconButton(
                   tooltip: 'Reading settings',
                   onPressed: () => readingSettings(c, track),

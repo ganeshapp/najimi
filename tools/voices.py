@@ -9,7 +9,22 @@ from mandarin import role_for_word, say_zh, guide_pronunciation
 ADVANCED = ("ko3", "ko4", "ko5")
 CURRENT = ("es1", "ja1")
 BEGINNER = ("zh1", *CURRENT)
-READINGS = ("zh1", "ja1")
+SECOND = ("zh2", "es2", "ja2")
+READINGS = ("zh1", "ja1", "zh2", "ja2")
+
+
+def reading_file(track):
+    assert track in READINGS
+    return "parts.json" if track == "zh1" else f"{track}-parts.json"
+
+
+def previous_track(track):
+    if track in BEGINNER:
+        raise ValueError(f"No preceding course for {track}")
+    return "v3" if track == "ko2" else f"{track[:2]}{int(track[2:])-1}"
+
+
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 WORK = ROOT / "artifacts"
@@ -82,6 +97,14 @@ def pronunciation(text):
     return text
 
 
+def japanese_two(text):
+    # Apply the longest matching counter, name or phrase first.
+    readings = json.loads((ROOT / "course/ja2-readings.json").read_text())
+    for word, kana in readings.items():
+        text = text.replace(word, kana)
+    return pronunciation(text)
+
+
 def say(role, text, track=None):
     text = text.strip().replace("’", "'").replace("…", "...")
     if role in EN:
@@ -89,10 +112,10 @@ def say(role, text, track=None):
         voice = 9
         speed, level = EN[role]
         assert text and not re.search("[가-힣一-鿿ぁ-ヿ]", text), text
-    elif track == "zh1":
+    elif (track or "").startswith("zh"):
         assert re.search("[一-鿿]", text) and not re.search("[a-zA-Z0-9]", text), text
         return say_zh(role, text)
-    elif track in CURRENT:
+    elif track in (*CURRENT, "es2", "ja2"):
         lang = track[:2]
         if lang == "es":
             assert re.search("[a-zA-ZáéíóúüñÁÉÍÓÚÜÑ]", text) and not re.search(
@@ -118,7 +141,12 @@ def say(role, text, track=None):
             else (0.75, -19.1) if role.isupper() else (0.96, -19.7)
         )
     spoken = pronunciation(text) if lang == "ja" else text
-    if lang == "en" and track == "zh1":
+    if track == "ja2" and lang == "ja":
+        spoken = japanese_two(text)
+    if track == "es2" and lang == "es":
+        spoken = re.sub(r"\bB\b", "be", text)
+        spoken = re.sub(r"\bD\b", "de", spoken)
+    if lang == "en" and (track or "").startswith("zh"):
         spoken = guide_pronunciation(text)
     key = hashlib.sha256(f"njm1|{voice}|{lang}|{speed:.2f}|{spoken}".encode()).hexdigest()[:24]
     return dict(
@@ -303,7 +331,7 @@ if __name__ == "__main__":
                 time.sleep(5)
             items = list(inventory(t, int(n)))
             # Bring back earlier takes even after local recording caches were cleared.
-            if t in (*ADVANCED, *BEGINNER):
+            if t in (*ADVANCED, *BEGINNER, *SECOND):
                 items.extend(compose(t, int(n), 15))
             render(items, key)
             cues = WORK / "cues.json"
